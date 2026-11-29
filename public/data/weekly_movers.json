@@ -1,85 +1,168 @@
 {
-  "week": "2026-W48",
-  "generated_at": "2026-11-29T21:04:19+08:00",
-  "source": "fixture",
+  "week": "2026-W49",
+  "generated_at": "2026-11-30T06:35:05+08:00",
+  "source": "computed",
   "timezone_label": "香港",
-  "keywords_top": [
-    {
-      "rank": 1,
-      "keyword": "make.com alternative",
-      "geo": "US",
-      "track": "自动化平台",
-      "interest_now": 28,
-      "interest_prev": 15,
-      "delta": 13,
-      "growth_score": 13,
-      "pay_intent_score": 3,
-      "slope_90d": "上升"
-    },
-    {
-      "rank": 2,
-      "keyword": "lovable",
-      "geo": "US",
-      "track": "AI 建站",
-      "interest_now": 68,
-      "interest_prev": 58,
-      "delta": 10,
-      "growth_score": 10,
-      "pay_intent_score": 2,
-      "slope_90d": "上升"
-    },
-    {
-      "rank": 3,
-      "keyword": "ai app audit",
-      "geo": "US",
-      "track": "AI 工具",
-      "interest_now": 42,
-      "interest_prev": 35,
-      "delta": 7,
-      "growth_score": 7,
-      "pay_intent_score": 3,
-      "slope_90d": "上升"
-    }
-  ],
+  "keywords_top": [],
   "apps_top": [
     {
-      "rank": 1,
-      "name": "Lovable",
-      "url": "https://www.producthunt.com/products/lovable",
+      "name": "DeskVac",
+      "url": "https://www.producthunt.com/products/deskvac",
       "source": "product_hunt",
-      "rank_now": 3,
-      "rank_prev": 12,
-      "rank_delta": -9,
-      "growth_score": 9,
-      "signal_note": "排名上升 9 位",
-      "new_entry": false
+      "rank_now": 4,
+      "rank_prev": 16,
+      "rank_delta": -12,
+      "growth_score": 12,
+      "signal_note": "排名上升 12 位",
+      "new_entry": false,
+      "rank": 1
     },
     {
-      "rank": 2,
-      "name": "n8n",
-      "url": "https://www.producthunt.com/products/n8n",
+      "name": "Rudimate",
+      "url": "https://www.producthunt.com/products/rudimate",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "rank_prev": 13,
+      "rank_delta": -8,
+      "growth_score": 8,
+      "signal_note": "排名上升 8 位",
+      "new_entry": false,
+      "rank": 2
+    },
+    {
+      "name": "T-Scriptor for iPhone & iPad",
+      "url": "https://www.producthunt.com/products/t-scriptor",
+      "source": "product_hunt",
+      "rank_now": 3,
+      "rank_prev": 10,
+      "rank_delta": -7,
+      "growth_score": 7,
+      "signal_note": "排名上升 7 位",
+      "new_entry": false,
+      "rank": 3
+    },
+    {
+      "name": "curlr",
+      "url": "https://www.producthunt.com/products/curlr",
       "source": "product_hunt",
       "rank_now": 8,
-      "rank_prev": 14,
+      "rank_prev": 15,
+      "rank_delta": -7,
+      "growth_score": 7,
+      "signal_note": "排名上升 7 位",
+      "new_entry": false,
+      "rank": 4
+    },
+    {
+      "name": "Bobble.do",
+      "url": "https://www.producthunt.com/products/bobble-do",
+      "source": "product_hunt",
+      "rank_now": 2,
+      "rank_prev": 8,
       "rank_delta": -6,
       "growth_score": 6,
       "signal_note": "排名上升 6 位",
-      "new_entry": false
+      "new_entry": false,
+      "rank": 5
+    },
+    {
+      "name": "Earth Now",
+      "url": "https://www.producthunt.com/products/earth-now",
+      "source": "product_hunt",
+      "rank_now": 14,
+      "rank_prev": 19,
+      "rank_delta": -5,
+      "growth_score": 5,
+      "signal_note": "排名上升 5 位",
+      "new_entry": false,
+      "rank": 6
+    },
+    {
+      "name": "DissNation",
+      "url": "https://www.producthunt.com/products/dissnation",
+      "source": "product_hunt",
+      "rank_now": 1,
+      "rank_prev": 4,
+      "rank_delta": -3,
+      "growth_score": 3,
+      "signal_note": "排名上升 3 位",
+      "new_entry": false,
+      "rank": 7
+    },
+    {
+      "name": "Nashra",
+      "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
+      "source": "product_hunt",
+      "rank_now": 16,
+      "rank_prev": 18,
+      "rank_delta": -2,
+      "growth_score": 2,
+      "signal_note": "排名上升 2 位",
+      "new_entry": false,
+      "rank": 8
+    },
+    {
+      "name": "Bublr",
+      "url": "https://www.producthunt.com/products/bublr",
+      "source": "product_hunt",
+      "rank_now": 20,
+      "rank_prev": 21,
+      "rank_delta": -1,
+      "growth_score": 1,
+      "signal_note": "排名上升 1 位",
+      "new_entry": false,
+      "rank": 9
+    },
+    {
+      "name": "Scholar Search by Context.dev",
+      "url": "https://www.producthunt.com/products/context-dev",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "rank_prev": 22,
+      "rank_delta": -1,
+      "growth_score": 1,
+      "signal_note": "排名上升 1 位",
+      "new_entry": false,
+      "rank": 10
     }
   ],
   "new_entries": [
     {
-      "rank": 1,
-      "name": "SuperLocalMemory",
-      "url": "https://www.producthunt.com/products/superlocalmemory-v2",
+      "name": "Microsoft-Decision-1.1",
+      "url": "https://www.producthunt.com/products/microsoft-decision-1-1",
       "source": "product_hunt",
-      "rank_now": 1,
+      "rank_now": 26,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
       "signal_note": "新进榜",
-      "new_entry": true
+      "new_entry": true,
+      "rank": 1
+    },
+    {
+      "name": "DearDarling",
+      "url": "https://www.producthunt.com/products/deardarling",
+      "source": "product_hunt",
+      "rank_now": 27,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 2
+    },
+    {
+      "name": "Tano",
+      "url": "https://www.producthunt.com/products/tano",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 3
     }
   ],
-  "skipped": "insufficient_history"
+  "skipped": null
 }
