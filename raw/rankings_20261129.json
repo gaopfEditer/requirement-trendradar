@@ -1,247 +1,247 @@
 {
-  "run_id": "20261129-090532-8b018963",
-  "fetched_at": "2026-11-29 09:05:32 UTC+08:00",
+  "run_id": "20261129-210233-c9d16c72",
+  "fetched_at": "2026-11-29 21:02:33 UTC+08:00",
   "source_version": "producthunt-atom-feed-v1",
   "items": [
     {
-      "name": "GrayPass",
-      "url": "https://www.producthunt.com/products/graypass",
+      "name": "IconJar 3",
+      "url": "https://www.producthunt.com/products/iconjar",
       "source": "product_hunt",
       "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "Bento",
-      "url": "https://www.producthunt.com/products/bento-11",
+      "name": "Pulldog",
+      "url": "https://www.producthunt.com/products/pulldog",
       "source": "product_hunt",
       "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "Tano",
-      "url": "https://www.producthunt.com/products/tano",
+      "name": "Nextcloud Office Desktop",
+      "url": "https://www.producthunt.com/products/nextcloud",
       "source": "product_hunt",
       "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "gutcheck",
-      "url": "https://www.producthunt.com/products/gutcheck-2",
+      "name": "DissNation",
+      "url": "https://www.producthunt.com/products/dissnation",
       "source": "product_hunt",
       "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "Cognition SWE-2.1",
-      "url": "https://www.producthunt.com/products/cognition-swe-2-1",
+      "name": "AdsGroom",
+      "url": "https://www.producthunt.com/products/adsgroom",
       "source": "product_hunt",
       "rank_now": 5,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "RetainIQ",
-      "url": "https://www.producthunt.com/products/retainiq-2",
+      "name": "ContentIn for Agents",
+      "url": "https://www.producthunt.com/products/contentin",
       "source": "product_hunt",
       "rank_now": 6,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "overads.io",
-      "url": "https://www.producthunt.com/products/overads-io",
+      "name": "Yalqen Browser",
+      "url": "https://www.producthunt.com/products/yalqen-browser",
       "source": "product_hunt",
       "rank_now": 7,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "Superrelay",
-      "url": "https://www.producthunt.com/products/superrelay",
+      "name": "Bobble.do",
+      "url": "https://www.producthunt.com/products/bobble-do",
       "source": "product_hunt",
       "rank_now": 8,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "Microsoft-Decision-1.1",
-      "url": "https://www.producthunt.com/products/microsoft-decision-1-1",
+      "name": "Aide",
+      "url": "https://www.producthunt.com/products/aide-4",
       "source": "product_hunt",
       "rank_now": 9,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "airoom",
-      "url": "https://www.producthunt.com/products/airoom",
+      "name": "T-Scriptor for iPhone & iPad",
+      "url": "https://www.producthunt.com/products/t-scriptor",
       "source": "product_hunt",
       "rank_now": 10,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "NOVA",
-      "url": "https://www.producthunt.com/products/nova-26",
+      "name": "GLM-5.4",
+      "url": "https://www.producthunt.com/products/z-ai",
       "source": "product_hunt",
       "rank_now": 11,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "Dex Telemetry",
-      "url": "https://www.producthunt.com/products/dex-by-exmergo",
+      "name": "mellow",
+      "url": "https://www.producthunt.com/products/mellow-9",
       "source": "product_hunt",
       "rank_now": 12,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "RankTheSearch",
-      "url": "https://www.producthunt.com/products/rankthesearch",
+      "name": "Rudimate",
+      "url": "https://www.producthunt.com/products/rudimate",
       "source": "product_hunt",
       "rank_now": 13,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "Slopie",
-      "url": "https://www.producthunt.com/products/slopie",
+      "name": "Voice Cursor",
+      "url": "https://www.producthunt.com/products/voice-cursor",
       "source": "product_hunt",
       "rank_now": 14,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "DearDarling",
-      "url": "https://www.producthunt.com/products/deardarling",
+      "name": "curlr",
+      "url": "https://www.producthunt.com/products/curlr",
       "source": "product_hunt",
       "rank_now": 15,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
+    },
+    {
+      "name": "DeskVac",
+      "url": "https://www.producthunt.com/products/deskvac",
+      "source": "product_hunt",
+      "rank_now": 16,
+      "category_tags": [],
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
+    },
+    {
+      "name": "PostMount",
+      "url": "https://www.producthunt.com/products/postmount",
+      "source": "product_hunt",
+      "rank_now": 17,
+      "category_tags": [],
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
+    },
+    {
+      "name": "Nashra",
+      "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "category_tags": [],
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
+    },
+    {
+      "name": "Earth Now",
+      "url": "https://www.producthunt.com/products/earth-now",
+      "source": "product_hunt",
+      "rank_now": 19,
+      "category_tags": [],
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
+    },
+    {
+      "name": "Skillland",
+      "url": "https://www.producthunt.com/products/skillland",
+      "source": "product_hunt",
+      "rank_now": 20,
+      "category_tags": [],
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
+    },
+    {
+      "name": "Bublr",
+      "url": "https://www.producthunt.com/products/bublr",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "category_tags": [],
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
+    },
+    {
+      "name": "Scholar Search by Context.dev",
+      "url": "https://www.producthunt.com/products/context-dev",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "category_tags": [],
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
+    },
+    {
+      "name": "Munito AI",
+      "url": "https://www.producthunt.com/products/munito-ai",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
       "name": "ro",
       "url": "https://www.producthunt.com/products/ro",
       "source": "product_hunt",
-      "rank_now": 16,
-      "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
-    },
-    {
-      "name": "Tallhorn",
-      "url": "https://www.producthunt.com/products/tallhorn",
-      "source": "product_hunt",
-      "rank_now": 17,
-      "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
-    },
-    {
-      "name": "Stacktrace",
-      "url": "https://www.producthunt.com/products/stacktrace",
-      "source": "product_hunt",
-      "rank_now": 18,
-      "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
-    },
-    {
-      "name": "Wender Desktop",
-      "url": "https://www.producthunt.com/products/wender",
-      "source": "product_hunt",
-      "rank_now": 19,
-      "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
-    },
-    {
-      "name": "OpenCrawl",
-      "url": "https://www.producthunt.com/products/opencrawl",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
-    },
-    {
-      "name": "Wizstar R1",
-      "url": "https://www.producthunt.com/products/wizstar",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
-    },
-    {
-      "name": "snibl",
-      "url": "https://www.producthunt.com/products/snibl",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
-    },
-    {
-      "name": "RightFont 2026",
-      "url": "https://www.producthunt.com/products/rightfont",
-      "source": "product_hunt",
-      "rank_now": 23,
-      "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
-    },
-    {
-      "name": "Ploid",
-      "url": "https://www.producthunt.com/products/ploid",
-      "source": "product_hunt",
       "rank_now": 24,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "slay",
-      "url": "https://www.producthunt.com/products/slay-3",
+      "name": "RankTheSearch",
+      "url": "https://www.producthunt.com/products/rankthesearch",
       "source": "product_hunt",
       "rank_now": 25,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "Remove Silence",
-      "url": "https://www.producthunt.com/products/remove-silence",
+      "name": "gutcheck",
+      "url": "https://www.producthunt.com/products/gutcheck-2",
       "source": "product_hunt",
       "rank_now": 26,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "Spark AI",
-      "url": "https://www.producthunt.com/products/spark-ai-7",
+      "name": "NOVA",
+      "url": "https://www.producthunt.com/products/nova-26",
       "source": "product_hunt",
       "rank_now": 27,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "Onset",
-      "url": "https://www.producthunt.com/products/onset",
+      "name": "Bento",
+      "url": "https://www.producthunt.com/products/bento-11",
       "source": "product_hunt",
       "rank_now": 28,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "Form Action Store",
-      "url": "https://www.producthunt.com/products/form-action-store",
+      "name": "Cognition SWE-2.1",
+      "url": "https://www.producthunt.com/products/cognition-swe-2-1",
       "source": "product_hunt",
       "rank_now": 29,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
-      "name": "ChickyTutor",
-      "url": "https://www.producthunt.com/products/chickytutor",
+      "name": "RetainIQ",
+      "url": "https://www.producthunt.com/products/retainiq-2",
       "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-11-29 09:05:32 UTC+08:00"
+      "fetched_at": "2026-11-29 21:02:33 UTC+08:00"
     }
   ],
   "errors": []
