@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29 09:06:33 UTC+08:00",
-  "run_id": "20261129-090533-a931c242",
+  "updated_at": "2026-11-29 20:49:20 UTC+08:00",
+  "run_id": "20261129-204823-7eb9812e",
   "source_note": "Freelancer public API search; Fiverr public only; no login; no bid. HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests",
   "ingest": {
     "freelancer": {
       "queries": 42,
-      "fetched_projects": 31,
+      "fetched_projects": 33,
       "errors": []
     },
     "fiverr": {
@@ -16,6 +16,58 @@
     }
   },
   "jobs": [
+    {
+      "id": "fl-40841302",
+      "title": "Move Your Clients' Apps from Vercel/Supabase to DODIL - Paid per Client",
+      "url": "https://www.freelancer.com/projects/api-developmet/Migrate-Live-Client-Apps-DODIL",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "加固",
+      "keyword_tier": "tool",
+      "keyword_hits": [
+        "supabase",
+        "vercel",
+        "migrate"
+      ],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": true,
+          "reason": "命中tool: supabase, vercel, migrate"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": true,
+          "reason": "点名工具/可一句话说清交付"
+        },
+        {
+          "name": "一期",
+          "pass": true,
+          "reason": "可切 1–3 天可验收一期"
+        },
+        {
+          "name": "竞争",
+          "pass": true,
+          "reason": "投标数 74"
+        }
+      ],
+      "all_gates_pass": true,
+      "veto": null,
+      "recommend": true,
+      "recommend_note": "推荐投",
+      "budget_raw": "$30.0-1000.0",
+      "score": 120.0,
+      "fetched_at": "2026-11-29 20:49:10 UTC+08:00",
+      "proposals_count": 74,
+      "bid_count": 74,
+      "votes": null
+    },
     {
       "id": "fl-40839958",
       "title": "Business Booking Mobile App in FlutterFlow and Flutter with Supabase",
@@ -52,7 +104,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 57"
+          "reason": "投标数 61"
         }
       ],
       "all_gates_pass": false,
@@ -61,9 +113,9 @@
       "recommend_note": "三关未过：一期:看不出可切的一期",
       "budget_raw": "₹1500.0-12500.0",
       "score": 75.0,
-      "fetched_at": "2026-11-29 09:05:49 UTC+08:00",
-      "proposals_count": 57,
-      "bid_count": 57,
+      "fetched_at": "2026-11-29 20:48:38 UTC+08:00",
+      "proposals_count": 61,
+      "bid_count": 61,
       "votes": null
     },
     {
@@ -111,7 +163,7 @@
       "recommend_note": "三关未过：一期:看不出可切的一期; 竞争:投标过多（251≥100）",
       "budget_raw": "₹12500.0-37500.0",
       "score": 67.0,
-      "fetched_at": "2026-11-29 09:05:49 UTC+08:00",
+      "fetched_at": "2026-11-29 20:48:38 UTC+08:00",
       "proposals_count": 251,
       "bid_count": 251,
       "votes": null
@@ -161,7 +213,7 @@
       "recommend_note": "三关未过：竞争:投标过多（381≥100）",
       "budget_raw": "€250.0-750.0",
       "score": 67.0,
-      "fetched_at": "2026-11-29 09:06:05 UTC+08:00",
+      "fetched_at": "2026-11-29 20:48:53 UTC+08:00",
       "proposals_count": 381,
       "bid_count": 381,
       "votes": null
@@ -200,7 +252,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（311≥100）"
+          "reason": "投标过多（313≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -209,9 +261,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "€250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:42 UTC+08:00",
-      "proposals_count": 311,
-      "bid_count": 311,
+      "fetched_at": "2026-11-29 20:48:32 UTC+08:00",
+      "proposals_count": 313,
+      "bid_count": 313,
       "votes": null
     },
     {
@@ -257,57 +309,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹10000.0-50000.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:39 UTC+08:00",
+      "fetched_at": "2026-11-29 20:48:29 UTC+08:00",
       "proposals_count": 46,
       "bid_count": 46,
-      "votes": null
-    },
-    {
-      "id": "fl-40840604",
-      "title": "Bali Fitness Retreat Partnership",
-      "url": "https://www.freelancer.com/projects/social-media-marketing/Bali-Fitness-Retreat-Partnership",
-      "platform": "freelancer",
-      "status": "Open",
-      "is_open": true,
-      "track": "未知",
-      "keyword_tier": "none",
-      "keyword_hits": [],
-      "gates": [
-        {
-          "name": "关键词",
-          "pass": false,
-          "reason": "未命中嵌入/加固词"
-        },
-        {
-          "name": "预算",
-          "pass": true,
-          "reason": "有明确数字或区间"
-        },
-        {
-          "name": "清晰",
-          "pass": false,
-          "reason": "需求糊（说不清交付物）"
-        },
-        {
-          "name": "一期",
-          "pass": false,
-          "reason": "看不出可切的一期"
-        },
-        {
-          "name": "竞争",
-          "pass": true,
-          "reason": "投标数 12"
-        }
-      ],
-      "all_gates_pass": false,
-      "veto": null,
-      "recommend": false,
-      "recommend_note": "关键词未过",
-      "budget_raw": "$30.0-250.0",
-      "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:36 UTC+08:00",
-      "proposals_count": 12,
-      "bid_count": 12,
       "votes": null
     },
     {
@@ -353,9 +357,57 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹12500.0-37500.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:06:20 UTC+08:00",
+      "fetched_at": "2026-11-29 20:49:08 UTC+08:00",
       "proposals_count": 1,
       "bid_count": 1,
+      "votes": null
+    },
+    {
+      "id": "fl-40841032",
+      "title": "Build Mobile CRM Flow Web App",
+      "url": "https://www.freelancer.com/projects/google-sheets/Build-Mobile-CRM-Flow-Web",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "未知",
+      "keyword_tier": "none",
+      "keyword_hits": [],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": false,
+          "reason": "未命中嵌入/加固词"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": false,
+          "reason": "需求糊（说不清交付物）"
+        },
+        {
+          "name": "一期",
+          "pass": false,
+          "reason": "看不出可切的一期"
+        },
+        {
+          "name": "竞争",
+          "pass": true,
+          "reason": "投标数 47"
+        }
+      ],
+      "all_gates_pass": false,
+      "veto": null,
+      "recommend": false,
+      "recommend_note": "关键词未过",
+      "budget_raw": "₹5000.0-10000.0",
+      "score": 50.0,
+      "fetched_at": "2026-11-29 20:48:26 UTC+08:00",
+      "proposals_count": 47,
+      "bid_count": 47,
       "votes": null
     },
     {
@@ -392,7 +444,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（117≥100）"
+          "reason": "投标过多（118≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -401,9 +453,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹1500.0-12500.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:06:27 UTC+08:00",
-      "proposals_count": 117,
-      "bid_count": 117,
+      "fetched_at": "2026-11-29 20:49:14 UTC+08:00",
+      "proposals_count": 118,
+      "bid_count": 118,
       "votes": null
     },
     {
@@ -449,7 +501,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:06:27 UTC+08:00",
+      "fetched_at": "2026-11-29 20:49:14 UTC+08:00",
       "proposals_count": 12,
       "bid_count": 12,
       "votes": null
@@ -497,7 +549,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$5000.0-10000.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:49 UTC+08:00",
+      "fetched_at": "2026-11-29 20:48:38 UTC+08:00",
       "proposals_count": 260,
       "bid_count": 260,
       "votes": null
@@ -536,7 +588,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（315≥100）"
+          "reason": "投标过多（316≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -545,9 +597,57 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$30.0-250.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:33 UTC+08:00",
-      "proposals_count": 315,
-      "bid_count": 315,
+      "fetched_at": "2026-11-29 20:48:23 UTC+08:00",
+      "proposals_count": 316,
+      "bid_count": 316,
+      "votes": null
+    },
+    {
+      "id": "fl-40840869",
+      "title": "Dynamic Portfolio Site Redesign",
+      "url": "https://www.freelancer.com/projects/web-design/Dynamic-Portfolio-Site-Redesign",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "未知",
+      "keyword_tier": "none",
+      "keyword_hits": [],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": false,
+          "reason": "未命中嵌入/加固词"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": false,
+          "reason": "需求糊（说不清交付物）"
+        },
+        {
+          "name": "一期",
+          "pass": false,
+          "reason": "看不出可切的一期"
+        },
+        {
+          "name": "竞争",
+          "pass": true,
+          "reason": "投标数 57"
+        }
+      ],
+      "all_gates_pass": false,
+      "veto": null,
+      "recommend": false,
+      "recommend_note": "关键词未过",
+      "budget_raw": "₹600.0-1500.0",
+      "score": 50.0,
+      "fetched_at": "2026-11-29 20:48:26 UTC+08:00",
+      "proposals_count": 57,
+      "bid_count": 57,
       "votes": null
     },
     {
@@ -593,15 +693,63 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$5000.0-10000.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:06:27 UTC+08:00",
+      "fetched_at": "2026-11-29 20:49:14 UTC+08:00",
       "proposals_count": 6,
       "bid_count": 6,
       "votes": null
     },
     {
-      "id": "fl-40840601",
-      "title": "Health Insurance Lead-Gen Telecalling",
-      "url": "https://www.freelancer.com/projects/lead-generation/Health-Insurance-Lead-Gen-Telecalling",
+      "id": "fl-40841385",
+      "title": "Finalise Maison Swyft Retreat Website",
+      "url": "https://www.freelancer.com/projects/elementor/Finalise-Maison-Swyft-Retreat-Website",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "未知",
+      "keyword_tier": "none",
+      "keyword_hits": [],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": false,
+          "reason": "未命中嵌入/加固词"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": true,
+          "reason": "描述含可执行交付动词"
+        },
+        {
+          "name": "一期",
+          "pass": false,
+          "reason": "看不出可切的一期"
+        },
+        {
+          "name": "竞争",
+          "pass": false,
+          "reason": "投标过多（155≥100）"
+        }
+      ],
+      "all_gates_pass": false,
+      "veto": null,
+      "recommend": false,
+      "recommend_note": "关键词未过",
+      "budget_raw": "€250.0-750.0",
+      "score": 50.0,
+      "fetched_at": "2026-11-29 20:48:26 UTC+08:00",
+      "proposals_count": 155,
+      "bid_count": 155,
+      "votes": null
+    },
+    {
+      "id": "fl-40841102",
+      "title": "Find people abroad who want TCM treatment in China — $50 per completed first visit",
+      "url": "https://www.freelancer.com/projects/marketing/Find-people-abroad-who-want",
       "platform": "freelancer",
       "status": "Open",
       "is_open": true,
@@ -639,9 +787,9 @@
       "veto": null,
       "recommend": false,
       "recommend_note": "关键词未过",
-      "budget_raw": "₹400.0-750.0/hr",
+      "budget_raw": "$50.0-51.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:36 UTC+08:00",
+      "fetched_at": "2026-11-29 20:48:26 UTC+08:00",
       "proposals_count": 3,
       "bid_count": 3,
       "votes": null
@@ -680,7 +828,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（283≥100）"
+          "reason": "投标过多（284≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -689,9 +837,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$2.0-8.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:06:25 UTC+08:00",
-      "proposals_count": 283,
-      "bid_count": 283,
+      "fetched_at": "2026-11-29 20:49:12 UTC+08:00",
+      "proposals_count": 284,
+      "bid_count": 284,
       "votes": null
     },
     {
@@ -728,7 +876,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 70"
+          "reason": "投标偏多（83），谨慎"
         }
       ],
       "all_gates_pass": false,
@@ -737,63 +885,15 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$50.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:36 UTC+08:00",
-      "proposals_count": 70,
-      "bid_count": 70,
+      "fetched_at": "2026-11-29 20:48:38 UTC+08:00",
+      "proposals_count": 83,
+      "bid_count": 83,
       "votes": null
     },
     {
-      "id": "fl-40840579",
-      "title": "Marketplace Shopping & Delivery App",
-      "url": "https://www.freelancer.com/projects/flutter/Marketplace-Shopping-Delivery-App",
-      "platform": "freelancer",
-      "status": "Open",
-      "is_open": true,
-      "track": "未知",
-      "keyword_tier": "none",
-      "keyword_hits": [],
-      "gates": [
-        {
-          "name": "关键词",
-          "pass": false,
-          "reason": "未命中嵌入/加固词"
-        },
-        {
-          "name": "预算",
-          "pass": true,
-          "reason": "有明确数字或区间"
-        },
-        {
-          "name": "清晰",
-          "pass": false,
-          "reason": "需求糊（说不清交付物）"
-        },
-        {
-          "name": "一期",
-          "pass": false,
-          "reason": "无限范围/整盘产品倾向"
-        },
-        {
-          "name": "竞争",
-          "pass": true,
-          "reason": "投标数 50"
-        }
-      ],
-      "all_gates_pass": false,
-      "veto": null,
-      "recommend": false,
-      "recommend_note": "关键词未过",
-      "budget_raw": "₹12500.0-37500.0",
-      "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:36 UTC+08:00",
-      "proposals_count": 50,
-      "bid_count": 50,
-      "votes": null
-    },
-    {
-      "id": "fl-40840432",
-      "title": "Meta Ads for Plot Sales",
-      "url": "https://www.freelancer.com/projects/digital-marketing/Meta-Ads-for-Plot-Sales",
+      "id": "fl-40841037",
+      "title": "Mobile CRM Flow for Showroom",
+      "url": "https://www.freelancer.com/projects/google-sheets/Mobile-CRM-Flow-for-Showroom",
       "platform": "freelancer",
       "status": "Open",
       "is_open": true,
@@ -824,18 +924,18 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 16"
+          "reason": "投标数 25"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
       "recommend_note": "关键词未过",
-      "budget_raw": "₹5000.0-8000.0",
+      "budget_raw": "₹1000.0-3000.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:36 UTC+08:00",
-      "proposals_count": 16,
-      "bid_count": 16,
+      "fetched_at": "2026-11-29 20:48:26 UTC+08:00",
+      "proposals_count": 25,
+      "bid_count": 25,
       "votes": null
     },
     {
@@ -881,9 +981,57 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$5000.0-10000.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:49 UTC+08:00",
+      "fetched_at": "2026-11-29 20:48:38 UTC+08:00",
       "proposals_count": 80,
       "bid_count": 80,
+      "votes": null
+    },
+    {
+      "id": "fl-40841225",
+      "title": "Part-Time Chat Support Assistant",
+      "url": "https://www.freelancer.com/projects/customer-service/Part-Time-Chat-Support-Assistant",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "未知",
+      "keyword_tier": "none",
+      "keyword_hits": [],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": false,
+          "reason": "未命中嵌入/加固词"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": false,
+          "reason": "需求糊（说不清交付物）"
+        },
+        {
+          "name": "一期",
+          "pass": false,
+          "reason": "看不出可切的一期"
+        },
+        {
+          "name": "竞争",
+          "pass": true,
+          "reason": "投标数 3"
+        }
+      ],
+      "all_gates_pass": false,
+      "veto": null,
+      "recommend": false,
+      "recommend_note": "关键词未过",
+      "budget_raw": "$50.0",
+      "score": 50.0,
+      "fetched_at": "2026-11-29 20:48:26 UTC+08:00",
+      "proposals_count": 3,
+      "bid_count": 3,
       "votes": null
     },
     {
@@ -929,57 +1077,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$8.0-15.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:33 UTC+08:00",
+      "fetched_at": "2026-11-29 20:48:23 UTC+08:00",
       "proposals_count": 32,
       "bid_count": 32,
-      "votes": null
-    },
-    {
-      "id": "fl-40840688",
-      "title": "Promote Bali Fitness Retreat Bookings",
-      "url": "https://www.freelancer.com/projects/affiliate-marketing/Promote-Bali-Fitness-Retreat-Bookings",
-      "platform": "freelancer",
-      "status": "Open",
-      "is_open": true,
-      "track": "未知",
-      "keyword_tier": "none",
-      "keyword_hits": [],
-      "gates": [
-        {
-          "name": "关键词",
-          "pass": false,
-          "reason": "未命中嵌入/加固词"
-        },
-        {
-          "name": "预算",
-          "pass": true,
-          "reason": "有明确数字或区间"
-        },
-        {
-          "name": "清晰",
-          "pass": false,
-          "reason": "需求糊（说不清交付物）"
-        },
-        {
-          "name": "一期",
-          "pass": false,
-          "reason": "看不出可切的一期"
-        },
-        {
-          "name": "竞争",
-          "pass": true,
-          "reason": "投标数 4"
-        }
-      ],
-      "all_gates_pass": false,
-      "veto": null,
-      "recommend": false,
-      "recommend_note": "关键词未过",
-      "budget_raw": "$10.0-30.0",
-      "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:36 UTC+08:00",
-      "proposals_count": 4,
-      "bid_count": 4,
       "votes": null
     },
     {
@@ -1025,7 +1125,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹1250.0-2500.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:06:19 UTC+08:00",
+      "fetched_at": "2026-11-29 20:49:06 UTC+08:00",
       "proposals_count": 104,
       "bid_count": 104,
       "votes": null
@@ -1073,7 +1173,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$15.0-25.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:06:27 UTC+08:00",
+      "fetched_at": "2026-11-29 20:49:14 UTC+08:00",
       "proposals_count": 64,
       "bid_count": 64,
       "votes": null
@@ -1112,7 +1212,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标偏多（78），谨慎"
+          "reason": "投标偏多（79），谨慎"
         }
       ],
       "all_gates_pass": false,
@@ -1121,9 +1221,57 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$2000.0-4500.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:06:03 UTC+08:00",
-      "proposals_count": 78,
-      "bid_count": 78,
+      "fetched_at": "2026-11-29 20:48:52 UTC+08:00",
+      "proposals_count": 79,
+      "bid_count": 79,
+      "votes": null
+    },
+    {
+      "id": "fl-40841450",
+      "title": "Sales Partner | Wellness Websites | 10% Commission Only -- 2",
+      "url": "https://www.freelancer.com/projects/sales/Sales-Partner-Wellness-Websites-40841450",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "未知",
+      "keyword_tier": "none",
+      "keyword_hits": [],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": false,
+          "reason": "未命中嵌入/加固词"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": false,
+          "reason": "需求糊（说不清交付物）"
+        },
+        {
+          "name": "一期",
+          "pass": false,
+          "reason": "看不出可切的一期"
+        },
+        {
+          "name": "竞争",
+          "pass": true,
+          "reason": "投标数 1"
+        }
+      ],
+      "all_gates_pass": false,
+      "veto": null,
+      "recommend": false,
+      "recommend_note": "关键词未过",
+      "budget_raw": "$250.0-750.0",
+      "score": 50.0,
+      "fetched_at": "2026-11-29 20:48:26 UTC+08:00",
+      "proposals_count": 1,
+      "bid_count": 1,
       "votes": null
     },
     {
@@ -1160,7 +1308,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（208≥100）"
+          "reason": "投标过多（222≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -1169,57 +1317,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$25.0-50.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:06:27 UTC+08:00",
-      "proposals_count": 208,
-      "bid_count": 208,
-      "votes": null
-    },
-    {
-      "id": "fl-40840544",
-      "title": "SMS and Email Campaign Setup",
-      "url": "https://www.freelancer.com/projects/email-marketing/SMS-Email-Campaign-Setup",
-      "platform": "freelancer",
-      "status": "Open",
-      "is_open": true,
-      "track": "未知",
-      "keyword_tier": "none",
-      "keyword_hits": [],
-      "gates": [
-        {
-          "name": "关键词",
-          "pass": false,
-          "reason": "未命中嵌入/加固词"
-        },
-        {
-          "name": "预算",
-          "pass": true,
-          "reason": "有明确数字或区间"
-        },
-        {
-          "name": "清晰",
-          "pass": true,
-          "reason": "描述含可执行交付动词"
-        },
-        {
-          "name": "一期",
-          "pass": false,
-          "reason": "看不出可切的一期"
-        },
-        {
-          "name": "竞争",
-          "pass": true,
-          "reason": "投标数 71"
-        }
-      ],
-      "all_gates_pass": false,
-      "veto": null,
-      "recommend": false,
-      "recommend_note": "关键词未过",
-      "budget_raw": "$250.0-750.0",
-      "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:36 UTC+08:00",
-      "proposals_count": 71,
-      "bid_count": 71,
+      "fetched_at": "2026-11-29 20:49:14 UTC+08:00",
+      "proposals_count": 222,
+      "bid_count": 222,
       "votes": null
     },
     {
@@ -1256,7 +1356,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 39"
+          "reason": "投标数 40"
         }
       ],
       "all_gates_pass": false,
@@ -1265,9 +1365,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹1500.0-12500.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:33 UTC+08:00",
-      "proposals_count": 39,
-      "bid_count": 39,
+      "fetched_at": "2026-11-29 20:48:23 UTC+08:00",
+      "proposals_count": 40,
+      "bid_count": 40,
       "votes": null
     },
     {
@@ -1313,7 +1413,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹750.0-1250.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:06:03 UTC+08:00",
+      "fetched_at": "2026-11-29 20:48:52 UTC+08:00",
       "proposals_count": 11,
       "bid_count": 11,
       "votes": null
@@ -1361,7 +1461,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "£250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:06:25 UTC+08:00",
+      "fetched_at": "2026-11-29 20:49:12 UTC+08:00",
       "proposals_count": 24,
       "bid_count": 24,
       "votes": null
@@ -1400,7 +1500,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（112≥100）"
+          "reason": "投标过多（116≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -1409,9 +1509,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹1500.0-12500.0",
       "score": 50.0,
-      "fetched_at": "2026-11-29 09:05:49 UTC+08:00",
-      "proposals_count": 112,
-      "bid_count": 112,
+      "fetched_at": "2026-11-29 20:48:38 UTC+08:00",
+      "proposals_count": 116,
+      "bid_count": 116,
       "votes": null
     },
     {
@@ -1451,7 +1551,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（387≥100）"
+          "reason": "投标过多（388≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -1460,9 +1560,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$30.0-250.0",
       "score": 10.0,
-      "fetched_at": "2026-11-29 09:05:49 UTC+08:00",
-      "proposals_count": 387,
-      "bid_count": 387,
+      "fetched_at": "2026-11-29 20:48:38 UTC+08:00",
+      "proposals_count": 388,
+      "bid_count": 388,
       "votes": null
     },
     {
@@ -1501,7 +1601,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 32"
+          "reason": "投标数 49"
         }
       ],
       "all_gates_pass": false,
@@ -1510,9 +1610,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹37500.0-75000.0",
       "score": 10.0,
-      "fetched_at": "2026-11-29 09:05:36 UTC+08:00",
-      "proposals_count": 32,
-      "bid_count": 32,
+      "fetched_at": "2026-11-29 20:48:26 UTC+08:00",
+      "proposals_count": 49,
+      "bid_count": 49,
       "votes": null
     }
   ]
