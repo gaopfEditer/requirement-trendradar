@@ -1,157 +1,47 @@
 {
-  "updated_at": "2026-11-30 06:34:04 UTC+08:00",
+  "updated_at": "2026-11-30 14:59:08 UTC+08:00",
   "items": [
-    {
-      "name": "DissNation",
-      "url": "https://www.producthunt.com/products/dissnation",
-      "source": "product_hunt",
-      "rank_now": 1,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 4,
-      "rank_delta": -3,
-      "signal_note": "排名上升 3 位"
-    },
-    {
-      "name": "Bobble.do",
-      "url": "https://www.producthunt.com/products/bobble-do",
-      "source": "product_hunt",
-      "rank_now": 2,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 8,
-      "rank_delta": -6,
-      "signal_note": "排名上升 6 位"
-    },
-    {
-      "name": "T-Scriptor for iPhone & iPad",
-      "url": "https://www.producthunt.com/products/t-scriptor",
-      "source": "product_hunt",
-      "rank_now": 3,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 10,
-      "rank_delta": -7,
-      "signal_note": "排名上升 7 位"
-    },
-    {
-      "name": "DeskVac",
-      "url": "https://www.producthunt.com/products/deskvac",
-      "source": "product_hunt",
-      "rank_now": 4,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 16,
-      "rank_delta": -12,
-      "signal_note": "排名上升 12 位"
-    },
-    {
-      "name": "Rudimate",
-      "url": "https://www.producthunt.com/products/rudimate",
-      "source": "product_hunt",
-      "rank_now": 5,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 13,
-      "rank_delta": -8,
-      "signal_note": "排名上升 8 位"
-    },
     {
       "name": "Pulldog",
       "url": "https://www.producthunt.com/products/pulldog",
       "source": "product_hunt",
-      "rank_now": 6,
+      "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
       "rank_prev": 2,
-      "rank_delta": 4,
-      "signal_note": "排名下降 4 位"
-    },
-    {
-      "name": "Nextcloud Office Desktop",
-      "url": "https://www.producthunt.com/products/nextcloud",
-      "source": "product_hunt",
-      "rank_now": 7,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 3,
-      "rank_delta": 4,
-      "signal_note": "排名下降 4 位"
-    },
-    {
-      "name": "curlr",
-      "url": "https://www.producthunt.com/products/curlr",
-      "source": "product_hunt",
-      "rank_now": 8,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 15,
-      "rank_delta": -7,
-      "signal_note": "排名上升 7 位"
-    },
-    {
-      "name": "ContentIn for Agents",
-      "url": "https://www.producthunt.com/products/contentin",
-      "source": "product_hunt",
-      "rank_now": 9,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 6,
-      "rank_delta": 3,
-      "signal_note": "排名下降 3 位"
+      "rank_delta": -1,
+      "signal_note": "排名上升 1 位"
     },
     {
       "name": "Yalqen Browser",
       "url": "https://www.producthunt.com/products/yalqen-browser",
       "source": "product_hunt",
-      "rank_now": 10,
+      "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
       "rank_prev": 7,
-      "rank_delta": 3,
-      "signal_note": "排名下降 3 位"
-    },
-    {
-      "name": "Aide",
-      "url": "https://www.producthunt.com/products/aide-4",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 9,
-      "rank_delta": 2,
-      "signal_note": "排名下降 2 位"
-    },
-    {
-      "name": "GLM-5.4",
-      "url": "https://www.producthunt.com/products/z-ai",
-      "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 11,
-      "rank_delta": 1,
-      "signal_note": "排名下降 1 位"
+      "rank_delta": -5,
+      "signal_note": "排名上升 5 位"
     },
     {
       "name": "IconJar 3",
       "url": "https://www.producthunt.com/products/iconjar",
       "source": "product_hunt",
-      "rank_now": 13,
+      "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
       "rank_prev": 1,
-      "rank_delta": 12,
-      "signal_note": "排名下降 12 位"
+      "rank_delta": 2,
+      "signal_note": "排名下降 2 位"
     },
     {
-      "name": "Earth Now",
-      "url": "https://www.producthunt.com/products/earth-now",
+      "name": "Aide",
+      "url": "https://www.producthunt.com/products/aide-4",
       "source": "product_hunt",
-      "rank_now": 14,
+      "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 19,
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 9,
       "rank_delta": -5,
       "signal_note": "排名上升 5 位"
     },
@@ -159,78 +49,188 @@
       "name": "Voice Cursor",
       "url": "https://www.producthunt.com/products/voice-cursor",
       "source": "product_hunt",
-      "rank_now": 15,
+      "rank_now": 5,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
       "rank_prev": 14,
-      "rank_delta": 1,
-      "signal_note": "排名下降 1 位"
+      "rank_delta": -9,
+      "signal_note": "排名上升 9 位"
     },
     {
-      "name": "Nashra",
-      "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
+      "name": "Earth Now",
+      "url": "https://www.producthunt.com/products/earth-now",
       "source": "product_hunt",
-      "rank_now": 16,
+      "rank_now": 6,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 18,
-      "rank_delta": -2,
-      "signal_note": "排名上升 2 位"
-    },
-    {
-      "name": "AdsGroom",
-      "url": "https://www.producthunt.com/products/adsgroom",
-      "source": "product_hunt",
-      "rank_now": 17,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 5,
-      "rank_delta": 12,
-      "signal_note": "排名下降 12 位"
-    },
-    {
-      "name": "PostMount",
-      "url": "https://www.producthunt.com/products/postmount",
-      "source": "product_hunt",
-      "rank_now": 18,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 17,
-      "rank_delta": 1,
-      "signal_note": "排名下降 1 位"
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 19,
+      "rank_delta": -13,
+      "signal_note": "排名上升 13 位"
     },
     {
       "name": "mellow",
       "url": "https://www.producthunt.com/products/mellow-9",
       "source": "product_hunt",
-      "rank_now": 19,
+      "rank_now": 7,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
       "rank_prev": 12,
+      "rank_delta": -5,
+      "signal_note": "排名上升 5 位"
+    },
+    {
+      "name": "GLM-5.4",
+      "url": "https://www.producthunt.com/products/z-ai",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 11,
+      "rank_delta": -3,
+      "signal_note": "排名上升 3 位"
+    },
+    {
+      "name": "curlr",
+      "url": "https://www.producthunt.com/products/curlr",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 15,
+      "rank_delta": -6,
+      "signal_note": "排名上升 6 位"
+    },
+    {
+      "name": "Nextcloud Office Desktop",
+      "url": "https://www.producthunt.com/products/nextcloud",
+      "source": "product_hunt",
+      "rank_now": 10,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 3,
       "rank_delta": 7,
       "signal_note": "排名下降 7 位"
     },
     {
-      "name": "Bublr",
-      "url": "https://www.producthunt.com/products/bublr",
+      "name": "T-Scriptor for iPhone & iPad",
+      "url": "https://www.producthunt.com/products/t-scriptor",
       "source": "product_hunt",
-      "rank_now": 20,
+      "rank_now": 11,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 21,
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 10,
+      "rank_delta": 1,
+      "signal_note": "排名下降 1 位"
+    },
+    {
+      "name": "PostMount",
+      "url": "https://www.producthunt.com/products/postmount",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 17,
+      "rank_delta": -5,
+      "signal_note": "排名上升 5 位"
+    },
+    {
+      "name": "Nashra",
+      "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
+      "source": "product_hunt",
+      "rank_now": 13,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 18,
+      "rank_delta": -5,
+      "signal_note": "排名上升 5 位"
+    },
+    {
+      "name": "ContentIn for Agents",
+      "url": "https://www.producthunt.com/products/contentin",
+      "source": "product_hunt",
+      "rank_now": 14,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 6,
+      "rank_delta": 8,
+      "signal_note": "排名下降 8 位"
+    },
+    {
+      "name": "DeskVac",
+      "url": "https://www.producthunt.com/products/deskvac",
+      "source": "product_hunt",
+      "rank_now": 15,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 16,
       "rank_delta": -1,
       "signal_note": "排名上升 1 位"
+    },
+    {
+      "name": "Bobble.do",
+      "url": "https://www.producthunt.com/products/bobble-do",
+      "source": "product_hunt",
+      "rank_now": 16,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 8,
+      "rank_delta": 8,
+      "signal_note": "排名下降 8 位"
+    },
+    {
+      "name": "Rudimate",
+      "url": "https://www.producthunt.com/products/rudimate",
+      "source": "product_hunt",
+      "rank_now": 17,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 13,
+      "rank_delta": 4,
+      "signal_note": "排名下降 4 位"
+    },
+    {
+      "name": "DissNation",
+      "url": "https://www.producthunt.com/products/dissnation",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 4,
+      "rank_delta": 14,
+      "signal_note": "排名下降 14 位"
+    },
+    {
+      "name": "AdsGroom",
+      "url": "https://www.producthunt.com/products/adsgroom",
+      "source": "product_hunt",
+      "rank_now": 19,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 5,
+      "rank_delta": 14,
+      "signal_note": "排名下降 14 位"
     },
     {
       "name": "Scholar Search by Context.dev",
       "url": "https://www.producthunt.com/products/context-dev",
       "source": "product_hunt",
+      "rank_now": 20,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 22,
+      "rank_delta": -2,
+      "signal_note": "排名上升 2 位"
+    },
+    {
+      "name": "Bublr",
+      "url": "https://www.producthunt.com/products/bublr",
+      "source": "product_hunt",
       "rank_now": 21,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 22,
-      "rank_delta": -1,
-      "signal_note": "排名上升 1 位"
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 21,
+      "rank_delta": 0,
+      "signal_note": "持平"
     },
     {
       "name": "Munito AI",
@@ -238,7 +238,7 @@
       "source": "product_hunt",
       "rank_now": 22,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
       "rank_prev": 23,
       "rank_delta": -1,
       "signal_note": "排名上升 1 位"
@@ -249,87 +249,87 @@
       "source": "product_hunt",
       "rank_now": 23,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
       "rank_prev": 20,
       "rank_delta": 3,
       "signal_note": "排名下降 3 位"
     },
     {
-      "name": "ro",
-      "url": "https://www.producthunt.com/products/ro",
-      "source": "product_hunt",
-      "rank_now": 24,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 24,
-      "rank_delta": 0,
-      "signal_note": "持平"
-    },
-    {
-      "name": "RankTheSearch",
-      "url": "https://www.producthunt.com/products/rankthesearch",
-      "source": "product_hunt",
-      "rank_now": 25,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 25,
-      "rank_delta": 0,
-      "signal_note": "持平"
-    },
-    {
-      "name": "Microsoft-Decision-1.1",
-      "url": "https://www.producthunt.com/products/microsoft-decision-1-1",
-      "source": "product_hunt",
-      "rank_now": 26,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "DearDarling",
-      "url": "https://www.producthunt.com/products/deardarling",
-      "source": "product_hunt",
-      "rank_now": 27,
-      "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
       "name": "Tano",
       "url": "https://www.producthunt.com/products/tano",
       "source": "product_hunt",
-      "rank_now": 28,
+      "rank_now": 24,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
       "rank_prev": null,
       "rank_delta": null,
       "signal_note": "新进榜"
     },
     {
-      "name": "Cognition SWE-2.1",
-      "url": "https://www.producthunt.com/products/cognition-swe-2-1",
+      "name": "gutcheck",
+      "url": "https://www.producthunt.com/products/gutcheck-2",
       "source": "product_hunt",
-      "rank_now": 29,
+      "rank_now": 25,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 29,
-      "rank_delta": 0,
-      "signal_note": "持平"
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 26,
+      "rank_delta": -1,
+      "signal_note": "排名上升 1 位"
+    },
+    {
+      "name": "Dex Telemetry",
+      "url": "https://www.producthunt.com/products/dex-by-exmergo",
+      "source": "product_hunt",
+      "rank_now": 26,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
     },
     {
       "name": "NOVA",
       "url": "https://www.producthunt.com/products/nova-26",
       "source": "product_hunt",
+      "rank_now": 27,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 27,
+      "rank_delta": 0,
+      "signal_note": "持平"
+    },
+    {
+      "name": "Cognition SWE-2.1",
+      "url": "https://www.producthunt.com/products/cognition-swe-2-1",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 29,
+      "rank_delta": -1,
+      "signal_note": "排名上升 1 位"
+    },
+    {
+      "name": "ro",
+      "url": "https://www.producthunt.com/products/ro",
+      "source": "product_hunt",
+      "rank_now": 29,
+      "category_tags": [],
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": 24,
+      "rank_delta": 5,
+      "signal_note": "排名下降 5 位"
+    },
+    {
+      "name": "DearDarling",
+      "url": "https://www.producthunt.com/products/deardarling",
+      "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
-      "rank_prev": 27,
-      "rank_delta": 3,
-      "signal_note": "排名下降 3 位"
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
     },
     {
       "name": "Manual SEO Tool",
@@ -340,7 +340,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
       "rank_prev": 15,
       "rank_delta": 0,
       "signal_note": "持平"
@@ -353,21 +353,21 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00",
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00",
       "rank_prev": 22,
       "rank_delta": 0,
       "signal_note": "持平"
     },
     {
-      "name": "gutcheck",
+      "name": "RankTheSearch",
       "url": "",
       "source": "product_hunt",
       "rank_now": null,
-      "rank_prev": 26,
+      "rank_prev": 25,
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00"
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00"
     },
     {
       "name": "Bento",
@@ -378,7 +378,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00"
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00"
     },
     {
       "name": "RetainIQ",
@@ -389,7 +389,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-11-30 06:34:04 UTC+08:00"
+      "fetched_at": "2026-11-30 14:59:08 UTC+08:00"
     }
   ]
 }
