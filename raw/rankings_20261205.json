@@ -1,119 +1,119 @@
 {
-  "run_id": "20261205-042950-735050d9",
-  "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
+  "run_id": "20261205-144241-145e8aa0",
+  "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
   "source_version": "producthunt-atom-feed-v1",
   "items": [
-    {
-      "name": "Pictory",
-      "url": "https://www.producthunt.com/products/pictory",
-      "source": "product_hunt",
-      "rank_now": 1,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
     {
       "name": "Mikama for Stripe",
       "url": "https://www.producthunt.com/products/mikama-for-stripe",
       "source": "product_hunt",
-      "rank_now": 2,
+      "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "MAI Transcribe 2.5",
-      "url": "https://www.producthunt.com/products/mai-image-2-3",
-      "source": "product_hunt",
-      "rank_now": 3,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "Doodle 1.0 for Windows",
-      "url": "https://www.producthunt.com/products/doodle-5",
-      "source": "product_hunt",
-      "rank_now": 4,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
       "name": "finerd split",
       "url": "https://www.producthunt.com/products/finerd-split",
       "source": "product_hunt",
-      "rank_now": 5,
+      "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "MiniMax M4",
-      "url": "https://www.producthunt.com/products/minimax",
-      "source": "product_hunt",
-      "rank_now": 6,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "Deeta",
-      "url": "https://www.producthunt.com/products/deeta",
-      "source": "product_hunt",
-      "rank_now": 7,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "Otari by Mozilla AI",
-      "url": "https://www.producthunt.com/products/mozilla-ai",
-      "source": "product_hunt",
-      "rank_now": 8,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "SoduWork",
-      "url": "https://www.producthunt.com/products/soduwork",
-      "source": "product_hunt",
-      "rank_now": 9,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "Laravel Rust",
-      "url": "https://www.producthunt.com/products/laravel-framework",
-      "source": "product_hunt",
-      "rank_now": 10,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "Google Search Console AI Insights",
-      "url": "https://www.producthunt.com/products/google",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "Padistry",
-      "url": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
-      "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
       "name": "NotchOne",
       "url": "https://www.producthunt.com/products/notchone",
       "source": "product_hunt",
-      "rank_now": 13,
+      "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
-      "name": "Ripply Notes",
-      "url": "https://www.producthunt.com/products/ripply-notes",
+      "name": "Pictory",
+      "url": "https://www.producthunt.com/products/pictory",
+      "source": "product_hunt",
+      "rank_now": 4,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Padistry",
+      "url": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Otari by Mozilla AI",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Doodle 1.0 for Windows",
+      "url": "https://www.producthunt.com/products/doodle-5",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Laravel Rust",
+      "url": "https://www.producthunt.com/products/laravel-framework",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Laravel Go",
+      "url": "https://www.producthunt.com/products/laravel-framework",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Zeniscan",
+      "url": "https://www.producthunt.com/products/zeniscan",
+      "source": "product_hunt",
+      "rank_now": 10,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "MAI Transcribe 2.5",
+      "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "source": "product_hunt",
+      "rank_now": 11,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Deeta",
+      "url": "https://www.producthunt.com/products/deeta",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "MiniMax M4",
+      "url": "https://www.producthunt.com/products/minimax",
+      "source": "product_hunt",
+      "rank_now": 13,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Notchy",
+      "url": "https://www.producthunt.com/products/notchy-2",
       "source": "product_hunt",
       "rank_now": 14,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
       "name": "Glen",
@@ -121,127 +121,127 @@
       "source": "product_hunt",
       "rank_now": 15,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
-      "name": "Laravel Go",
-      "url": "https://www.producthunt.com/products/laravel-framework",
+      "name": "SoduWork",
+      "url": "https://www.producthunt.com/products/soduwork",
       "source": "product_hunt",
       "rank_now": 16,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
-      "name": "Daymoon",
-      "url": "https://www.producthunt.com/products/daymoon",
+      "name": "Google Search Console AI Insights",
+      "url": "https://www.producthunt.com/products/google",
       "source": "product_hunt",
       "rank_now": 17,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "Zeniscan",
-      "url": "https://www.producthunt.com/products/zeniscan",
-      "source": "product_hunt",
-      "rank_now": 18,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "sploithound",
-      "url": "https://www.producthunt.com/products/sploithound",
-      "source": "product_hunt",
-      "rank_now": 19,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "AI Mobile Testing",
-      "url": "https://www.producthunt.com/products/qa-tech",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "Capies",
-      "url": "https://www.producthunt.com/products/capies",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "Netclicker",
-      "url": "https://www.producthunt.com/products/netclicker",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
       "name": "Stuck Hunt",
       "url": "https://www.producthunt.com/products/stuck-hunt",
       "source": "product_hunt",
-      "rank_now": 23,
+      "rank_now": 18,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Ripply Notes",
+      "url": "https://www.producthunt.com/products/ripply-notes",
+      "source": "product_hunt",
+      "rank_now": 19,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
       "name": "Chrupio",
       "url": "https://www.producthunt.com/products/chrupio",
       "source": "product_hunt",
-      "rank_now": 24,
+      "rank_now": 20,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
-      "name": "Notchy",
-      "url": "https://www.producthunt.com/products/notchy-2",
+      "name": "AI Mobile Testing",
+      "url": "https://www.producthunt.com/products/qa-tech",
       "source": "product_hunt",
-      "rank_now": 25,
+      "rank_now": 21,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
       "name": "Duospot",
       "url": "https://www.producthunt.com/products/duospot",
       "source": "product_hunt",
+      "rank_now": 22,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Daymoon",
+      "url": "https://www.producthunt.com/products/daymoon",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Netclicker",
+      "url": "https://www.producthunt.com/products/netclicker",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "sploithound",
+      "url": "https://www.producthunt.com/products/sploithound",
+      "source": "product_hunt",
+      "rank_now": 25,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Capies",
+      "url": "https://www.producthunt.com/products/capies",
+      "source": "product_hunt",
       "rank_now": 26,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "Heatglass",
-      "url": "https://www.producthunt.com/products/heatglass",
-      "source": "product_hunt",
-      "rank_now": 27,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "Propello",
-      "url": "https://www.producthunt.com/products/propello-2",
-      "source": "product_hunt",
-      "rank_now": 28,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
-    },
-    {
-      "name": "Rho SAFEs",
-      "url": "https://www.producthunt.com/products/rho",
-      "source": "product_hunt",
-      "rank_now": 29,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
       "name": "Invio Xero MCP Connector",
       "url": "https://www.producthunt.com/products/invio-xero-mcp-connector",
       "source": "product_hunt",
+      "rank_now": 27,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Experiential Observability",
+      "url": "https://www.producthunt.com/products/experiential-labs",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "1send",
+      "url": "https://www.producthunt.com/products/1send",
+      "source": "product_hunt",
+      "rank_now": 29,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Thren",
+      "url": "https://www.producthunt.com/products/thren",
+      "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     }
   ],
   "errors": []

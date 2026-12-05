@@ -1,159 +1,159 @@
 {
-  "updated_at": "2026-12-05 04:29:50 UTC+08:00",
+  "updated_at": "2026-12-05 14:42:41 UTC+08:00",
   "items": [
-    {
-      "name": "Pictory",
-      "url": "https://www.producthunt.com/products/pictory",
-      "source": "product_hunt",
-      "rank_now": 1,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 15,
-      "rank_delta": -14,
-      "signal_note": "排名上升 14 位"
-    },
     {
       "name": "Mikama for Stripe",
       "url": "https://www.producthunt.com/products/mikama-for-stripe",
       "source": "product_hunt",
-      "rank_now": 2,
+      "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
       "rank_prev": 18,
-      "rank_delta": -16,
-      "signal_note": "排名上升 16 位"
-    },
-    {
-      "name": "MAI Transcribe 2.5",
-      "url": "https://www.producthunt.com/products/mai-image-2-3",
-      "source": "product_hunt",
-      "rank_now": 3,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 11,
-      "rank_delta": -8,
-      "signal_note": "排名上升 8 位"
-    },
-    {
-      "name": "Doodle 1.0 for Windows",
-      "url": "https://www.producthunt.com/products/doodle-5",
-      "source": "product_hunt",
-      "rank_now": 4,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 6,
-      "rank_delta": -2,
-      "signal_note": "排名上升 2 位"
+      "rank_delta": -17,
+      "signal_note": "排名上升 17 位"
     },
     {
       "name": "finerd split",
       "url": "https://www.producthunt.com/products/finerd-split",
       "source": "product_hunt",
-      "rank_now": 5,
+      "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
       "rank_prev": 3,
-      "rank_delta": 2,
-      "signal_note": "排名下降 2 位"
-    },
-    {
-      "name": "MiniMax M4",
-      "url": "https://www.producthunt.com/products/minimax",
-      "source": "product_hunt",
-      "rank_now": 6,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 7,
       "rank_delta": -1,
       "signal_note": "排名上升 1 位"
-    },
-    {
-      "name": "Deeta",
-      "url": "https://www.producthunt.com/products/deeta",
-      "source": "product_hunt",
-      "rank_now": 7,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 9,
-      "rank_delta": -2,
-      "signal_note": "排名上升 2 位"
-    },
-    {
-      "name": "Otari by Mozilla AI",
-      "url": "https://www.producthunt.com/products/mozilla-ai",
-      "source": "product_hunt",
-      "rank_now": 8,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 19,
-      "rank_delta": -11,
-      "signal_note": "排名上升 11 位"
-    },
-    {
-      "name": "SoduWork",
-      "url": "https://www.producthunt.com/products/soduwork",
-      "source": "product_hunt",
-      "rank_now": 9,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 24,
-      "rank_delta": -15,
-      "signal_note": "排名上升 15 位"
-    },
-    {
-      "name": "Laravel Rust",
-      "url": "https://www.producthunt.com/products/laravel-framework",
-      "source": "product_hunt",
-      "rank_now": 10,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 21,
-      "rank_delta": -11,
-      "signal_note": "排名上升 11 位"
-    },
-    {
-      "name": "Google Search Console AI Insights",
-      "url": "https://www.producthunt.com/products/google",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 23,
-      "rank_delta": -12,
-      "signal_note": "排名上升 12 位"
-    },
-    {
-      "name": "Padistry",
-      "url": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
-      "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 2,
-      "rank_delta": 10,
-      "signal_note": "排名下降 10 位"
     },
     {
       "name": "NotchOne",
       "url": "https://www.producthunt.com/products/notchone",
       "source": "product_hunt",
-      "rank_now": 13,
+      "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
       "rank_prev": 14,
-      "rank_delta": -1,
-      "signal_note": "排名上升 1 位"
+      "rank_delta": -11,
+      "signal_note": "排名上升 11 位"
     },
     {
-      "name": "Ripply Notes",
-      "url": "https://www.producthunt.com/products/ripply-notes",
+      "name": "Pictory",
+      "url": "https://www.producthunt.com/products/pictory",
+      "source": "product_hunt",
+      "rank_now": 4,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 15,
+      "rank_delta": -11,
+      "signal_note": "排名上升 11 位"
+    },
+    {
+      "name": "Padistry",
+      "url": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 2,
+      "rank_delta": 3,
+      "signal_note": "排名下降 3 位"
+    },
+    {
+      "name": "Otari by Mozilla AI",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 19,
+      "rank_delta": -13,
+      "signal_note": "排名上升 13 位"
+    },
+    {
+      "name": "Doodle 1.0 for Windows",
+      "url": "https://www.producthunt.com/products/doodle-5",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 6,
+      "rank_delta": 1,
+      "signal_note": "排名下降 1 位"
+    },
+    {
+      "name": "Laravel Rust",
+      "url": "https://www.producthunt.com/products/laravel-framework",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 21,
+      "rank_delta": -13,
+      "signal_note": "排名上升 13 位"
+    },
+    {
+      "name": "Laravel Go",
+      "url": "https://www.producthunt.com/products/laravel-framework",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 4,
+      "rank_delta": 5,
+      "signal_note": "排名下降 5 位"
+    },
+    {
+      "name": "Zeniscan",
+      "url": "https://www.producthunt.com/products/zeniscan",
+      "source": "product_hunt",
+      "rank_now": 10,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 16,
+      "rank_delta": -6,
+      "signal_note": "排名上升 6 位"
+    },
+    {
+      "name": "MAI Transcribe 2.5",
+      "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "source": "product_hunt",
+      "rank_now": 11,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 11,
+      "rank_delta": 0,
+      "signal_note": "持平"
+    },
+    {
+      "name": "Deeta",
+      "url": "https://www.producthunt.com/products/deeta",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 9,
+      "rank_delta": 3,
+      "signal_note": "排名下降 3 位"
+    },
+    {
+      "name": "MiniMax M4",
+      "url": "https://www.producthunt.com/products/minimax",
+      "source": "product_hunt",
+      "rank_now": 13,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 7,
+      "rank_delta": 6,
+      "signal_note": "排名下降 6 位"
+    },
+    {
+      "name": "Notchy",
+      "url": "https://www.producthunt.com/products/notchy-2",
       "source": "product_hunt",
       "rank_now": 14,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 27,
-      "rank_delta": -13,
-      "signal_note": "排名上升 13 位"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 12,
+      "rank_delta": 2,
+      "signal_note": "排名下降 2 位"
     },
     {
       "name": "Glen",
@@ -161,172 +161,172 @@
       "source": "product_hunt",
       "rank_now": 15,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
       "rank_prev": 17,
       "rank_delta": -2,
       "signal_note": "排名上升 2 位"
     },
     {
-      "name": "Laravel Go",
-      "url": "https://www.producthunt.com/products/laravel-framework",
+      "name": "SoduWork",
+      "url": "https://www.producthunt.com/products/soduwork",
       "source": "product_hunt",
       "rank_now": 16,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 4,
-      "rank_delta": 12,
-      "signal_note": "排名下降 12 位"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 24,
+      "rank_delta": -8,
+      "signal_note": "排名上升 8 位"
     },
     {
-      "name": "Daymoon",
-      "url": "https://www.producthunt.com/products/daymoon",
+      "name": "Google Search Console AI Insights",
+      "url": "https://www.producthunt.com/products/google",
       "source": "product_hunt",
       "rank_now": 17,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 5,
-      "rank_delta": 12,
-      "signal_note": "排名下降 12 位"
-    },
-    {
-      "name": "Zeniscan",
-      "url": "https://www.producthunt.com/products/zeniscan",
-      "source": "product_hunt",
-      "rank_now": 18,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 16,
-      "rank_delta": 2,
-      "signal_note": "排名下降 2 位"
-    },
-    {
-      "name": "sploithound",
-      "url": "https://www.producthunt.com/products/sploithound",
-      "source": "product_hunt",
-      "rank_now": 19,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 26,
-      "rank_delta": -7,
-      "signal_note": "排名上升 7 位"
-    },
-    {
-      "name": "AI Mobile Testing",
-      "url": "https://www.producthunt.com/products/qa-tech",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 22,
-      "rank_delta": -2,
-      "signal_note": "排名上升 2 位"
-    },
-    {
-      "name": "Capies",
-      "url": "https://www.producthunt.com/products/capies",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 20,
-      "rank_delta": 1,
-      "signal_note": "排名下降 1 位"
-    },
-    {
-      "name": "Netclicker",
-      "url": "https://www.producthunt.com/products/netclicker",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 1,
-      "rank_delta": 21,
-      "signal_note": "排名下降 21 位"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 23,
+      "rank_delta": -6,
+      "signal_note": "排名上升 6 位"
     },
     {
       "name": "Stuck Hunt",
       "url": "https://www.producthunt.com/products/stuck-hunt",
       "source": "product_hunt",
-      "rank_now": 23,
+      "rank_now": 18,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
       "rank_prev": 25,
-      "rank_delta": -2,
-      "signal_note": "排名上升 2 位"
+      "rank_delta": -7,
+      "signal_note": "排名上升 7 位"
+    },
+    {
+      "name": "Ripply Notes",
+      "url": "https://www.producthunt.com/products/ripply-notes",
+      "source": "product_hunt",
+      "rank_now": 19,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 27,
+      "rank_delta": -8,
+      "signal_note": "排名上升 8 位"
     },
     {
       "name": "Chrupio",
       "url": "https://www.producthunt.com/products/chrupio",
       "source": "product_hunt",
-      "rank_now": 24,
+      "rank_now": 20,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
       "rank_prev": 10,
-      "rank_delta": 14,
-      "signal_note": "排名下降 14 位"
+      "rank_delta": 10,
+      "signal_note": "排名下降 10 位"
     },
     {
-      "name": "Notchy",
-      "url": "https://www.producthunt.com/products/notchy-2",
+      "name": "AI Mobile Testing",
+      "url": "https://www.producthunt.com/products/qa-tech",
       "source": "product_hunt",
-      "rank_now": 25,
+      "rank_now": 21,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 12,
-      "rank_delta": 13,
-      "signal_note": "排名下降 13 位"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 22,
+      "rank_delta": -1,
+      "signal_note": "排名上升 1 位"
     },
     {
       "name": "Duospot",
       "url": "https://www.producthunt.com/products/duospot",
       "source": "product_hunt",
-      "rank_now": 26,
+      "rank_now": 22,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
       "rank_prev": 8,
+      "rank_delta": 14,
+      "signal_note": "排名下降 14 位"
+    },
+    {
+      "name": "Daymoon",
+      "url": "https://www.producthunt.com/products/daymoon",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 5,
       "rank_delta": 18,
       "signal_note": "排名下降 18 位"
     },
     {
-      "name": "Heatglass",
-      "url": "https://www.producthunt.com/products/heatglass",
+      "name": "Netclicker",
+      "url": "https://www.producthunt.com/products/netclicker",
       "source": "product_hunt",
-      "rank_now": 27,
+      "rank_now": 24,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 29,
-      "rank_delta": -2,
-      "signal_note": "排名上升 2 位"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 1,
+      "rank_delta": 23,
+      "signal_note": "排名下降 23 位"
     },
     {
-      "name": "Propello",
-      "url": "https://www.producthunt.com/products/propello-2",
+      "name": "sploithound",
+      "url": "https://www.producthunt.com/products/sploithound",
       "source": "product_hunt",
-      "rank_now": 28,
+      "rank_now": 25,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": 28,
-      "rank_delta": 0,
-      "signal_note": "持平"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 26,
+      "rank_delta": -1,
+      "signal_note": "排名上升 1 位"
     },
     {
-      "name": "Rho SAFEs",
-      "url": "https://www.producthunt.com/products/rho",
+      "name": "Capies",
+      "url": "https://www.producthunt.com/products/capies",
       "source": "product_hunt",
-      "rank_now": 29,
+      "rank_now": 26,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": 20,
+      "rank_delta": 6,
+      "signal_note": "排名下降 6 位"
     },
     {
       "name": "Invio Xero MCP Connector",
       "url": "https://www.producthunt.com/products/invio-xero-mcp-connector",
       "source": "product_hunt",
+      "rank_now": 27,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "Experiential Observability",
+      "url": "https://www.producthunt.com/products/experiential-labs",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "1send",
+      "url": "https://www.producthunt.com/products/1send",
+      "source": "product_hunt",
+      "rank_now": 29,
+      "category_tags": [],
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "Thren",
+      "url": "https://www.producthunt.com/products/thren",
+      "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
       "rank_prev": null,
       "rank_delta": null,
       "signal_note": "新进榜"
@@ -340,7 +340,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
       "rank_prev": 15,
       "rank_delta": 0,
       "signal_note": "持平"
@@ -353,7 +353,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00",
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00",
       "rank_prev": 22,
       "rank_delta": 0,
       "signal_note": "持平"
@@ -367,7 +367,29 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Propello",
+      "url": "",
+      "source": "product_hunt",
+      "rank_now": null,
+      "rank_prev": 28,
+      "rank_delta": null,
+      "category_tags": [],
+      "signal_note": "掉出榜",
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
+    },
+    {
+      "name": "Heatglass",
+      "url": "",
+      "source": "product_hunt",
+      "rank_now": null,
+      "rank_prev": 29,
+      "rank_delta": null,
+      "category_tags": [],
+      "signal_note": "掉出榜",
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     },
     {
       "name": "Loupe",
@@ -378,7 +400,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-05 04:29:50 UTC+08:00"
+      "fetched_at": "2026-12-05 14:42:41 UTC+08:00"
     }
   ]
 }
