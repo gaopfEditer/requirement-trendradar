@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 21:00:16 UTC+08:00",
-  "run_id": "20261206-205919-04bb5165",
+  "updated_at": "2026-12-07 06:32:52 UTC+08:00",
+  "run_id": "20261207-063152-bd867ebf",
   "source_note": "Freelancer public API search; Fiverr public only; no login; no bid. HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests",
   "ingest": {
     "freelancer": {
       "queries": 42,
-      "fetched_projects": 29,
+      "fetched_projects": 30,
       "errors": []
     },
     "fiverr": {
@@ -53,24 +53,24 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（121≥100）"
+          "reason": "投标过多（122≥100）"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
-      "recommend_note": "三关未过：一期:看不出可切的一期; 竞争:投标过多（121≥100）",
+      "recommend_note": "三关未过：一期:看不出可切的一期; 竞争:投标过多（122≥100）",
       "budget_raw": "₹2000.0-6000.0",
       "score": 75.0,
-      "fetched_at": "2026-12-06 20:59:25 UTC+08:00",
-      "proposals_count": 121,
-      "bid_count": 121,
+      "fetched_at": "2026-12-07 06:31:58 UTC+08:00",
+      "proposals_count": 122,
+      "bid_count": 122,
       "votes": null
     },
     {
-      "id": "fl-40841890",
-      "title": "Meta WhatsApp Embedded Signup Setup",
-      "url": "https://www.freelancer.com/projects/api-integration/Meta-WhatsApp-Embedded-Signup-Setup",
+      "id": "fl-40853180",
+      "title": "WhatsApp Business Setup for Startup",
+      "url": "https://www.freelancer.com/projects/automation/WhatsApp-Business-Setup-for-Startup",
       "platform": "freelancer",
       "status": "Open",
       "is_open": true,
@@ -103,18 +103,18 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 71"
+          "reason": "投标数 29"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
       "recommend_note": "三关未过：一期:看不出可切的一期",
-      "budget_raw": "₹1500.0-12500.0",
+      "budget_raw": "₹600.0-1500.0",
       "score": 75.0,
-      "fetched_at": "2026-12-06 20:59:20 UTC+08:00",
-      "proposals_count": 71,
-      "bid_count": 71,
+      "fetched_at": "2026-12-07 06:31:55 UTC+08:00",
+      "proposals_count": 29,
+      "bid_count": 29,
       "votes": null
     },
     {
@@ -153,18 +153,18 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（297≥100）"
+          "reason": "投标过多（313≥100）"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
-      "recommend_note": "三关未过：竞争:投标过多（297≥100）",
+      "recommend_note": "三关未过：竞争:投标过多（313≥100）",
       "budget_raw": "$250.0-750.0",
       "score": 67.0,
-      "fetched_at": "2026-12-06 20:59:49 UTC+08:00",
-      "proposals_count": 297,
-      "bid_count": 297,
+      "fetched_at": "2026-12-07 06:32:23 UTC+08:00",
+      "proposals_count": 313,
+      "bid_count": 313,
       "votes": null
     },
     {
@@ -203,18 +203,18 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（194≥100）"
+          "reason": "投标过多（196≥100）"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
-      "recommend_note": "三关未过：一期:看不出可切的一期; 竞争:投标过多（194≥100）",
+      "recommend_note": "三关未过：一期:看不出可切的一期; 竞争:投标过多（196≥100）",
       "budget_raw": "₹750.0-1250.0/hr",
       "score": 67.0,
-      "fetched_at": "2026-12-06 20:59:52 UTC+08:00",
-      "proposals_count": 194,
-      "bid_count": 194,
+      "fetched_at": "2026-12-07 06:32:26 UTC+08:00",
+      "proposals_count": 196,
+      "bid_count": 196,
       "votes": null
     },
     {
@@ -251,7 +251,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（178≥100）"
+          "reason": "投标过多（180≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -260,9 +260,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹50000.0-1000000.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:25 UTC+08:00",
-      "proposals_count": 178,
-      "bid_count": 178,
+      "fetched_at": "2026-12-07 06:31:58 UTC+08:00",
+      "proposals_count": 180,
+      "bid_count": 180,
       "votes": null
     },
     {
@@ -299,7 +299,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（186≥100）"
+          "reason": "投标过多（187≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -308,9 +308,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$30.0-250.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:25 UTC+08:00",
-      "proposals_count": 186,
-      "bid_count": 186,
+      "fetched_at": "2026-12-07 06:31:58 UTC+08:00",
+      "proposals_count": 187,
+      "bid_count": 187,
       "votes": null
     },
     {
@@ -347,7 +347,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（205≥100）"
+          "reason": "投标过多（218≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -356,9 +356,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$1500.0-3000.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 21:00:08 UTC+08:00",
-      "proposals_count": 205,
-      "bid_count": 205,
+      "fetched_at": "2026-12-07 06:32:44 UTC+08:00",
+      "proposals_count": 218,
+      "bid_count": 218,
       "votes": null
     },
     {
@@ -395,7 +395,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 73"
+          "reason": "投标偏多（81），谨慎"
         }
       ],
       "all_gates_pass": false,
@@ -404,9 +404,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹12500.0-37500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 21:00:11 UTC+08:00",
-      "proposals_count": 73,
-      "bid_count": 73,
+      "fetched_at": "2026-12-07 06:32:46 UTC+08:00",
+      "proposals_count": 81,
+      "bid_count": 81,
       "votes": null
     },
     {
@@ -452,7 +452,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$3.0-4.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-06 21:00:11 UTC+08:00",
+      "fetched_at": "2026-12-07 06:32:46 UTC+08:00",
       "proposals_count": 6,
       "bid_count": 6,
       "votes": null
@@ -500,15 +500,15 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:48 UTC+08:00",
+      "fetched_at": "2026-12-07 06:32:21 UTC+08:00",
       "proposals_count": 76,
       "bid_count": 76,
       "votes": null
     },
     {
-      "id": "fl-40852140",
-      "title": "Build an agentic RAG AI customer support assistant",
-      "url": "https://www.freelancer.com/projects/devops/Agentic-DevOps-RAG-Assistant-Build",
+      "id": "fl-40843697",
+      "title": "Build AI-Powered Data Cleaning Platform",
+      "url": "https://www.freelancer.com/projects/data-analysis/Build-Powered-Data-Cleaning-Platform",
       "platform": "freelancer",
       "status": "Open",
       "is_open": true,
@@ -539,24 +539,24 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标偏多（97），谨慎"
+          "reason": "投标数 33"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
       "recommend_note": "关键词未过",
-      "budget_raw": "$30.0-250.0",
+      "budget_raw": "₹750.0-1250.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:28 UTC+08:00",
-      "proposals_count": 97,
-      "bid_count": 97,
+      "fetched_at": "2026-12-07 06:32:38 UTC+08:00",
+      "proposals_count": 33,
+      "bid_count": 33,
       "votes": null
     },
     {
-      "id": "fl-40853013",
-      "title": "Build Beauty Shop and Booking Site -- 2",
-      "url": "https://www.freelancer.com/projects/web-development/Build-Beauty-Shop-Booking-Site",
+      "id": "fl-40853251",
+      "title": "Build Booking Management Mobile App",
+      "url": "https://www.freelancer.com/projects/ios/Build-Booking-Management-Mobile-App",
       "platform": "freelancer",
       "status": "Open",
       "is_open": true,
@@ -586,19 +586,67 @@
         },
         {
           "name": "竞争",
-          "pass": false,
-          "reason": "投标过多（112≥100）"
+          "pass": true,
+          "reason": "投标数 37"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
       "recommend_note": "关键词未过",
-      "budget_raw": "$250.0-750.0",
+      "budget_raw": "₹600.0-1500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:22 UTC+08:00",
-      "proposals_count": 112,
-      "bid_count": 112,
+      "fetched_at": "2026-12-07 06:31:55 UTC+08:00",
+      "proposals_count": 37,
+      "bid_count": 37,
+      "votes": null
+    },
+    {
+      "id": "fl-40853246",
+      "title": "Build Mobile Booking & Sales App",
+      "url": "https://www.freelancer.com/projects/ios/Build-Mobile-Booking-Sales-App",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "未知",
+      "keyword_tier": "none",
+      "keyword_hits": [],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": false,
+          "reason": "未命中嵌入/加固词"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": false,
+          "reason": "需求糊（说不清交付物）"
+        },
+        {
+          "name": "一期",
+          "pass": false,
+          "reason": "看不出可切的一期"
+        },
+        {
+          "name": "竞争",
+          "pass": true,
+          "reason": "投标数 74"
+        }
+      ],
+      "all_gates_pass": false,
+      "veto": null,
+      "recommend": false,
+      "recommend_note": "关键词未过",
+      "budget_raw": "₹12500.0-37500.0",
+      "score": 50.0,
+      "fetched_at": "2026-12-07 06:31:55 UTC+08:00",
+      "proposals_count": 74,
+      "bid_count": 74,
       "votes": null
     },
     {
@@ -635,7 +683,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（278≥100）"
+          "reason": "投标过多（286≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -644,9 +692,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$8.0-15.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:34 UTC+08:00",
-      "proposals_count": 278,
-      "bid_count": 278,
+      "fetched_at": "2026-12-07 06:32:08 UTC+08:00",
+      "proposals_count": 286,
+      "bid_count": 286,
       "votes": null
     },
     {
@@ -683,7 +731,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（120≥100）"
+          "reason": "投标过多（166≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -692,57 +740,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "€6.0-12.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:22 UTC+08:00",
-      "proposals_count": 120,
-      "bid_count": 120,
-      "votes": null
-    },
-    {
-      "id": "fl-40852955",
-      "title": "Find and Close B2B Clients | Booking Systems and Custom Software | 10% Commission ( US, UK, EU, AUS, Middle East )",
-      "url": "https://www.freelancer.com/projects/sales/Find-Close-Clients-Booking-Systems",
-      "platform": "freelancer",
-      "status": "Open",
-      "is_open": true,
-      "track": "未知",
-      "keyword_tier": "none",
-      "keyword_hits": [],
-      "gates": [
-        {
-          "name": "关键词",
-          "pass": false,
-          "reason": "未命中嵌入/加固词"
-        },
-        {
-          "name": "预算",
-          "pass": true,
-          "reason": "有明确数字或区间"
-        },
-        {
-          "name": "清晰",
-          "pass": false,
-          "reason": "需求糊（说不清交付物）"
-        },
-        {
-          "name": "一期",
-          "pass": false,
-          "reason": "看不出可切的一期"
-        },
-        {
-          "name": "竞争",
-          "pass": true,
-          "reason": "投标数 6"
-        }
-      ],
-      "all_gates_pass": false,
-      "veto": null,
-      "recommend": false,
-      "recommend_note": "关键词未过",
-      "budget_raw": "$250.0-750.0",
-      "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:22 UTC+08:00",
-      "proposals_count": 6,
-      "bid_count": 6,
+      "fetched_at": "2026-12-07 06:32:08 UTC+08:00",
+      "proposals_count": 166,
+      "bid_count": 166,
       "votes": null
     },
     {
@@ -779,7 +779,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 3"
+          "reason": "投标数 20"
         }
       ],
       "all_gates_pass": false,
@@ -788,15 +788,15 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹12500.0-37500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:22 UTC+08:00",
-      "proposals_count": 3,
-      "bid_count": 3,
+      "fetched_at": "2026-12-07 06:31:55 UTC+08:00",
+      "proposals_count": 20,
+      "bid_count": 20,
       "votes": null
     },
     {
-      "id": "fl-40852705",
-      "title": "Holistic Child Wellbeing Website and Logo",
-      "url": "https://www.freelancer.com/projects/branding/Holistic-Child-Wellbeing-Website-Logo",
+      "id": "fl-40853551",
+      "title": "Ocean Freight Booking Coordinator",
+      "url": "https://www.freelancer.com/projects/freight/Ocean-Freight-Booking-Coordinator",
       "platform": "freelancer",
       "status": "Open",
       "is_open": true,
@@ -826,8 +826,8 @@
         },
         {
           "name": "竞争",
-          "pass": false,
-          "reason": "投标过多（149≥100）"
+          "pass": true,
+          "reason": "投标数 0"
         }
       ],
       "all_gates_pass": false,
@@ -836,9 +836,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$15.0-25.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:22 UTC+08:00",
-      "proposals_count": 149,
-      "bid_count": 149,
+      "fetched_at": "2026-12-07 06:31:55 UTC+08:00",
+      "proposals_count": 0,
+      "bid_count": 0,
       "votes": null
     },
     {
@@ -884,7 +884,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 21:00:11 UTC+08:00",
+      "fetched_at": "2026-12-07 06:32:46 UTC+08:00",
       "proposals_count": 25,
       "bid_count": 25,
       "votes": null
@@ -932,7 +932,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$10.0-30.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 21:00:11 UTC+08:00",
+      "fetched_at": "2026-12-07 06:32:46 UTC+08:00",
       "proposals_count": 28,
       "bid_count": 28,
       "votes": null
@@ -971,7 +971,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 35"
+          "reason": "投标数 71"
         }
       ],
       "all_gates_pass": false,
@@ -980,9 +980,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$700.0-800.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:22 UTC+08:00",
-      "proposals_count": 35,
-      "bid_count": 35,
+      "fetched_at": "2026-12-07 06:31:55 UTC+08:00",
+      "proposals_count": 71,
+      "bid_count": 71,
       "votes": null
     },
     {
@@ -1019,7 +1019,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 45"
+          "reason": "投标数 46"
         }
       ],
       "all_gates_pass": false,
@@ -1028,9 +1028,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹100.0-400.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:34 UTC+08:00",
-      "proposals_count": 45,
-      "bid_count": 45,
+      "fetched_at": "2026-12-07 06:32:08 UTC+08:00",
+      "proposals_count": 46,
+      "bid_count": 46,
       "votes": null
     },
     {
@@ -1067,7 +1067,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（126≥100）"
+          "reason": "投标过多（127≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -1076,9 +1076,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$2.0-8.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:34 UTC+08:00",
-      "proposals_count": 126,
-      "bid_count": 126,
+      "fetched_at": "2026-12-07 06:32:08 UTC+08:00",
+      "proposals_count": 127,
+      "bid_count": 127,
       "votes": null
     },
     {
@@ -1115,7 +1115,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（139≥100）"
+          "reason": "投标过多（142≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -1124,9 +1124,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹12500.0-37500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:34 UTC+08:00",
-      "proposals_count": 139,
-      "bid_count": 139,
+      "fetched_at": "2026-12-07 06:32:08 UTC+08:00",
+      "proposals_count": 142,
+      "bid_count": 142,
       "votes": null
     },
     {
@@ -1163,7 +1163,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（179≥100）"
+          "reason": "投标过多（183≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -1172,9 +1172,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$1500.0-1800.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:34 UTC+08:00",
-      "proposals_count": 179,
-      "bid_count": 179,
+      "fetched_at": "2026-12-07 06:32:08 UTC+08:00",
+      "proposals_count": 183,
+      "bid_count": 183,
       "votes": null
     },
     {
@@ -1220,105 +1220,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$5000.0-10000.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:32 UTC+08:00",
+      "fetched_at": "2026-12-07 06:32:05 UTC+08:00",
       "proposals_count": 5,
       "bid_count": 5,
-      "votes": null
-    },
-    {
-      "id": "fl-40852778",
-      "title": "Versatile Personal Assistant Needed",
-      "url": "https://www.freelancer.com/projects/administrative-support/Versatile-Personal-Assistant-Needed-40852778",
-      "platform": "freelancer",
-      "status": "Open",
-      "is_open": true,
-      "track": "未知",
-      "keyword_tier": "none",
-      "keyword_hits": [],
-      "gates": [
-        {
-          "name": "关键词",
-          "pass": false,
-          "reason": "未命中嵌入/加固词"
-        },
-        {
-          "name": "预算",
-          "pass": true,
-          "reason": "有明确数字或区间"
-        },
-        {
-          "name": "清晰",
-          "pass": false,
-          "reason": "需求糊（说不清交付物）"
-        },
-        {
-          "name": "一期",
-          "pass": false,
-          "reason": "看不出可切的一期"
-        },
-        {
-          "name": "竞争",
-          "pass": true,
-          "reason": "投标数 23"
-        }
-      ],
-      "all_gates_pass": false,
-      "veto": null,
-      "recommend": false,
-      "recommend_note": "关键词未过",
-      "budget_raw": "$30.0-250.0",
-      "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:22 UTC+08:00",
-      "proposals_count": 23,
-      "bid_count": 23,
-      "votes": null
-    },
-    {
-      "id": "fl-40852779",
-      "title": "Versatile Personal Assistant Needed -- 2",
-      "url": "https://www.freelancer.com/projects/administrative-support/Versatile-Personal-Assistant-Needed-40852779",
-      "platform": "freelancer",
-      "status": "Open",
-      "is_open": true,
-      "track": "未知",
-      "keyword_tier": "none",
-      "keyword_hits": [],
-      "gates": [
-        {
-          "name": "关键词",
-          "pass": false,
-          "reason": "未命中嵌入/加固词"
-        },
-        {
-          "name": "预算",
-          "pass": true,
-          "reason": "有明确数字或区间"
-        },
-        {
-          "name": "清晰",
-          "pass": false,
-          "reason": "需求糊（说不清交付物）"
-        },
-        {
-          "name": "一期",
-          "pass": false,
-          "reason": "看不出可切的一期"
-        },
-        {
-          "name": "竞争",
-          "pass": true,
-          "reason": "投标数 26"
-        }
-      ],
-      "all_gates_pass": false,
-      "veto": null,
-      "recommend": false,
-      "recommend_note": "关键词未过",
-      "budget_raw": "$30.0-250.0",
-      "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:22 UTC+08:00",
-      "proposals_count": 26,
-      "bid_count": 26,
       "votes": null
     },
     {
@@ -1364,9 +1268,57 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$30.0-250.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 21:00:11 UTC+08:00",
+      "fetched_at": "2026-12-07 06:32:46 UTC+08:00",
       "proposals_count": 50,
       "bid_count": 50,
+      "votes": null
+    },
+    {
+      "id": "fl-40853335",
+      "title": "Virtual Companion Booking Platform",
+      "url": "https://www.freelancer.com/projects/frontend-development/Virtual-Companion-Booking-Platform",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "未知",
+      "keyword_tier": "none",
+      "keyword_hits": [],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": false,
+          "reason": "未命中嵌入/加固词"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": false,
+          "reason": "需求糊（说不清交付物）"
+        },
+        {
+          "name": "一期",
+          "pass": false,
+          "reason": "看不出可切的一期"
+        },
+        {
+          "name": "竞争",
+          "pass": true,
+          "reason": "投标数 55"
+        }
+      ],
+      "all_gates_pass": false,
+      "veto": null,
+      "recommend": false,
+      "recommend_note": "关键词未过",
+      "budget_raw": "₹12500.0-37500.0",
+      "score": 50.0,
+      "fetched_at": "2026-12-07 06:31:55 UTC+08:00",
+      "proposals_count": 55,
+      "bid_count": 55,
       "votes": null
     },
     {
@@ -1412,9 +1364,109 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$30.0-250.0",
       "score": 50.0,
-      "fetched_at": "2026-12-06 20:59:34 UTC+08:00",
+      "fetched_at": "2026-12-07 06:32:08 UTC+08:00",
       "proposals_count": 378,
       "bid_count": 378,
+      "votes": null
+    },
+    {
+      "id": "fl-40853188",
+      "title": "Build AI Review Copilot PWA",
+      "url": "https://www.freelancer.com/projects/ai-app-development/Build-Review-Copilot-PWA",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "排除",
+      "keyword_tier": "generic_exclude",
+      "keyword_hits": [
+        "full-stack"
+      ],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": false,
+          "reason": "仅有泛职称词，已排除"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": false,
+          "reason": "需求糊（说不清交付物）"
+        },
+        {
+          "name": "一期",
+          "pass": false,
+          "reason": "看不出可切的一期"
+        },
+        {
+          "name": "竞争",
+          "pass": true,
+          "reason": "投标偏多（91），谨慎"
+        }
+      ],
+      "all_gates_pass": false,
+      "veto": null,
+      "recommend": false,
+      "recommend_note": "关键词未过",
+      "budget_raw": "₹37500.0-75000.0",
+      "score": 10.0,
+      "fetched_at": "2026-12-07 06:32:01 UTC+08:00",
+      "proposals_count": 91,
+      "bid_count": 91,
+      "votes": null
+    },
+    {
+      "id": "fl-40853165",
+      "title": "Trekking Trip Website Development",
+      "url": "https://www.freelancer.com/projects/web-development/Trekking-Trip-Website-Development",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "排除",
+      "keyword_tier": "generic_exclude",
+      "keyword_hits": [
+        "web developer"
+      ],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": false,
+          "reason": "仅有泛职称词，已排除"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": false,
+          "reason": "需求糊（说不清交付物）"
+        },
+        {
+          "name": "一期",
+          "pass": false,
+          "reason": "看不出可切的一期"
+        },
+        {
+          "name": "竞争",
+          "pass": true,
+          "reason": "投标偏多（98），谨慎"
+        }
+      ],
+      "all_gates_pass": false,
+      "veto": null,
+      "recommend": false,
+      "recommend_note": "关键词未过",
+      "budget_raw": "₹1500.0-12500.0",
+      "score": 10.0,
+      "fetched_at": "2026-12-07 06:31:55 UTC+08:00",
+      "proposals_count": 98,
+      "bid_count": 98,
       "votes": null
     }
   ]
