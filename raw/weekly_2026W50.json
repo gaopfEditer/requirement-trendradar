@@ -1,85 +1,168 @@
 {
   "week": "2026-W50",
-  "generated_at": "2026-12-07T17:36:01+08:00",
-  "source": "fixture",
+  "generated_at": "2026-12-08T05:32:19+08:00",
+  "source": "computed",
   "timezone_label": "香港",
-  "keywords_top": [
-    {
-      "rank": 1,
-      "keyword": "make.com alternative",
-      "geo": "US",
-      "track": "自动化平台",
-      "interest_now": 28,
-      "interest_prev": 15,
-      "delta": 13,
-      "growth_score": 13,
-      "pay_intent_score": 3,
-      "slope_90d": "上升"
-    },
-    {
-      "rank": 2,
-      "keyword": "lovable",
-      "geo": "US",
-      "track": "AI 建站",
-      "interest_now": 68,
-      "interest_prev": 58,
-      "delta": 10,
-      "growth_score": 10,
-      "pay_intent_score": 2,
-      "slope_90d": "上升"
-    },
-    {
-      "rank": 3,
-      "keyword": "ai app audit",
-      "geo": "US",
-      "track": "AI 工具",
-      "interest_now": 42,
-      "interest_prev": 35,
-      "delta": 7,
-      "growth_score": 7,
-      "pay_intent_score": 3,
-      "slope_90d": "上升"
-    }
-  ],
+  "keywords_top": [],
   "apps_top": [
     {
-      "rank": 1,
-      "name": "Lovable",
-      "url": "https://www.producthunt.com/products/lovable",
+      "name": "numen",
+      "url": "https://www.producthunt.com/products/numen-2",
       "source": "product_hunt",
-      "rank_now": 3,
-      "rank_prev": 12,
-      "rank_delta": -9,
-      "growth_score": 9,
-      "signal_note": "排名上升 9 位",
-      "new_entry": false
+      "rank_now": 4,
+      "rank_prev": 27,
+      "rank_delta": -23,
+      "growth_score": 23,
+      "signal_note": "排名上升 23 位",
+      "new_entry": false,
+      "rank": 1
     },
     {
-      "rank": 2,
-      "name": "n8n",
-      "url": "https://www.producthunt.com/products/n8n",
+      "name": "Refgrow 3.0",
+      "url": "https://www.producthunt.com/products/refgrow",
+      "source": "product_hunt",
+      "rank_now": 10,
+      "rank_prev": 28,
+      "rank_delta": -18,
+      "growth_score": 18,
+      "signal_note": "排名上升 18 位",
+      "new_entry": false,
+      "rank": 2
+    },
+    {
+      "name": "Miga",
+      "url": "https://www.producthunt.com/products/miga",
       "source": "product_hunt",
       "rank_now": 8,
+      "rank_prev": 24,
+      "rank_delta": -16,
+      "growth_score": 16,
+      "signal_note": "排名上升 16 位",
+      "new_entry": false,
+      "rank": 3
+    },
+    {
+      "name": "Index for Mac",
+      "url": "https://www.producthunt.com/products/unite-for-macos",
+      "source": "product_hunt",
+      "rank_now": 2,
+      "rank_prev": 17,
+      "rank_delta": -15,
+      "growth_score": 15,
+      "signal_note": "排名上升 15 位",
+      "new_entry": false,
+      "rank": 4
+    },
+    {
+      "name": "Cruise",
+      "url": "https://www.producthunt.com/products/cruise-2",
+      "source": "product_hunt",
+      "rank_now": 1,
       "rank_prev": 14,
-      "rank_delta": -6,
-      "growth_score": 6,
-      "signal_note": "排名上升 6 位",
-      "new_entry": false
+      "rank_delta": -13,
+      "growth_score": 13,
+      "signal_note": "排名上升 13 位",
+      "new_entry": false,
+      "rank": 5
+    },
+    {
+      "name": "Prestream",
+      "url": "https://www.producthunt.com/products/prestream",
+      "source": "product_hunt",
+      "rank_now": 14,
+      "rank_prev": 26,
+      "rank_delta": -12,
+      "growth_score": 12,
+      "signal_note": "排名上升 12 位",
+      "new_entry": false,
+      "rank": 6
+    },
+    {
+      "name": "axel.md",
+      "url": "https://www.producthunt.com/products/axel-3",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "rank_prev": 20,
+      "rank_delta": -11,
+      "growth_score": 11,
+      "signal_note": "排名上升 11 位",
+      "new_entry": false,
+      "rank": 7
+    },
+    {
+      "name": "HippO",
+      "url": "https://www.producthunt.com/products/hippo-3",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "rank_prev": 22,
+      "rank_delta": -10,
+      "growth_score": 10,
+      "signal_note": "排名上升 10 位",
+      "new_entry": false,
+      "rank": 8
+    },
+    {
+      "name": "Motn 2.0",
+      "url": "https://www.producthunt.com/products/motn-ai",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "rank_prev": 13,
+      "rank_delta": -8,
+      "growth_score": 8,
+      "signal_note": "排名上升 8 位",
+      "new_entry": false,
+      "rank": 9
+    },
+    {
+      "name": "Human Context MCP",
+      "url": "https://www.producthunt.com/products/socialprofiler",
+      "source": "product_hunt",
+      "rank_now": 15,
+      "rank_prev": 19,
+      "rank_delta": -4,
+      "growth_score": 4,
+      "signal_note": "排名上升 4 位",
+      "new_entry": false,
+      "rank": 10
     }
   ],
   "new_entries": [
     {
-      "rank": 1,
-      "name": "SuperLocalMemory",
-      "url": "https://www.producthunt.com/products/superlocalmemory-v2",
+      "name": "Ante",
+      "url": "https://www.producthunt.com/products/ante-3",
       "source": "product_hunt",
-      "rank_now": 1,
+      "rank_now": 13,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
       "signal_note": "新进榜",
-      "new_entry": true
+      "new_entry": true,
+      "rank": 1
+    },
+    {
+      "name": "Centaur Video",
+      "url": "https://www.producthunt.com/products/centaur-video",
+      "source": "product_hunt",
+      "rank_now": 26,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 2
+    },
+    {
+      "name": "Morrow - Company Brain / Company OS",
+      "url": "https://www.producthunt.com/products/morrow-5",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 3
     }
   ],
-  "skipped": "insufficient_history"
+  "skipped": null
 }
