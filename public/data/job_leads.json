@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07 06:42:36 UTC+08:00",
-  "run_id": "20261207-064138-9a20efe7",
+  "updated_at": "2026-12-07 13:16:58 UTC+08:00",
+  "run_id": "20261207-131600-e5e0ce96",
   "source_note": "Freelancer public API search; Fiverr public only; no login; no bid. HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests",
   "ingest": {
     "freelancer": {
       "queries": 42,
-      "fetched_projects": 29,
+      "fetched_projects": 27,
       "errors": []
     },
     "fiverr": {
@@ -62,7 +62,7 @@
       "recommend_note": "三关未过：一期:看不出可切的一期; 竞争:投标过多（123≥100）",
       "budget_raw": "₹2000.0-6000.0",
       "score": 75.0,
-      "fetched_at": "2026-12-07 06:41:43 UTC+08:00",
+      "fetched_at": "2026-12-07 13:16:05 UTC+08:00",
       "proposals_count": 123,
       "bid_count": 123,
       "votes": null
@@ -103,7 +103,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 29"
+          "reason": "投标数 32"
         }
       ],
       "all_gates_pass": false,
@@ -112,59 +112,9 @@
       "recommend_note": "三关未过：一期:看不出可切的一期",
       "budget_raw": "₹600.0-1500.0",
       "score": 75.0,
-      "fetched_at": "2026-12-07 06:41:41 UTC+08:00",
-      "proposals_count": 29,
-      "bid_count": 29,
-      "votes": null
-    },
-    {
-      "id": "fl-40851152",
-      "title": "AI Chatbot Integration Needed",
-      "url": "https://www.freelancer.com/projects/ai-chatbot-development/Chatbot-Integration-Needed",
-      "platform": "freelancer",
-      "status": "Open",
-      "is_open": true,
-      "track": "加固",
-      "keyword_tier": "phrase",
-      "keyword_hits": [
-        "chatbot"
-      ],
-      "gates": [
-        {
-          "name": "关键词",
-          "pass": true,
-          "reason": "命中phrase: chatbot"
-        },
-        {
-          "name": "预算",
-          "pass": true,
-          "reason": "有明确数字或区间"
-        },
-        {
-          "name": "清晰",
-          "pass": true,
-          "reason": "描述含可执行交付动词"
-        },
-        {
-          "name": "一期",
-          "pass": true,
-          "reason": "可切 1–3 天可验收一期"
-        },
-        {
-          "name": "竞争",
-          "pass": false,
-          "reason": "投标过多（313≥100）"
-        }
-      ],
-      "all_gates_pass": false,
-      "veto": null,
-      "recommend": false,
-      "recommend_note": "三关未过：竞争:投标过多（313≥100）",
-      "budget_raw": "$250.0-750.0",
-      "score": 67.0,
-      "fetched_at": "2026-12-07 06:42:08 UTC+08:00",
-      "proposals_count": 313,
-      "bid_count": 313,
+      "fetched_at": "2026-12-07 13:16:03 UTC+08:00",
+      "proposals_count": 32,
+      "bid_count": 32,
       "votes": null
     },
     {
@@ -203,18 +153,18 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（196≥100）"
+          "reason": "投标过多（199≥100）"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
-      "recommend_note": "三关未过：一期:看不出可切的一期; 竞争:投标过多（196≥100）",
+      "recommend_note": "三关未过：一期:看不出可切的一期; 竞争:投标过多（199≥100）",
       "budget_raw": "₹750.0-1250.0/hr",
       "score": 67.0,
-      "fetched_at": "2026-12-07 06:42:11 UTC+08:00",
-      "proposals_count": 196,
-      "bid_count": 196,
+      "fetched_at": "2026-12-07 13:16:33 UTC+08:00",
+      "proposals_count": 199,
+      "bid_count": 199,
       "votes": null
     },
     {
@@ -251,7 +201,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（180≥100）"
+          "reason": "投标过多（183≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -260,9 +210,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹50000.0-1000000.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:43 UTC+08:00",
-      "proposals_count": 180,
-      "bid_count": 180,
+      "fetched_at": "2026-12-07 13:16:05 UTC+08:00",
+      "proposals_count": 183,
+      "bid_count": 183,
       "votes": null
     },
     {
@@ -299,7 +249,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（187≥100）"
+          "reason": "投标过多（189≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -308,9 +258,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$30.0-250.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:43 UTC+08:00",
-      "proposals_count": 187,
-      "bid_count": 187,
+      "fetched_at": "2026-12-07 13:16:05 UTC+08:00",
+      "proposals_count": 189,
+      "bid_count": 189,
       "votes": null
     },
     {
@@ -347,7 +297,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（218≥100）"
+          "reason": "投标过多（225≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -356,9 +306,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$1500.0-3000.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:42:27 UTC+08:00",
-      "proposals_count": 218,
-      "bid_count": 218,
+      "fetched_at": "2026-12-07 13:16:49 UTC+08:00",
+      "proposals_count": 225,
+      "bid_count": 225,
       "votes": null
     },
     {
@@ -395,7 +345,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标偏多（81），谨慎"
+          "reason": "投标偏多（85），谨慎"
         }
       ],
       "all_gates_pass": false,
@@ -404,9 +354,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹12500.0-37500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:42:30 UTC+08:00",
-      "proposals_count": 81,
-      "bid_count": 81,
+      "fetched_at": "2026-12-07 13:16:52 UTC+08:00",
+      "proposals_count": 85,
+      "bid_count": 85,
       "votes": null
     },
     {
@@ -452,15 +402,15 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$3.0-4.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:42:30 UTC+08:00",
+      "fetched_at": "2026-12-07 13:16:52 UTC+08:00",
       "proposals_count": 6,
       "bid_count": 6,
       "votes": null
     },
     {
-      "id": "fl-40842363",
-      "title": "Blender Technical Animator for TVET Videos",
-      "url": "https://www.freelancer.com/projects/blender/Blender-Technical-Animator-for-TVET",
+      "id": "fl-40843697",
+      "title": "Build AI-Powered Data Cleaning Platform",
+      "url": "https://www.freelancer.com/projects/data-analysis/Build-Powered-Data-Cleaning-Platform",
       "platform": "freelancer",
       "status": "Open",
       "is_open": true,
@@ -491,18 +441,18 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标偏多（76），谨慎"
+          "reason": "投标数 33"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
       "recommend_note": "关键词未过",
-      "budget_raw": "$250.0-750.0",
+      "budget_raw": "₹750.0-1250.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:42:07 UTC+08:00",
-      "proposals_count": 76,
-      "bid_count": 76,
+      "fetched_at": "2026-12-07 13:16:44 UTC+08:00",
+      "proposals_count": 33,
+      "bid_count": 33,
       "votes": null
     },
     {
@@ -539,7 +489,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 37"
+          "reason": "投标数 44"
         }
       ],
       "all_gates_pass": false,
@@ -548,9 +498,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹600.0-1500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:41 UTC+08:00",
-      "proposals_count": 37,
-      "bid_count": 37,
+      "fetched_at": "2026-12-07 13:16:03 UTC+08:00",
+      "proposals_count": 44,
+      "bid_count": 44,
       "votes": null
     },
     {
@@ -587,7 +537,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 74"
+          "reason": "投标偏多（88），谨慎"
         }
       ],
       "all_gates_pass": false,
@@ -596,9 +546,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹12500.0-37500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:41 UTC+08:00",
-      "proposals_count": 74,
-      "bid_count": 74,
+      "fetched_at": "2026-12-07 13:16:03 UTC+08:00",
+      "proposals_count": 88,
+      "bid_count": 88,
       "votes": null
     },
     {
@@ -635,7 +585,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（286≥100）"
+          "reason": "投标过多（296≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -644,9 +594,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$8.0-15.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:53 UTC+08:00",
-      "proposals_count": 286,
-      "bid_count": 286,
+      "fetched_at": "2026-12-07 13:16:15 UTC+08:00",
+      "proposals_count": 296,
+      "bid_count": 296,
       "votes": null
     },
     {
@@ -683,7 +633,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（166≥100）"
+          "reason": "投标过多（181≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -692,15 +642,15 @@
       "recommend_note": "关键词未过",
       "budget_raw": "€6.0-12.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:53 UTC+08:00",
-      "proposals_count": 166,
-      "bid_count": 166,
+      "fetched_at": "2026-12-07 13:16:15 UTC+08:00",
+      "proposals_count": 181,
+      "bid_count": 181,
       "votes": null
     },
     {
-      "id": "fl-40853012",
-      "title": "Generate Travel Leads Through Instagram",
-      "url": "https://www.freelancer.com/projects/instagram-marketing/Generate-Travel-Leads-Through-Instagram",
+      "id": "fl-40853624",
+      "title": "English-Speaking Client Acquisition Expert",
+      "url": "https://www.freelancer.com/projects/lead-generation/English-Speaking-Client-Acquisition",
       "platform": "freelancer",
       "status": "Open",
       "is_open": true,
@@ -731,18 +681,18 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 20"
+          "reason": "投标数 15"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
       "recommend_note": "关键词未过",
-      "budget_raw": "₹12500.0-37500.0",
+      "budget_raw": "$2.0-8.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:41 UTC+08:00",
-      "proposals_count": 20,
-      "bid_count": 20,
+      "fetched_at": "2026-12-07 13:16:03 UTC+08:00",
+      "proposals_count": 15,
+      "bid_count": 15,
       "votes": null
     },
     {
@@ -779,7 +729,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 0"
+          "reason": "投标数 2"
         }
       ],
       "all_gates_pass": false,
@@ -788,9 +738,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$15.0-25.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:41 UTC+08:00",
-      "proposals_count": 0,
-      "bid_count": 0,
+      "fetched_at": "2026-12-07 13:16:03 UTC+08:00",
+      "proposals_count": 2,
+      "bid_count": 2,
       "votes": null
     },
     {
@@ -836,15 +786,15 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:42:30 UTC+08:00",
+      "fetched_at": "2026-12-07 13:16:52 UTC+08:00",
       "proposals_count": 25,
       "bid_count": 25,
       "votes": null
     },
     {
-      "id": "fl-40848875",
-      "title": "Proactive Virtual & Personal Assistant – Email, Research, Scheduling & Follow-Ups ($5/Week)",
-      "url": "https://www.freelancer.com/projects/virtual-assistant/Proactive-Virtual-Personal-Assistant",
+      "id": "fl-40853822",
+      "title": "Remote Admin and Product Design Support",
+      "url": "https://www.freelancer.com/projects/administrative-support/Remote-Admin-Product-Design-Support",
       "platform": "freelancer",
       "status": "Open",
       "is_open": true,
@@ -875,24 +825,24 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 28"
+          "reason": "投标数 7"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
       "recommend_note": "关键词未过",
-      "budget_raw": "$10.0-30.0",
+      "budget_raw": "₹12500.0-37500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:42:30 UTC+08:00",
-      "proposals_count": 28,
-      "bid_count": 28,
+      "fetched_at": "2026-12-07 13:16:03 UTC+08:00",
+      "proposals_count": 7,
+      "bid_count": 7,
       "votes": null
     },
     {
-      "id": "fl-40852983",
-      "title": "Remote Customer Support Agent - UK Console Repair Company (Long-term)",
-      "url": "https://www.freelancer.com/projects/customer-service/Remote-Customer-Support-Agent-Console",
+      "id": "fl-40853827",
+      "title": "Remote Clinic Administration Support",
+      "url": "https://www.freelancer.com/projects/administrative-support/Remote-Clinic-Administration-Support",
       "platform": "freelancer",
       "status": "Open",
       "is_open": true,
@@ -923,18 +873,18 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 71"
+          "reason": "投标数 35"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
       "recommend_note": "关键词未过",
-      "budget_raw": "$700.0-800.0",
+      "budget_raw": "$15.0-25.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:41 UTC+08:00",
-      "proposals_count": 71,
-      "bid_count": 71,
+      "fetched_at": "2026-12-07 13:16:03 UTC+08:00",
+      "proposals_count": 35,
+      "bid_count": 35,
       "votes": null
     },
     {
@@ -980,7 +930,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹100.0-400.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:53 UTC+08:00",
+      "fetched_at": "2026-12-07 13:16:15 UTC+08:00",
       "proposals_count": 46,
       "bid_count": 46,
       "votes": null
@@ -1019,7 +969,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（127≥100）"
+          "reason": "投标过多（128≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -1028,9 +978,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$2.0-8.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:53 UTC+08:00",
-      "proposals_count": 127,
-      "bid_count": 127,
+      "fetched_at": "2026-12-07 13:16:15 UTC+08:00",
+      "proposals_count": 128,
+      "bid_count": 128,
       "votes": null
     },
     {
@@ -1076,7 +1026,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹12500.0-37500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:53 UTC+08:00",
+      "fetched_at": "2026-12-07 13:16:15 UTC+08:00",
       "proposals_count": 142,
       "bid_count": 142,
       "votes": null
@@ -1115,7 +1065,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（183≥100）"
+          "reason": "投标过多（187≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -1124,9 +1074,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$1500.0-1800.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:53 UTC+08:00",
-      "proposals_count": 183,
-      "bid_count": 183,
+      "fetched_at": "2026-12-07 13:16:15 UTC+08:00",
+      "proposals_count": 187,
+      "bid_count": 187,
       "votes": null
     },
     {
@@ -1172,7 +1122,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$5000.0-10000.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:50 UTC+08:00",
+      "fetched_at": "2026-12-07 13:16:12 UTC+08:00",
       "proposals_count": 5,
       "bid_count": 5,
       "votes": null
@@ -1220,7 +1170,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$30.0-250.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:42:30 UTC+08:00",
+      "fetched_at": "2026-12-07 13:16:52 UTC+08:00",
       "proposals_count": 50,
       "bid_count": 50,
       "votes": null
@@ -1259,7 +1209,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 56"
+          "reason": "投标数 71"
         }
       ],
       "all_gates_pass": false,
@@ -1268,9 +1218,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹12500.0-37500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:41 UTC+08:00",
-      "proposals_count": 56,
-      "bid_count": 56,
+      "fetched_at": "2026-12-07 13:16:03 UTC+08:00",
+      "proposals_count": 71,
+      "bid_count": 71,
       "votes": null
     },
     {
@@ -1316,7 +1266,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$30.0-250.0",
       "score": 50.0,
-      "fetched_at": "2026-12-07 06:41:53 UTC+08:00",
+      "fetched_at": "2026-12-07 13:16:15 UTC+08:00",
       "proposals_count": 378,
       "bid_count": 378,
       "votes": null
@@ -1356,8 +1306,8 @@
         },
         {
           "name": "竞争",
-          "pass": true,
-          "reason": "投标偏多（91），谨慎"
+          "pass": false,
+          "reason": "投标过多（105≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -1366,59 +1316,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹37500.0-75000.0",
       "score": 10.0,
-      "fetched_at": "2026-12-07 06:41:46 UTC+08:00",
-      "proposals_count": 91,
-      "bid_count": 91,
-      "votes": null
-    },
-    {
-      "id": "fl-40853165",
-      "title": "Trekking Trip Website Development",
-      "url": "https://www.freelancer.com/projects/web-development/Trekking-Trip-Website-Development",
-      "platform": "freelancer",
-      "status": "Open",
-      "is_open": true,
-      "track": "排除",
-      "keyword_tier": "generic_exclude",
-      "keyword_hits": [
-        "web developer"
-      ],
-      "gates": [
-        {
-          "name": "关键词",
-          "pass": false,
-          "reason": "仅有泛职称词，已排除"
-        },
-        {
-          "name": "预算",
-          "pass": true,
-          "reason": "有明确数字或区间"
-        },
-        {
-          "name": "清晰",
-          "pass": false,
-          "reason": "需求糊（说不清交付物）"
-        },
-        {
-          "name": "一期",
-          "pass": false,
-          "reason": "看不出可切的一期"
-        },
-        {
-          "name": "竞争",
-          "pass": true,
-          "reason": "投标偏多（98），谨慎"
-        }
-      ],
-      "all_gates_pass": false,
-      "veto": null,
-      "recommend": false,
-      "recommend_note": "关键词未过",
-      "budget_raw": "₹1500.0-12500.0",
-      "score": 10.0,
-      "fetched_at": "2026-12-07 06:41:41 UTC+08:00",
-      "proposals_count": 98,
-      "bid_count": 98,
+      "fetched_at": "2026-12-07 13:16:08 UTC+08:00",
+      "proposals_count": 105,
+      "bid_count": 105,
       "votes": null
     }
   ]
