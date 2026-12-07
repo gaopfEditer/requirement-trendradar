@@ -1,247 +1,247 @@
 {
-  "updated_at": "2026-12-07 14:58:40 UTC+08:00",
+  "updated_at": "2026-12-07 17:35:01 UTC+08:00",
   "date_stamp": "20261207",
-  "run_id": "20261207-145840-eb121064",
+  "run_id": "20261207-173501-b68138cf",
   "items": [
     {
-      "name": "Mira",
-      "url": "https://www.producthunt.com/products/mirasim",
+      "name": "Virtual Audio Cable",
+      "url": "https://www.producthunt.com/products/virtual-audio-cable",
       "source": "product_hunt",
       "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
     },
     {
-      "name": "Nibbu",
-      "url": "https://www.producthunt.com/products/nibbu",
+      "name": "FirstRun",
+      "url": "https://www.producthunt.com/products/firstrun",
       "source": "product_hunt",
       "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
     },
     {
-      "name": "2026 Year in Code",
-      "url": "https://www.producthunt.com/products/2026-year-in-code",
+      "name": "Featurebase",
+      "url": "https://www.producthunt.com/products/featurebase",
       "source": "product_hunt",
       "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
     },
     {
-      "name": "HeyDock",
-      "url": "https://www.producthunt.com/products/heydock",
+      "name": "Alesia",
+      "url": "https://www.producthunt.com/products/alesia",
       "source": "product_hunt",
       "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
     },
     {
-      "name": "HideTheRest",
-      "url": "https://www.producthunt.com/products/hidetherest",
+      "name": "Xtensio for Claude and ChatGPT",
+      "url": "https://www.producthunt.com/products/xtensio",
       "source": "product_hunt",
       "rank_now": 5,
       "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Gemini 4 Live & Live Translate",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Postproxy Ads",
+      "url": "https://www.producthunt.com/products/postproxy",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "OpenPencil",
+      "url": "https://www.producthunt.com/products/openpencil-2",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "SubQ Savant",
+      "url": "https://www.producthunt.com/products/subq-savant",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Lossless Locker",
+      "url": "https://www.producthunt.com/products/lossless-locker",
+      "source": "product_hunt",
+      "rank_now": 10,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "egomemo",
+      "url": "https://www.producthunt.com/products/egomemo",
+      "source": "product_hunt",
+      "rank_now": 11,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Opaline",
+      "url": "https://www.producthunt.com/products/rudel",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Motn 2.0",
+      "url": "https://www.producthunt.com/products/motn-ai",
+      "source": "product_hunt",
+      "rank_now": 13,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Cruise",
+      "url": "https://www.producthunt.com/products/cruise-2",
+      "source": "product_hunt",
+      "rank_now": 14,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "OpenBase by Afterfault",
+      "url": "https://www.producthunt.com/products/openbase-by-afterfault",
+      "source": "product_hunt",
+      "rank_now": 15,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Morrow",
+      "url": "https://www.producthunt.com/products/morrow-5",
+      "source": "product_hunt",
+      "rank_now": 16,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Index for Mac",
+      "url": "https://www.producthunt.com/products/unite-for-macos",
+      "source": "product_hunt",
+      "rank_now": 17,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "HelpRange",
+      "url": "https://www.producthunt.com/products/helprange",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Human Context MCP",
+      "url": "https://www.producthunt.com/products/socialprofiler",
+      "source": "product_hunt",
+      "rank_now": 19,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "axel.md",
+      "url": "https://www.producthunt.com/products/axel-3",
+      "source": "product_hunt",
+      "rank_now": 20,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Verduni",
+      "url": "https://www.producthunt.com/products/verduni",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "HippO",
+      "url": "https://www.producthunt.com/products/hippo-3",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Hook Demo",
+      "url": "https://www.producthunt.com/products/hook-demo",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Miga",
+      "url": "https://www.producthunt.com/products/miga",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Dimble",
+      "url": "https://www.producthunt.com/products/dimble",
+      "source": "product_hunt",
+      "rank_now": 25,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Prestream",
+      "url": "https://www.producthunt.com/products/prestream",
+      "source": "product_hunt",
+      "rank_now": 26,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "numen",
+      "url": "https://www.producthunt.com/products/numen-2",
+      "source": "product_hunt",
+      "rank_now": 27,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "Refgrow 3.0",
+      "url": "https://www.producthunt.com/products/refgrow",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
+    },
+    {
+      "name": "JetBrains Air in IDEs",
+      "url": "https://www.producthunt.com/products/jetbrains",
+      "source": "product_hunt",
+      "rank_now": 29,
+      "category_tags": [],
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
     },
     {
       "name": "SixWings",
       "url": "https://www.producthunt.com/products/sixwings",
       "source": "product_hunt",
-      "rank_now": 6,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Where Did I Go? Travel Recap",
-      "url": "https://www.producthunt.com/products/where-did-i-go-travel-recap",
-      "source": "product_hunt",
-      "rank_now": 7,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Spyfolio",
-      "url": "https://www.producthunt.com/products/spyfolio",
-      "source": "product_hunt",
-      "rank_now": 8,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Ultramock",
-      "url": "https://www.producthunt.com/products/ultramock",
-      "source": "product_hunt",
-      "rank_now": 9,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "TixSight",
-      "url": "https://www.producthunt.com/products/tixsight",
-      "source": "product_hunt",
-      "rank_now": 10,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "dl.new",
-      "url": "https://www.producthunt.com/products/dl-new",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "musicrank",
-      "url": "https://www.producthunt.com/products/musicrank",
-      "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "the kluc",
-      "url": "https://www.producthunt.com/products/the-kluc",
-      "source": "product_hunt",
-      "rank_now": 13,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Rex by Superlogical",
-      "url": "https://www.producthunt.com/products/superlogical",
-      "source": "product_hunt",
-      "rank_now": 14,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Spelly",
-      "url": "https://www.producthunt.com/products/spelly-ai",
-      "source": "product_hunt",
-      "rank_now": 15,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Human Required",
-      "url": "https://www.producthunt.com/products/human-required",
-      "source": "product_hunt",
-      "rank_now": 16,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Qwen4-35B-A3B",
-      "url": "https://www.producthunt.com/products/qwen3",
-      "source": "product_hunt",
-      "rank_now": 17,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Taonest",
-      "url": "https://www.producthunt.com/products/taonest",
-      "source": "product_hunt",
-      "rank_now": 18,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "DirectConnect",
-      "url": "https://www.producthunt.com/products/directconnect",
-      "source": "product_hunt",
-      "rank_now": 19,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "PandaProbe",
-      "url": "https://www.producthunt.com/products/pandaprobe",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Hannes Free Music Tools",
-      "url": "https://www.producthunt.com/products/hannes-free-music-tools",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Notion Notetaker",
-      "url": "https://www.producthunt.com/products/notion",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Wispr Flow Canto-2",
-      "url": "https://www.producthunt.com/products/wisprflow",
-      "source": "product_hunt",
-      "rank_now": 23,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "still.boom",
-      "url": "https://www.producthunt.com/products/still-boom",
-      "source": "product_hunt",
-      "rank_now": 24,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Toat",
-      "url": "https://www.producthunt.com/products/toat",
-      "source": "product_hunt",
-      "rank_now": 25,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Naksa",
-      "url": "https://www.producthunt.com/products/naksa",
-      "source": "product_hunt",
-      "rank_now": 26,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "ROOTKey MCP",
-      "url": "https://www.producthunt.com/products/rootkey-mcp",
-      "source": "product_hunt",
-      "rank_now": 27,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "CybeDefend Open Source",
-      "url": "https://www.producthunt.com/products/cybedefend",
-      "source": "product_hunt",
-      "rank_now": 28,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "DockDoor Pro",
-      "url": "https://www.producthunt.com/products/dockdoor-pro",
-      "source": "product_hunt",
-      "rank_now": 29,
-      "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
-    },
-    {
-      "name": "Automono",
-      "url": "https://www.producthunt.com/products/automono",
-      "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-07 14:58:40 UTC+08:00"
+      "fetched_at": "2026-12-07 17:35:01 UTC+08:00"
     }
   ],
   "errors": []
