@@ -1,127 +1,127 @@
 {
-  "updated_at": "2026-12-09 18:19:45 UTC+08:00",
-  "date_stamp": "20261209",
-  "run_id": "20261209-181945-db3123f3",
+  "updated_at": "2026-12-10 10:38:00 UTC+08:00",
+  "date_stamp": "20261210",
+  "run_id": "20261210-103800-ff3b461c",
   "items": [
     {
-      "name": "Sphere",
-      "url": "https://www.producthunt.com/products/sphere-7",
+      "name": "Cora by Canva",
+      "url": "https://www.producthunt.com/products/canva",
       "source": "product_hunt",
       "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
     },
     {
-      "name": "Slatebox",
-      "url": "https://www.producthunt.com/products/slatebox",
+      "name": "ReleaseBase",
+      "url": "https://www.producthunt.com/products/releasebase-2",
       "source": "product_hunt",
       "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
     },
     {
-      "name": "Switch AI",
-      "url": "https://www.producthunt.com/products/switch-11",
+      "name": "StatsRaven",
+      "url": "https://www.producthunt.com/products/statsraven",
       "source": "product_hunt",
       "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
     },
     {
-      "name": "Termi",
-      "url": "https://www.producthunt.com/products/termi-3",
+      "name": "agent-bridge",
+      "url": "https://www.producthunt.com/products/agent-bridge-3",
       "source": "product_hunt",
       "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
     },
     {
-      "name": "Switch for Claude",
-      "url": "https://www.producthunt.com/products/switch-for-claude",
+      "name": "Mistral Crashtral",
+      "url": "https://www.producthunt.com/products/mistral-7b",
       "source": "product_hunt",
       "rank_now": 5,
       "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Motionmallow",
-      "url": "https://www.producthunt.com/products/motionmallow",
-      "source": "product_hunt",
-      "rank_now": 6,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Gramec",
-      "url": "https://www.producthunt.com/products/gramec",
-      "source": "product_hunt",
-      "rank_now": 7,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Canva Cora",
-      "url": "https://www.producthunt.com/products/canva",
-      "source": "product_hunt",
-      "rank_now": 8,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "ForeverLink",
-      "url": "https://www.producthunt.com/products/foreverlink",
-      "source": "product_hunt",
-      "rank_now": 9,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Solid",
-      "url": "https://www.producthunt.com/products/solid-3",
-      "source": "product_hunt",
-      "rank_now": 10,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "E-ROE Website Check-up",
-      "url": "https://www.producthunt.com/products/e-roe-website-check-up",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Nano Banana 3",
-      "url": "https://www.producthunt.com/products/nano-banana-3-6",
-      "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Career Visibility Report by Trove",
-      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
-      "source": "product_hunt",
-      "rank_now": 13,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
     },
     {
       "name": "Doan",
       "url": "https://www.producthunt.com/products/doan",
       "source": "product_hunt",
-      "rank_now": 14,
+      "rank_now": 6,
       "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
     },
     {
-      "name": "Typist",
-      "url": "https://www.producthunt.com/products/typist-3",
+      "name": "Termi",
+      "url": "https://www.producthunt.com/products/termi-3",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Sphere",
+      "url": "https://www.producthunt.com/products/sphere-7",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Gramec",
+      "url": "https://www.producthunt.com/products/gramec",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "GrowDesk",
+      "url": "https://www.producthunt.com/products/growdesk",
+      "source": "product_hunt",
+      "rank_now": 10,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "FluidCut",
+      "url": "https://www.producthunt.com/products/fluidcut",
+      "source": "product_hunt",
+      "rank_now": 11,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Amnify",
+      "url": "https://www.producthunt.com/products/amnify",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Nano Banana 3",
+      "url": "https://www.producthunt.com/products/nano-banana-3-6",
+      "source": "product_hunt",
+      "rank_now": 13,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "E-ROE Website Check-up",
+      "url": "https://www.producthunt.com/products/e-roe-website-check-up",
+      "source": "product_hunt",
+      "rank_now": 14,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Kindle Author Notes",
+      "url": "https://www.producthunt.com/products/kindle-2026",
       "source": "product_hunt",
       "rank_now": 15,
       "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
     },
     {
       "name": "Fencer Intel",
@@ -129,119 +129,119 @@
       "source": "product_hunt",
       "rank_now": 16,
       "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Little Snitch 7",
-      "url": "https://www.producthunt.com/products/launchbar-6",
-      "source": "product_hunt",
-      "rank_now": 17,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Rowel",
-      "url": "https://www.producthunt.com/products/rowel",
-      "source": "product_hunt",
-      "rank_now": 18,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "agent-bridge",
-      "url": "https://www.producthunt.com/products/agent-bridge-3",
-      "source": "product_hunt",
-      "rank_now": 19,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Lockwave",
-      "url": "https://www.producthunt.com/products/lockwave",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "StatsRaven",
-      "url": "https://www.producthunt.com/products/statsraven",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Player Roots",
-      "url": "https://www.producthunt.com/products/player-roots",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Amnify",
-      "url": "https://www.producthunt.com/products/amnify",
-      "source": "product_hunt",
-      "rank_now": 23,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Nekomi",
-      "url": "https://www.producthunt.com/products/nekomi",
-      "source": "product_hunt",
-      "rank_now": 24,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "ReleaseBase",
-      "url": "https://www.producthunt.com/products/releasebase-2",
-      "source": "product_hunt",
-      "rank_now": 25,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Context Link",
-      "url": "https://www.producthunt.com/products/context-link",
-      "source": "product_hunt",
-      "rank_now": 26,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Mistral Crashtral",
-      "url": "https://www.producthunt.com/products/mistral-7b",
-      "source": "product_hunt",
-      "rank_now": 27,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Haiva Companion",
-      "url": "https://www.producthunt.com/products/haiva",
-      "source": "product_hunt",
-      "rank_now": 28,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
-    },
-    {
-      "name": "Viktor Jobs",
-      "url": "https://www.producthunt.com/products/viktor",
-      "source": "product_hunt",
-      "rank_now": 29,
-      "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
     },
     {
       "name": "CloudSwap",
       "url": "https://www.producthunt.com/products/cloudswap",
       "source": "product_hunt",
+      "rank_now": 17,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Little Snitch 7",
+      "url": "https://www.producthunt.com/products/launchbar-6",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Mina 2.0",
+      "url": "https://www.producthunt.com/products/mina-meeting-assistant",
+      "source": "product_hunt",
+      "rank_now": 19,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "MailManager",
+      "url": "https://www.producthunt.com/products/mailmanager",
+      "source": "product_hunt",
+      "rank_now": 20,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Motionmallow",
+      "url": "https://www.producthunt.com/products/motionmallow",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Nekomi",
+      "url": "https://www.producthunt.com/products/nekomi",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Viktor Jobs",
+      "url": "https://www.producthunt.com/products/viktor",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "powerlifter.tech",
+      "url": "https://www.producthunt.com/products/powerlifter-tech",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "ForeverLink",
+      "url": "https://www.producthunt.com/products/foreverlink",
+      "source": "product_hunt",
+      "rank_now": 25,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Invenio",
+      "url": "https://www.producthunt.com/products/invenio",
+      "source": "product_hunt",
+      "rank_now": 26,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Haiva Companion",
+      "url": "https://www.producthunt.com/products/haiva",
+      "source": "product_hunt",
+      "rank_now": 27,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Typist",
+      "url": "https://www.producthunt.com/products/typist-3",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Blutui",
+      "url": "https://www.producthunt.com/products/blutui",
+      "source": "product_hunt",
+      "rank_now": 29,
+      "category_tags": [],
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
+    },
+    {
+      "name": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-09 18:19:45 UTC+08:00"
+      "fetched_at": "2026-12-10 10:38:00 UTC+08:00"
     }
   ],
   "errors": []
