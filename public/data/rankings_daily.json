@@ -1,159 +1,159 @@
 {
-  "updated_at": "2026-12-11 18:00:42 UTC+08:00",
-  "date_stamp": "20261211",
-  "run_id": "20261211-180042-b1f4c558",
+  "updated_at": "2026-12-12 13:26:35 UTC+08:00",
+  "date_stamp": "20261212",
+  "run_id": "20261212-132635-21a48f02",
   "items": [
-    {
-      "name": "Solar Mini 4.5 by Upstage",
-      "url": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage",
-      "source": "product_hunt",
-      "rank_now": 1,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "Claude Explore",
-      "url": "https://www.producthunt.com/products/claude-explore",
-      "source": "product_hunt",
-      "rank_now": 2,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "SKYWALL",
-      "url": "https://www.producthunt.com/products/skywall-2",
-      "source": "product_hunt",
-      "rank_now": 3,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "Upcycle",
-      "url": "https://www.producthunt.com/products/upcycle",
-      "source": "product_hunt",
-      "rank_now": 4,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "Nico",
-      "url": "https://www.producthunt.com/products/nico-2",
-      "source": "product_hunt",
-      "rank_now": 5,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "Exa 3.1",
-      "url": "https://www.producthunt.com/products/exa-ai",
-      "source": "product_hunt",
-      "rank_now": 6,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "Texthyper",
-      "url": "https://www.producthunt.com/products/texthyper",
-      "source": "product_hunt",
-      "rank_now": 7,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "Superintendent",
-      "url": "https://www.producthunt.com/products/superintendent-app",
-      "source": "product_hunt",
-      "rank_now": 8,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "Sarastus",
-      "url": "https://www.producthunt.com/products/sarastus",
-      "source": "product_hunt",
-      "rank_now": 9,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "Hronika",
-      "url": "https://www.producthunt.com/products/hronika",
-      "source": "product_hunt",
-      "rank_now": 10,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "Nitrobase",
-      "url": "https://www.producthunt.com/products/nitrobase-2",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "Tacit Headphones",
-      "url": "https://www.producthunt.com/products/tacit-headphones",
-      "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "Lumo Code",
-      "url": "https://www.producthunt.com/products/proton-2",
-      "source": "product_hunt",
-      "rank_now": 13,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "frugl",
-      "url": "https://www.producthunt.com/products/frugl-3",
-      "source": "product_hunt",
-      "rank_now": 14,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
     {
       "name": "Vibe Kids",
       "url": "https://www.producthunt.com/products/vibe-kids",
       "source": "product_hunt",
-      "rank_now": 15,
+      "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
       "name": "TouchBar Layers",
       "url": "https://www.producthunt.com/products/touchbar-layers",
       "source": "product_hunt",
-      "rank_now": 16,
+      "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "OpenNetMeter",
+      "url": "https://www.producthunt.com/products/opennetmeter",
+      "source": "product_hunt",
+      "rank_now": 3,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
       "name": "Claude Duet",
-      "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+      "url": "https://www.producthunt.com/products/claude",
       "source": "product_hunt",
-      "rank_now": 17,
+      "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "frugl",
+      "url": "https://www.producthunt.com/products/frugl-3",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Nico",
+      "url": "https://www.producthunt.com/products/nico-2",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Koyal TTS by Plivo",
+      "url": "https://www.producthunt.com/products/plivo",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Altertable.ai",
+      "url": "https://www.producthunt.com/products/altertable",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "SKYWALL",
+      "url": "https://www.producthunt.com/products/skywall-2",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
       "name": "Brandfetch for ChatGPT",
       "url": "https://www.producthunt.com/products/brandfetch",
       "source": "product_hunt",
-      "rank_now": 18,
+      "rank_now": 10,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Tacit Headphones",
+      "url": "https://www.producthunt.com/products/tacit-headphones",
+      "source": "product_hunt",
+      "rank_now": 11,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Claude Explore",
+      "url": "https://www.producthunt.com/products/claude-explore",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Hronika",
+      "url": "https://www.producthunt.com/products/hronika",
+      "source": "product_hunt",
+      "rank_now": 13,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Solar Mini 4.5 by Upstage",
+      "url": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage",
+      "source": "product_hunt",
+      "rank_now": 14,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
       "name": "Clarify Signals",
       "url": "https://www.producthunt.com/products/clarify-6",
       "source": "product_hunt",
+      "rank_now": 15,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Exa 3.1",
+      "url": "https://www.producthunt.com/products/exa-ai",
+      "source": "product_hunt",
+      "rank_now": 16,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Superintendent",
+      "url": "https://www.producthunt.com/products/superintendent-app",
+      "source": "product_hunt",
+      "rank_now": 17,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Upcycle",
+      "url": "https://www.producthunt.com/products/upcycle",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Lumo Code",
+      "url": "https://www.producthunt.com/products/proton-2",
+      "source": "product_hunt",
       "rank_now": 19,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
       "name": "Behavly",
@@ -161,47 +161,47 @@
       "source": "product_hunt",
       "rank_now": 20,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
-      "name": "Koyal TTS by Plivo",
-      "url": "https://www.producthunt.com/products/plivo",
+      "name": "Texthyper",
+      "url": "https://www.producthunt.com/products/texthyper",
       "source": "product_hunt",
       "rank_now": 21,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "Altertable.ai",
-      "url": "https://www.producthunt.com/products/altertable",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
-    },
-    {
-      "name": "OpenNetMeter",
-      "url": "https://www.producthunt.com/products/opennetmeter",
-      "source": "product_hunt",
-      "rank_now": 23,
-      "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
       "name": "Pane",
       "url": "https://www.producthunt.com/products/pane-3",
       "source": "product_hunt",
-      "rank_now": 24,
+      "rank_now": 22,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
       "name": "Qwen-SVG",
       "url": "https://www.producthunt.com/products/qwen4-max-preview",
       "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Sarastus",
+      "url": "https://www.producthunt.com/products/sarastus",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
+    },
+    {
+      "name": "Nitrobase",
+      "url": "https://www.producthunt.com/products/nitrobase-2",
+      "source": "product_hunt",
       "rank_now": 25,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
       "name": "Global Weather Data",
@@ -209,39 +209,39 @@
       "source": "product_hunt",
       "rank_now": 26,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
-      "name": "Ideogram 4.6 Dev",
-      "url": "https://www.producthunt.com/products/ideogram",
+      "name": "baton",
+      "url": "https://www.producthunt.com/products/baton-10",
       "source": "product_hunt",
       "rank_now": 27,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
-      "name": "PocketRoll 35",
-      "url": "https://www.producthunt.com/products/pocketroll-35",
+      "name": "Paranormal Activity Monitor",
+      "url": "https://www.producthunt.com/products/paranormal-activity-monitor",
       "source": "product_hunt",
       "rank_now": 28,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
-      "name": "Laminary",
-      "url": "https://www.producthunt.com/products/laminary",
+      "name": "Dicta",
+      "url": "https://www.producthunt.com/products/dicta-2",
       "source": "product_hunt",
       "rank_now": 29,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
-      "name": "Ownfeed 2.0",
-      "url": "https://www.producthunt.com/products/ownfeed",
+      "name": "Sky by SKYLARK",
+      "url": "https://www.producthunt.com/products/sky-by-skylark",
       "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-11 18:00:42 UTC+08:00"
+      "fetched_at": "2026-12-12 13:26:35 UTC+08:00"
     }
   ],
   "errors": []

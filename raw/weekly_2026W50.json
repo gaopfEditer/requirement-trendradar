@@ -1,85 +1,180 @@
 {
   "week": "2026-W50",
-  "generated_at": "2026-12-11T18:01:39+08:00",
-  "source": "fixture",
+  "generated_at": "2026-12-12T13:27:33+08:00",
+  "source": "computed",
   "timezone_label": "香港",
-  "keywords_top": [
-    {
-      "rank": 1,
-      "keyword": "make.com alternative",
-      "geo": "US",
-      "track": "自动化平台",
-      "interest_now": 28,
-      "interest_prev": 15,
-      "delta": 13,
-      "growth_score": 13,
-      "pay_intent_score": 3,
-      "slope_90d": "上升"
-    },
-    {
-      "rank": 2,
-      "keyword": "lovable",
-      "geo": "US",
-      "track": "AI 建站",
-      "interest_now": 68,
-      "interest_prev": 58,
-      "delta": 10,
-      "growth_score": 10,
-      "pay_intent_score": 2,
-      "slope_90d": "上升"
-    },
-    {
-      "rank": 3,
-      "keyword": "ai app audit",
-      "geo": "US",
-      "track": "AI 工具",
-      "interest_now": 42,
-      "interest_prev": 35,
-      "delta": 7,
-      "growth_score": 7,
-      "pay_intent_score": 3,
-      "slope_90d": "上升"
-    }
-  ],
+  "keywords_top": [],
   "apps_top": [
     {
-      "rank": 1,
-      "name": "Lovable",
-      "url": "https://www.producthunt.com/products/lovable",
+      "name": "OpenNetMeter",
+      "url": "https://www.producthunt.com/products/opennetmeter",
       "source": "product_hunt",
       "rank_now": 3,
-      "rank_prev": 12,
+      "rank_prev": 23,
+      "rank_delta": -20,
+      "growth_score": 20,
+      "signal_note": "排名上升 20 位",
+      "new_entry": false,
+      "rank": 1
+    },
+    {
+      "name": "Vibe Kids",
+      "url": "https://www.producthunt.com/products/vibe-kids",
+      "source": "product_hunt",
+      "rank_now": 1,
+      "rank_prev": 15,
+      "rank_delta": -14,
+      "growth_score": 14,
+      "signal_note": "排名上升 14 位",
+      "new_entry": false,
+      "rank": 2
+    },
+    {
+      "name": "TouchBar Layers",
+      "url": "https://www.producthunt.com/products/touchbar-layers",
+      "source": "product_hunt",
+      "rank_now": 2,
+      "rank_prev": 16,
+      "rank_delta": -14,
+      "growth_score": 14,
+      "signal_note": "排名上升 14 位",
+      "new_entry": false,
+      "rank": 3
+    },
+    {
+      "name": "Koyal TTS by Plivo",
+      "url": "https://www.producthunt.com/products/plivo",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "rank_prev": 21,
+      "rank_delta": -14,
+      "growth_score": 14,
+      "signal_note": "排名上升 14 位",
+      "new_entry": false,
+      "rank": 4
+    },
+    {
+      "name": "Altertable.ai",
+      "url": "https://www.producthunt.com/products/altertable",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "rank_prev": 22,
+      "rank_delta": -14,
+      "growth_score": 14,
+      "signal_note": "排名上升 14 位",
+      "new_entry": false,
+      "rank": 5
+    },
+    {
+      "name": "Claude Duet",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "product_hunt",
+      "rank_now": 4,
+      "rank_prev": 17,
+      "rank_delta": -13,
+      "growth_score": 13,
+      "signal_note": "排名上升 13 位",
+      "new_entry": false,
+      "rank": 6
+    },
+    {
+      "name": "frugl",
+      "url": "https://www.producthunt.com/products/frugl-3",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "rank_prev": 14,
       "rank_delta": -9,
       "growth_score": 9,
       "signal_note": "排名上升 9 位",
-      "new_entry": false
+      "new_entry": false,
+      "rank": 7
     },
     {
-      "rank": 2,
-      "name": "n8n",
-      "url": "https://www.producthunt.com/products/n8n",
+      "name": "Brandfetch for ChatGPT",
+      "url": "https://www.producthunt.com/products/brandfetch",
       "source": "product_hunt",
-      "rank_now": 8,
-      "rank_prev": 14,
-      "rank_delta": -6,
-      "growth_score": 6,
-      "signal_note": "排名上升 6 位",
-      "new_entry": false
+      "rank_now": 10,
+      "rank_prev": 18,
+      "rank_delta": -8,
+      "growth_score": 8,
+      "signal_note": "排名上升 8 位",
+      "new_entry": false,
+      "rank": 8
+    },
+    {
+      "name": "Clarify Signals",
+      "url": "https://www.producthunt.com/products/clarify-6",
+      "source": "product_hunt",
+      "rank_now": 15,
+      "rank_prev": 19,
+      "rank_delta": -4,
+      "growth_score": 4,
+      "signal_note": "排名上升 4 位",
+      "new_entry": false,
+      "rank": 9
+    },
+    {
+      "name": "Pane",
+      "url": "https://www.producthunt.com/products/pane-3",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "rank_prev": 24,
+      "rank_delta": -2,
+      "growth_score": 2,
+      "signal_note": "排名上升 2 位",
+      "new_entry": false,
+      "rank": 10
     }
   ],
   "new_entries": [
     {
-      "rank": 1,
-      "name": "SuperLocalMemory",
-      "url": "https://www.producthunt.com/products/superlocalmemory-v2",
+      "name": "baton",
+      "url": "https://www.producthunt.com/products/baton-10",
       "source": "product_hunt",
-      "rank_now": 1,
+      "rank_now": 27,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
       "signal_note": "新进榜",
-      "new_entry": true
+      "new_entry": true,
+      "rank": 1
+    },
+    {
+      "name": "Paranormal Activity Monitor",
+      "url": "https://www.producthunt.com/products/paranormal-activity-monitor",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 2
+    },
+    {
+      "name": "Dicta",
+      "url": "https://www.producthunt.com/products/dicta-2",
+      "source": "product_hunt",
+      "rank_now": 29,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 3
+    },
+    {
+      "name": "Sky by SKYLARK",
+      "url": "https://www.producthunt.com/products/sky-by-skylark",
+      "source": "product_hunt",
+      "rank_now": 30,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 4
     }
   ],
-  "skipped": "insufficient_history"
+  "skipped": null
 }
