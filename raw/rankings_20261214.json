@@ -1,247 +1,247 @@
 {
-  "run_id": "20261214-141122-d2da82ae",
-  "fetched_at": "2026-12-14 14:11:22 UTC+08:00",
+  "run_id": "20261214-232306-77fe1454",
+  "fetched_at": "2026-12-14 23:23:06 UTC+08:00",
   "source_version": "producthunt-atom-feed-v1",
   "items": [
     {
-      "name": "BrewPing",
-      "url": "https://www.producthunt.com/products/brewping",
+      "name": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
       "source": "product_hunt",
       "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "VORP",
-      "url": "https://www.producthunt.com/products/vorp",
+      "name": "SocialInbox",
+      "url": "https://www.producthunt.com/products/socialinbox",
       "source": "product_hunt",
       "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "SideGlass",
-      "url": "https://www.producthunt.com/products/sideglass-2",
+      "name": "PixVerse V7",
+      "url": "https://www.producthunt.com/products/pixverse",
       "source": "product_hunt",
       "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "CabinCRM",
-      "url": "https://www.producthunt.com/products/cabincrm",
+      "name": "Jason AI GTM Harness",
+      "url": "https://www.producthunt.com/products/reply-io",
       "source": "product_hunt",
       "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "yPrompt",
-      "url": "https://www.producthunt.com/products/yprompt",
+      "name": "Arcjet",
+      "url": "https://www.producthunt.com/products/arcjet",
       "source": "product_hunt",
       "rank_now": 5,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "Treehouse",
-      "url": "https://www.producthunt.com/products/treehouse-2",
+      "name": "Knowmad",
+      "url": "https://www.producthunt.com/products/knowmad",
       "source": "product_hunt",
       "rank_now": 6,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "Termphin",
-      "url": "https://www.producthunt.com/products/termphin",
+      "name": "Ralio",
+      "url": "https://www.producthunt.com/products/ralio",
       "source": "product_hunt",
       "rank_now": 7,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "ScrubiMail",
-      "url": "https://www.producthunt.com/products/scrubimail",
+      "name": "Alrighty",
+      "url": "https://www.producthunt.com/products/alrighty",
       "source": "product_hunt",
       "rank_now": 8,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "Bloop: Gentle Weight Tracker",
-      "url": "https://www.producthunt.com/products/bloop-gentle-weight-tracker",
+      "name": "Enio",
+      "url": "https://www.producthunt.com/products/enio",
       "source": "product_hunt",
       "rank_now": 9,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "Aucert",
-      "url": "https://www.producthunt.com/products/aucert",
+      "name": "CodeRabbit v2 Review Harness",
+      "url": "https://www.producthunt.com/products/coderabbit",
       "source": "product_hunt",
       "rank_now": 10,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "Matter Mail",
-      "url": "https://www.producthunt.com/products/matter-mail",
+      "name": "Oey! by VoiceTaking",
+      "url": "https://www.producthunt.com/products/voicetaking",
       "source": "product_hunt",
       "rank_now": 11,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "name": "Monid: Free Social API",
+      "url": "https://www.producthunt.com/products/monid",
       "source": "product_hunt",
       "rank_now": 12,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "Gemini Transcribe 1 & Live 1",
-      "url": "https://www.producthunt.com/products/gemini-6",
+      "name": "DFIRST",
+      "url": "https://www.producthunt.com/products/dfirst",
       "source": "product_hunt",
       "rank_now": 13,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "Google Antigravity v2.39.0",
+      "url": "https://www.producthunt.com/products/google-antigravity",
+      "source": "product_hunt",
+      "rank_now": 14,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "Brandy",
+      "url": "https://www.producthunt.com/products/brandy-6",
+      "source": "product_hunt",
+      "rank_now": 15,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "Lumier",
+      "url": "https://www.producthunt.com/products/lumier",
+      "source": "product_hunt",
+      "rank_now": 16,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "Workout Notes: Gym Tracker Log",
+      "url": "https://www.producthunt.com/products/workout-notes-gym-tracker-log",
+      "source": "product_hunt",
+      "rank_now": 17,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "own.page 2.0",
+      "url": "https://www.producthunt.com/products/own-page",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "Sunzu",
+      "url": "https://www.producthunt.com/products/sunzu",
+      "source": "product_hunt",
+      "rank_now": 19,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "Voyager",
+      "url": "https://www.producthunt.com/products/voyager-8",
+      "source": "product_hunt",
+      "rank_now": 20,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "Doc2Doodle",
+      "url": "https://www.producthunt.com/products/doc2doodle",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "Website Conversion Audit",
+      "url": "https://www.producthunt.com/products/website-conversion-audit",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "Instinct app",
+      "url": "https://www.producthunt.com/products/instinct-3",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "Searchlight",
+      "url": "https://www.producthunt.com/products/searchlight-3",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
       "name": "LocalBrief",
       "url": "https://www.producthunt.com/products/localbrief",
       "source": "product_hunt",
-      "rank_now": 14,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "Agent+ by Tarrasmart",
-      "url": "https://www.producthunt.com/products/agent-by-tarrasmart",
-      "source": "product_hunt",
-      "rank_now": 15,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "LockView",
-      "url": "https://www.producthunt.com/products/lockview",
-      "source": "product_hunt",
-      "rank_now": 16,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "Nimbra",
-      "url": "https://www.producthunt.com/products/nimbra",
-      "source": "product_hunt",
-      "rank_now": 17,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "DocsAlot Support Widget",
-      "url": "https://www.producthunt.com/products/docsalot-2",
-      "source": "product_hunt",
-      "rank_now": 18,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "Rigvane",
-      "url": "https://www.producthunt.com/products/rigvane",
-      "source": "product_hunt",
-      "rank_now": 19,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "Trash Day",
-      "url": "https://www.producthunt.com/products/trash-day-3",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "Kite",
-      "url": "https://www.producthunt.com/products/kite-14",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "Sitepeel",
-      "url": "https://www.producthunt.com/products/sitepeel",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "SoftSync",
-      "url": "https://www.producthunt.com/products/softsync",
-      "source": "product_hunt",
-      "rank_now": 23,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "kotodayori",
-      "url": "https://www.producthunt.com/products/kotodayori",
-      "source": "product_hunt",
-      "rank_now": 24,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "Collections",
-      "url": "https://www.producthunt.com/products/collections-2",
-      "source": "product_hunt",
       "rank_now": 25,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "Metroskop",
-      "url": "https://www.producthunt.com/products/metroskop",
-      "source": "product_hunt",
-      "rank_now": 26,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
       "name": "Quite Handy",
       "url": "https://www.producthunt.com/products/quite-handy",
       "source": "product_hunt",
-      "rank_now": 27,
+      "rank_now": 26,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
-      "name": "Joynubi",
-      "url": "https://www.producthunt.com/products/joynubi",
+      "name": "SoftSync",
+      "url": "https://www.producthunt.com/products/softsync",
+      "source": "product_hunt",
+      "rank_now": 27,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "Wormhole",
+      "url": "https://www.producthunt.com/products/wormhole-2",
       "source": "product_hunt",
       "rank_now": 28,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
+    },
+    {
+      "name": "Metroskop",
+      "url": "https://www.producthunt.com/products/metroskop",
+      "source": "product_hunt",
+      "rank_now": 29,
+      "category_tags": [],
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
       "name": "LittlePost",
       "url": "https://www.producthunt.com/products/littlepost",
       "source": "product_hunt",
-      "rank_now": 29,
-      "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
-    },
-    {
-      "name": "Google MedGemma 2",
-      "url": "https://www.producthunt.com/products/google",
-      "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-14 14:11:22 UTC+08:00"
+      "fetched_at": "2026-12-14 23:23:06 UTC+08:00"
     }
   ],
   "errors": []
