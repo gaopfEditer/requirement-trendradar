@@ -1,12 +1,136 @@
 {
   "runs": [
     {
-      "run_id": "20261216-014158-a208e690",
+      "run_id": "20261216-113418-d71d268b",
       "step": "publish_site",
       "status": "running",
-      "started_at": "2026-12-16 01:41:58 UTC+08:00",
+      "started_at": "2026-12-16 11:34:18 UTC+08:00",
       "ended_at": null,
       "counts": {},
+      "error": null,
+      "meta": {}
+    },
+    {
+      "run_id": "20261216-113418-de68b080",
+      "step": "build_weekly_movers",
+      "status": "success",
+      "started_at": "2026-12-16 11:34:18 UTC+08:00",
+      "ended_at": "2026-12-16 11:34:18 UTC+08:00",
+      "counts": {
+        "keywords": 3,
+        "apps": 2,
+        "new_entries": 1
+      },
+      "error": null,
+      "meta": {
+        "source": "fixture",
+        "week": "2026-W51"
+      }
+    },
+    {
+      "run_id": "20261216-113418-8a0e50c7",
+      "step": "build_opportunity_cards",
+      "status": "success",
+      "started_at": "2026-12-16 11:34:18 UTC+08:00",
+      "ended_at": "2026-12-16 11:34:18 UTC+08:00",
+      "counts": {
+        "cards": 144,
+        "job_leads_merged": 0
+      },
+      "error": null,
+      "meta": {}
+    },
+    {
+      "run_id": "20261216-113319-a92aae1c",
+      "step": "ingest_job_leads",
+      "status": "success",
+      "started_at": "2026-12-16 11:33:19 UTC+08:00",
+      "ended_at": "2026-12-16 11:34:18 UTC+08:00",
+      "counts": {
+        "jobs": 26,
+        "recommend": 0,
+        "freelancer_raw": 26,
+        "opportunity_merged": 0
+      },
+      "error": null,
+      "meta": {
+        "fiverr_skipped": true,
+        "fiverr_reason": "HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests"
+      }
+    },
+    {
+      "run_id": "20261216-113319-f7ed955c",
+      "step": "ingest_rankings",
+      "status": "success",
+      "started_at": "2026-12-16 11:33:19 UTC+08:00",
+      "ended_at": "2026-12-16 11:33:19 UTC+08:00",
+      "counts": {
+        "items": 32,
+        "delta": 62
+      },
+      "error": null,
+      "meta": {
+        "source": "product_hunt+csv",
+        "version": "producthunt-atom-feed-v1",
+        "used_csv": true,
+        "ph_failed": false
+      }
+    },
+    {
+      "run_id": "20261216-113319-2b070f7d",
+      "step": "ingest_trends",
+      "status": "partial",
+      "started_at": "2026-12-16 11:33:19 UTC+08:00",
+      "ended_at": "2026-12-16 11:33:19 UTC+08:00",
+      "counts": {},
+      "error": "Live Trends unavailable; used fixtures",
+      "meta": {
+        "source": "demo",
+        "trends_fallback_demo": true,
+        "note": "live Google Trends failed"
+      }
+    },
+    {
+      "run_id": "20261216-113319-4995f14f",
+      "step": "ingest_trends",
+      "status": "success",
+      "started_at": "2026-12-16 11:33:19 UTC+08:00",
+      "ended_at": "2026-12-16 11:33:19 UTC+08:00",
+      "counts": {
+        "items": 5,
+        "errors": 0,
+        "geos": 1
+      },
+      "error": null,
+      "meta": {
+        "source": "demo",
+        "version": "pytrends-4.9"
+      }
+    },
+    {
+      "run_id": "20261216-113241-1fd7067a",
+      "step": "ingest_trends",
+      "status": "failed",
+      "started_at": "2026-12-16 11:32:41 UTC+08:00",
+      "ended_at": "2026-12-16 11:33:19 UTC+08:00",
+      "counts": {
+        "items": 0
+      },
+      "error": "salon website online booking@US: The request failed: Google returned a response with code 400; dental website with online scheduling@US: The request failed: Google returned a response with code 400; barbershop website appointment booking@US: The request failed: Google returned a response with code 400; spa website book now button@US: The request failed: Google returned a response with code 400; clinic website patient booking@US: The request failed: Google returned a response with code 400",
+      "meta": {
+        "source": "pytrends",
+        "version": "pytrends-4.9"
+      }
+    },
+    {
+      "run_id": "20261216-014158-a208e690",
+      "step": "publish_site",
+      "status": "success",
+      "started_at": "2026-12-16 01:41:58 UTC+08:00",
+      "ended_at": "2026-12-16 01:41:58 UTC+08:00",
+      "counts": {
+        "files": 7
+      },
       "error": null,
       "meta": {}
     },
@@ -27150,5 +27274,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-16 01:41:58 UTC+08:00"
+  "last_updated": "2026-12-16 11:34:18 UTC+08:00"
 }
