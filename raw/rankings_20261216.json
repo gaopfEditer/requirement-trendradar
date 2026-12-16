@@ -1,247 +1,247 @@
 {
-  "run_id": "20261216-113319-f7ed955c",
-  "fetched_at": "2026-12-16 11:33:19 UTC+08:00",
+  "run_id": "20261216-231016-4ea8a403",
+  "fetched_at": "2026-12-16 23:10:16 UTC+08:00",
   "source_version": "producthunt-atom-feed-v1",
   "items": [
     {
-      "name": "Klex Bots",
-      "url": "https://www.producthunt.com/products/klex-bots",
+      "name": "Clypy Teams",
+      "url": "https://www.producthunt.com/products/clypy",
       "source": "product_hunt",
       "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "postmote",
-      "url": "https://www.producthunt.com/products/postmote",
+      "name": "Tempo",
+      "url": "https://www.producthunt.com/products/tempo-labs",
       "source": "product_hunt",
       "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "TurnShift",
-      "url": "https://www.producthunt.com/products/turnshift",
+      "name": "Paradev Cloud",
+      "url": "https://www.producthunt.com/products/superset-5",
       "source": "product_hunt",
       "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "Stoic Browser",
-      "url": "https://www.producthunt.com/products/stoic-browser",
+      "name": "Opendive",
+      "url": "https://www.producthunt.com/products/opendive-2",
       "source": "product_hunt",
       "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "Unite MCP",
-      "url": "https://www.producthunt.com/products/unite-mcp",
+      "name": "Validere",
+      "url": "https://www.producthunt.com/products/validere",
       "source": "product_hunt",
       "rank_now": 5,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "Stack Overflow for Agents",
-      "url": "https://www.producthunt.com/products/stack-overflow",
+      "name": "G-MOS",
+      "url": "https://www.producthunt.com/products/g-mos",
       "source": "product_hunt",
       "rank_now": 6,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "Cloudflare Clef 2",
-      "url": "https://www.producthunt.com/products/cloudflare",
+      "name": "Final Call",
+      "url": "https://www.producthunt.com/products/final-call",
       "source": "product_hunt",
       "rank_now": 7,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "Skydive in ChatGPT",
-      "url": "https://www.producthunt.com/products/openai",
+      "name": "Willow Notetaker",
+      "url": "https://www.producthunt.com/products/willow-voice",
       "source": "product_hunt",
       "rank_now": 8,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "MailCheap",
-      "url": "https://www.producthunt.com/products/mailcheap-3",
+      "name": "Motionmallow",
+      "url": "https://www.producthunt.com/products/motionmallow",
       "source": "product_hunt",
       "rank_now": 9,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "Claude Widgets",
-      "url": "https://www.producthunt.com/products/claude",
+      "name": "Loosn",
+      "url": "https://www.producthunt.com/products/loosn",
       "source": "product_hunt",
       "rank_now": 10,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "notarity",
-      "url": "https://www.producthunt.com/products/notarity",
+      "name": "AIDesigner Desktop",
+      "url": "https://www.producthunt.com/products/aidesigner",
       "source": "product_hunt",
       "rank_now": 11,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "Agent Max by Animaker",
-      "url": "https://www.producthunt.com/products/animaker",
+      "name": "Nemotron 3.5 Decision",
+      "url": "https://www.producthunt.com/products/nvidia",
       "source": "product_hunt",
       "rank_now": 12,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "Supercedric",
-      "url": "https://www.producthunt.com/products/supercedric",
+      "name": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
       "source": "product_hunt",
       "rank_now": 13,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "SciSpace API",
-      "url": "https://www.producthunt.com/products/typeset",
+      "name": "AWS Amplify",
+      "url": "https://www.producthunt.com/products/aws",
       "source": "product_hunt",
       "rank_now": 14,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "tiun Revenue Agent",
-      "url": "https://www.producthunt.com/products/tiun-2",
+      "name": "CapTable by Lovie",
+      "url": "https://www.producthunt.com/products/captable-by-lovie",
       "source": "product_hunt",
       "rank_now": 15,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "Karpo Land",
-      "url": "https://www.producthunt.com/products/karpo-land",
+      "name": "RideMyPark",
+      "url": "https://www.producthunt.com/products/ridemypark",
       "source": "product_hunt",
       "rank_now": 16,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "Krisp Voice Isolation API",
-      "url": "https://www.producthunt.com/products/krisp",
+      "name": "Blip AI for Linux",
+      "url": "https://www.producthunt.com/products/blip-ai-for-linux",
       "source": "product_hunt",
       "rank_now": 17,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "LILY",
-      "url": "https://www.producthunt.com/products/lily-10",
+      "name": "Zots",
+      "url": "https://www.producthunt.com/products/zots",
       "source": "product_hunt",
       "rank_now": 18,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
-      "name": "HeatmapSEO",
-      "url": "https://www.producthunt.com/products/heatmapseo",
+      "name": "Cra",
+      "url": "https://www.producthunt.com/products/cra",
       "source": "product_hunt",
       "rank_now": 19,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
+    },
+    {
+      "name": "Solid Labs",
+      "url": "https://www.producthunt.com/products/solid-labs",
+      "source": "product_hunt",
+      "rank_now": 20,
+      "category_tags": [],
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
+    },
+    {
+      "name": "viewtower.ai",
+      "url": "https://www.producthunt.com/products/viewtower-ai",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "category_tags": [],
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
+    },
+    {
+      "name": "Gleap 2",
+      "url": "https://www.producthunt.com/products/gleap",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "category_tags": [],
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
+    },
+    {
+      "name": "Google Lyria 4",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
+    },
+    {
+      "name": "Kea by Heard Labs",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
+    },
+    {
+      "name": "Sunflower",
+      "url": "https://www.producthunt.com/products/sunflower-3",
+      "source": "product_hunt",
+      "rank_now": 25,
+      "category_tags": [],
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
+    },
+    {
+      "name": "SparrowCRM",
+      "url": "https://www.producthunt.com/products/sparrowcrm",
+      "source": "product_hunt",
+      "rank_now": 26,
+      "category_tags": [],
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
+    },
+    {
+      "name": "Geekflare Crawl API",
+      "url": "https://www.producthunt.com/products/geekflare-api",
+      "source": "product_hunt",
+      "rank_now": 27,
+      "category_tags": [],
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
+    },
+    {
+      "name": "Anime.js Editor",
+      "url": "https://www.producthunt.com/products/anime-js-editor",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "category_tags": [],
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
+    },
+    {
+      "name": "Insta360 Toast",
+      "url": "https://www.producthunt.com/products/insta-360",
+      "source": "product_hunt",
+      "rank_now": 29,
+      "category_tags": [],
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
       "name": "VILOG",
       "url": "https://www.producthunt.com/products/vilog",
       "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
-    },
-    {
-      "name": "AgentJam",
-      "url": "https://www.producthunt.com/products/agentjam",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
-    },
-    {
-      "name": "ProxyRouter",
-      "url": "https://www.producthunt.com/products/proxyrouter",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
-    },
-    {
-      "name": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "product_hunt",
-      "rank_now": 23,
-      "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
-    },
-    {
-      "name": "Rook-1",
-      "url": "https://www.producthunt.com/products/staysecure-2",
-      "source": "product_hunt",
-      "rank_now": 24,
-      "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
-    },
-    {
-      "name": "Nuv1",
-      "url": "https://www.producthunt.com/products/nuv1",
-      "source": "product_hunt",
-      "rank_now": 25,
-      "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
-    },
-    {
-      "name": "Aglit AI",
-      "url": "https://www.producthunt.com/products/aglit-ai",
-      "source": "product_hunt",
-      "rank_now": 26,
-      "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
-    },
-    {
-      "name": "Recallnor",
-      "url": "https://www.producthunt.com/products/recallnor",
-      "source": "product_hunt",
-      "rank_now": 27,
-      "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
-    },
-    {
-      "name": "Yoob",
-      "url": "https://www.producthunt.com/products/yoob",
-      "source": "product_hunt",
-      "rank_now": 28,
-      "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
-    },
-    {
-      "name": "RSCode",
-      "url": "https://www.producthunt.com/products/rscode",
-      "source": "product_hunt",
-      "rank_now": 29,
-      "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
-    },
-    {
-      "name": "Duplo",
-      "url": "https://www.producthunt.com/products/duplo-2",
-      "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-16 11:33:19 UTC+08:00"
+      "fetched_at": "2026-12-16 23:10:16 UTC+08:00"
     }
   ],
   "errors": []
