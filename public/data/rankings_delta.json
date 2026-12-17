@@ -1,113 +1,25 @@
 {
-  "updated_at": "2026-12-17 06:57:10 UTC+08:00",
+  "updated_at": "2026-12-17 13:04:55 UTC+08:00",
   "items": [
     {
-      "name": "Geekflare Crawl API",
-      "url": "https://www.producthunt.com/products/geekflare-api",
+      "name": "SparrowCRM",
+      "url": "https://www.producthunt.com/products/sparrowcrm",
       "source": "product_hunt",
       "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 27,
-      "rank_delta": -26,
-      "signal_note": "排名上升 26 位"
-    },
-    {
-      "name": "Validere",
-      "url": "https://www.producthunt.com/products/validere",
-      "source": "product_hunt",
-      "rank_now": 2,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 5,
-      "rank_delta": -3,
-      "signal_note": "排名上升 3 位"
-    },
-    {
-      "name": "Google Lyria 4",
-      "url": "https://www.producthunt.com/products/google",
-      "source": "product_hunt",
-      "rank_now": 3,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 23,
-      "rank_delta": -20,
-      "signal_note": "排名上升 20 位"
-    },
-    {
-      "name": "G-MOS",
-      "url": "https://www.producthunt.com/products/g-mos",
-      "source": "product_hunt",
-      "rank_now": 4,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 6,
-      "rank_delta": -2,
-      "signal_note": "排名上升 2 位"
-    },
-    {
-      "name": "Solid Labs",
-      "url": "https://www.producthunt.com/products/solid-labs",
-      "source": "product_hunt",
-      "rank_now": 5,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 20,
-      "rank_delta": -15,
-      "signal_note": "排名上升 15 位"
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 26,
+      "rank_delta": -25,
+      "signal_note": "排名上升 25 位"
     },
     {
       "name": "Motionmallow",
       "url": "https://www.producthunt.com/products/motionmallow",
       "source": "product_hunt",
-      "rank_now": 6,
+      "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
       "rank_prev": 9,
-      "rank_delta": -3,
-      "signal_note": "排名上升 3 位"
-    },
-    {
-      "name": "SparrowCRM",
-      "url": "https://www.producthunt.com/products/sparrowcrm",
-      "source": "product_hunt",
-      "rank_now": 7,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 26,
-      "rank_delta": -19,
-      "signal_note": "排名上升 19 位"
-    },
-    {
-      "name": "AIDesigner Desktop",
-      "url": "https://www.producthunt.com/products/aidesigner",
-      "source": "product_hunt",
-      "rank_now": 8,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 11,
-      "rank_delta": -3,
-      "signal_note": "排名上升 3 位"
-    },
-    {
-      "name": "Loosn",
-      "url": "https://www.producthunt.com/products/loosn",
-      "source": "product_hunt",
-      "rank_now": 9,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 10,
-      "rank_delta": -1,
-      "signal_note": "排名上升 1 位"
-    },
-    {
-      "name": "Blip AI for Linux",
-      "url": "https://www.producthunt.com/products/blip-ai-for-linux",
-      "source": "product_hunt",
-      "rank_now": 10,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 17,
       "rank_delta": -7,
       "signal_note": "排名上升 7 位"
     },
@@ -115,177 +27,265 @@
       "name": "RideMyPark",
       "url": "https://www.producthunt.com/products/ridemypark",
       "source": "product_hunt",
-      "rank_now": 11,
+      "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
       "rank_prev": 16,
-      "rank_delta": -5,
-      "signal_note": "排名上升 5 位"
+      "rank_delta": -13,
+      "signal_note": "排名上升 13 位"
+    },
+    {
+      "name": "Blip AI for Linux",
+      "url": "https://www.producthunt.com/products/blip-ai-for-linux",
+      "source": "product_hunt",
+      "rank_now": 4,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 17,
+      "rank_delta": -13,
+      "signal_note": "排名上升 13 位"
     },
     {
       "name": "Cap Table by Lovie",
       "url": "https://www.producthunt.com/products/captable-by-lovie",
       "source": "product_hunt",
-      "rank_now": 12,
+      "rank_now": 5,
       "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
       "rank_prev": null,
       "rank_delta": null,
       "signal_note": "新进榜"
     },
     {
-      "name": "Zots",
-      "url": "https://www.producthunt.com/products/zots",
-      "source": "product_hunt",
-      "rank_now": 13,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 18,
-      "rank_delta": -5,
-      "signal_note": "排名上升 5 位"
-    },
-    {
-      "name": "Clypy Teams",
-      "url": "https://www.producthunt.com/products/clypy",
-      "source": "product_hunt",
-      "rank_now": 14,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 1,
-      "rank_delta": 13,
-      "signal_note": "排名下降 13 位"
-    },
-    {
       "name": "AWS Amplify",
       "url": "https://www.producthunt.com/products/aws",
       "source": "product_hunt",
-      "rank_now": 15,
+      "rank_now": 6,
       "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
       "rank_prev": 14,
-      "rank_delta": 1,
-      "signal_note": "排名下降 1 位"
-    },
-    {
-      "name": "Willow Notetaker",
-      "url": "https://www.producthunt.com/products/willow-voice",
-      "source": "product_hunt",
-      "rank_now": 16,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 8,
-      "rank_delta": 8,
-      "signal_note": "排名下降 8 位"
-    },
-    {
-      "name": "Anime.js Editor",
-      "url": "https://www.producthunt.com/products/anime-js-editor",
-      "source": "product_hunt",
-      "rank_now": 17,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 28,
-      "rank_delta": -11,
-      "signal_note": "排名上升 11 位"
-    },
-    {
-      "name": "Cra",
-      "url": "https://www.producthunt.com/products/cra",
-      "source": "product_hunt",
-      "rank_now": 18,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 19,
-      "rank_delta": -1,
-      "signal_note": "排名上升 1 位"
-    },
-    {
-      "name": "Kea by Heard Labs",
-      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
-      "source": "product_hunt",
-      "rank_now": 19,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 24,
-      "rank_delta": -5,
-      "signal_note": "排名上升 5 位"
-    },
-    {
-      "name": "Paradev Cloud",
-      "url": "https://www.producthunt.com/products/superset-5",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 3,
-      "rank_delta": 17,
-      "signal_note": "排名下降 17 位"
-    },
-    {
-      "name": "viewtower.ai",
-      "url": "https://www.producthunt.com/products/viewtower-ai",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 21,
-      "rank_delta": 0,
-      "signal_note": "持平"
-    },
-    {
-      "name": "Opendive",
-      "url": "https://www.producthunt.com/products/opendive-2",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 4,
-      "rank_delta": 18,
-      "signal_note": "排名下降 18 位"
-    },
-    {
-      "name": "Sunflower",
-      "url": "https://www.producthunt.com/products/sunflower-3",
-      "source": "product_hunt",
-      "rank_now": 23,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 25,
-      "rank_delta": -2,
-      "signal_note": "排名上升 2 位"
-    },
-    {
-      "name": "Freesolo Gym",
-      "url": "https://www.producthunt.com/products/freesolo-gym",
-      "source": "product_hunt",
-      "rank_now": 24,
-      "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 13,
-      "rank_delta": 11,
-      "signal_note": "排名下降 11 位"
+      "rank_delta": -8,
+      "signal_note": "排名上升 8 位"
     },
     {
       "name": "Nemotron 3.5 Decision",
       "url": "https://www.producthunt.com/products/nvidia",
       "source": "product_hunt",
-      "rank_now": 25,
+      "rank_now": 7,
       "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
       "rank_prev": 12,
-      "rank_delta": 13,
-      "signal_note": "排名下降 13 位"
+      "rank_delta": -5,
+      "signal_note": "排名上升 5 位"
+    },
+    {
+      "name": "Solid Labs",
+      "url": "https://www.producthunt.com/products/solid-labs",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 20,
+      "rank_delta": -12,
+      "signal_note": "排名上升 12 位"
+    },
+    {
+      "name": "viewtower.ai",
+      "url": "https://www.producthunt.com/products/viewtower-ai",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 21,
+      "rank_delta": -12,
+      "signal_note": "排名上升 12 位"
+    },
+    {
+      "name": "Zots",
+      "url": "https://www.producthunt.com/products/zots",
+      "source": "product_hunt",
+      "rank_now": 10,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 18,
+      "rank_delta": -8,
+      "signal_note": "排名上升 8 位"
+    },
+    {
+      "name": "Cra",
+      "url": "https://www.producthunt.com/products/cra",
+      "source": "product_hunt",
+      "rank_now": 11,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 19,
+      "rank_delta": -8,
+      "signal_note": "排名上升 8 位"
+    },
+    {
+      "name": "Clypy Teams",
+      "url": "https://www.producthunt.com/products/clypy",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 1,
+      "rank_delta": 11,
+      "signal_note": "排名下降 11 位"
+    },
+    {
+      "name": "Opendive",
+      "url": "https://www.producthunt.com/products/opendive-2",
+      "source": "product_hunt",
+      "rank_now": 13,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 4,
+      "rank_delta": 9,
+      "signal_note": "排名下降 9 位"
+    },
+    {
+      "name": "Anime.js Editor",
+      "url": "https://www.producthunt.com/products/anime-js-editor",
+      "source": "product_hunt",
+      "rank_now": 14,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 28,
+      "rank_delta": -14,
+      "signal_note": "排名上升 14 位"
+    },
+    {
+      "name": "Geekflare Crawl API",
+      "url": "https://www.producthunt.com/products/geekflare-api",
+      "source": "product_hunt",
+      "rank_now": 15,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 27,
+      "rank_delta": -12,
+      "signal_note": "排名上升 12 位"
+    },
+    {
+      "name": "Validere",
+      "url": "https://www.producthunt.com/products/validere",
+      "source": "product_hunt",
+      "rank_now": 16,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 5,
+      "rank_delta": 11,
+      "signal_note": "排名下降 11 位"
+    },
+    {
+      "name": "Loosn",
+      "url": "https://www.producthunt.com/products/loosn",
+      "source": "product_hunt",
+      "rank_now": 17,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 10,
+      "rank_delta": 7,
+      "signal_note": "排名下降 7 位"
+    },
+    {
+      "name": "Willow Notetaker",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 8,
+      "rank_delta": 10,
+      "signal_note": "排名下降 10 位"
+    },
+    {
+      "name": "AIDesigner Desktop",
+      "url": "https://www.producthunt.com/products/aidesigner",
+      "source": "product_hunt",
+      "rank_now": 19,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 11,
+      "rank_delta": 8,
+      "signal_note": "排名下降 8 位"
+    },
+    {
+      "name": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "source": "product_hunt",
+      "rank_now": 20,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 13,
+      "rank_delta": 7,
+      "signal_note": "排名下降 7 位"
+    },
+    {
+      "name": "Google Lyria 4",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 23,
+      "rank_delta": -2,
+      "signal_note": "排名上升 2 位"
+    },
+    {
+      "name": "G-MOS",
+      "url": "https://www.producthunt.com/products/g-mos",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 6,
+      "rank_delta": 16,
+      "signal_note": "排名下降 16 位"
     },
     {
       "name": "Gleap 2",
       "url": "https://www.producthunt.com/products/gleap",
       "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 22,
+      "rank_delta": 1,
+      "signal_note": "排名下降 1 位"
+    },
+    {
+      "name": "Kea by Heard Labs",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 24,
+      "rank_delta": 0,
+      "signal_note": "持平"
+    },
+    {
+      "name": "Paradev Cloud",
+      "url": "https://www.producthunt.com/products/superset-5",
+      "source": "product_hunt",
+      "rank_now": 25,
+      "category_tags": [],
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 3,
+      "rank_delta": 22,
+      "signal_note": "排名下降 22 位"
+    },
+    {
+      "name": "Sunflower",
+      "url": "https://www.producthunt.com/products/sunflower-3",
+      "source": "product_hunt",
       "rank_now": 26,
       "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
-      "rank_prev": 22,
-      "rank_delta": 4,
-      "signal_note": "排名下降 4 位"
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
+      "rank_prev": 25,
+      "rank_delta": 1,
+      "signal_note": "排名下降 1 位"
     },
     {
       "name": "Tempo",
@@ -293,7 +293,7 @@
       "source": "product_hunt",
       "rank_now": 27,
       "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
       "rank_prev": 2,
       "rank_delta": 25,
       "signal_note": "排名下降 25 位"
@@ -304,7 +304,7 @@
       "source": "product_hunt",
       "rank_now": 28,
       "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
       "rank_prev": 29,
       "rank_delta": -1,
       "signal_note": "排名上升 1 位"
@@ -315,7 +315,7 @@
       "source": "product_hunt",
       "rank_now": 29,
       "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
       "rank_prev": 7,
       "rank_delta": 22,
       "signal_note": "排名下降 22 位"
@@ -326,7 +326,7 @@
       "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
       "rank_prev": 30,
       "rank_delta": 0,
       "signal_note": "持平"
@@ -340,7 +340,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
       "rank_prev": 15,
       "rank_delta": 0,
       "signal_note": "持平"
@@ -353,7 +353,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00",
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00",
       "rank_prev": 22,
       "rank_delta": 0,
       "signal_note": "持平"
@@ -367,7 +367,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-17 06:57:10 UTC+08:00"
+      "fetched_at": "2026-12-17 13:04:55 UTC+08:00"
     }
   ]
 }
