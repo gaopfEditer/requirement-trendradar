@@ -1,143 +1,143 @@
 {
-  "run_id": "20261219-042355-26c6ee54",
-  "fetched_at": "2026-12-19 04:23:56 UTC+08:00",
+  "run_id": "20261219-122627-e68da742",
+  "fetched_at": "2026-12-19 12:26:27 UTC+08:00",
   "source_version": "producthunt-atom-feed-v1",
   "items": [
-    {
-      "name": "OpenQodex",
-      "url": "https://www.producthunt.com/products/openqodex",
-      "source": "product_hunt",
-      "rank_now": 1,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "Inflow AI",
-      "url": "https://www.producthunt.com/products/meridian-16",
-      "source": "product_hunt",
-      "rank_now": 2,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "Hintora",
-      "url": "https://www.producthunt.com/products/hintora",
-      "source": "product_hunt",
-      "rank_now": 3,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "Revternal",
-      "url": "https://www.producthunt.com/products/revternal",
-      "source": "product_hunt",
-      "rank_now": 4,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
     {
       "name": "Agentcall",
       "url": "https://www.producthunt.com/products/agentcall-3",
       "source": "product_hunt",
-      "rank_now": 5,
+      "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
-      "name": "tinytoken",
-      "url": "https://www.producthunt.com/products/tinytoken",
+      "name": "Gesit",
+      "url": "https://www.producthunt.com/products/gesit",
       "source": "product_hunt",
-      "rank_now": 6,
+      "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "Snap by Brila",
-      "url": "https://www.producthunt.com/products/snap-by-brila",
-      "source": "product_hunt",
-      "rank_now": 7,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "Tandem for Mac",
-      "url": "https://www.producthunt.com/products/tandem-for-mac",
-      "source": "product_hunt",
-      "rank_now": 8,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "Murshid Browser",
-      "url": "https://www.producthunt.com/products/murshid-browser",
-      "source": "product_hunt",
-      "rank_now": 9,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "Aura",
-      "url": "https://www.producthunt.com/products/aura-50",
-      "source": "product_hunt",
-      "rank_now": 10,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "KADS",
-      "url": "https://www.producthunt.com/products/kads",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "Radiq",
-      "url": "https://www.producthunt.com/products/radiq",
-      "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
       "name": "Proto-Mind",
       "url": "https://www.producthunt.com/products/proto-mind",
       "source": "product_hunt",
-      "rank_now": 13,
+      "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
-      "name": "Sprocket",
-      "url": "https://www.producthunt.com/products/sprocket-2",
+      "name": "Wandeo",
+      "url": "https://www.producthunt.com/products/wandeo",
+      "source": "product_hunt",
+      "rank_now": 4,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "Neural Canvas",
+      "url": "https://www.producthunt.com/products/neural-canvas-3",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "Cubicles",
+      "url": "https://www.producthunt.com/products/cubicles-lol",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "ulpaso",
+      "url": "https://www.producthunt.com/products/ulpaso-2",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "KADS",
+      "url": "https://www.producthunt.com/products/kads",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "B8Grid",
+      "url": "https://www.producthunt.com/products/b8grid",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "Habit Spatial",
+      "url": "https://www.producthunt.com/products/rtrvr-ai",
+      "source": "product_hunt",
+      "rank_now": 10,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "Radiq",
+      "url": "https://www.producthunt.com/products/radiq",
+      "source": "product_hunt",
+      "rank_now": 11,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "Revolte 2.0",
+      "url": "https://www.producthunt.com/products/revolte",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "Revternal",
+      "url": "https://www.producthunt.com/products/revternal",
+      "source": "product_hunt",
+      "rank_now": 13,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "Copostr",
+      "url": "https://www.producthunt.com/products/copostr",
       "source": "product_hunt",
       "rank_now": 14,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
-      "name": "Infinomni",
-      "url": "https://www.producthunt.com/products/infinomni",
+      "name": "Hintora",
+      "url": "https://www.producthunt.com/products/hintora",
       "source": "product_hunt",
       "rank_now": 15,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
-      "name": "stepinside",
-      "url": "https://www.producthunt.com/products/stepinside",
+      "name": "Vaultite",
+      "url": "https://www.producthunt.com/products/vaultite",
       "source": "product_hunt",
       "rank_now": 16,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
-      "name": "Purrsuit",
-      "url": "https://www.producthunt.com/products/purrsuit-2",
+      "name": "Spitball",
+      "url": "https://www.producthunt.com/products/spitball",
       "source": "product_hunt",
       "rank_now": 17,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
       "name": "Termexo Server",
@@ -145,103 +145,103 @@
       "source": "product_hunt",
       "rank_now": 18,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "Spitball",
-      "url": "https://www.producthunt.com/products/spitball",
-      "source": "product_hunt",
-      "rank_now": 19,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "ulpaso",
-      "url": "https://www.producthunt.com/products/ulpaso-2",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
-    },
-    {
-      "name": "Suzu Transcribe",
-      "url": "https://www.producthunt.com/products/suzu-transcribe",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
       "name": "StackBlaze",
       "url": "https://www.producthunt.com/products/stackblaze",
       "source": "product_hunt",
-      "rank_now": 23,
+      "rank_now": 19,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
-      "name": "Gesit",
-      "url": "https://www.producthunt.com/products/gesit",
+      "name": "Tandem for Mac",
+      "url": "https://www.producthunt.com/products/tandem-for-mac",
+      "source": "product_hunt",
+      "rank_now": 20,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "Snap by Brila",
+      "url": "https://www.producthunt.com/products/snap-by-brila",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "Purrsuit",
+      "url": "https://www.producthunt.com/products/purrsuit-2",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "OpenQodex",
+      "url": "https://www.producthunt.com/products/openqodex",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
+    },
+    {
+      "name": "Drift: One Life",
+      "url": "https://www.producthunt.com/products/drift-one-life",
       "source": "product_hunt",
       "rank_now": 24,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
-      "name": "TinySearch",
-      "url": "https://www.producthunt.com/products/tinysearch",
+      "name": "Open Racer Sim",
+      "url": "https://www.producthunt.com/products/open-racer-sim",
       "source": "product_hunt",
       "rank_now": 25,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
-      "name": "FindMeProfit",
-      "url": "https://www.producthunt.com/products/findmeprofit",
+      "name": "Hebbian RUA",
+      "url": "https://www.producthunt.com/products/hebbian-rua",
       "source": "product_hunt",
       "rank_now": 26,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
-      "name": "Yakatale",
-      "url": "https://www.producthunt.com/products/yakatale",
+      "name": "NanoCorp",
+      "url": "https://www.producthunt.com/products/nanocorp",
       "source": "product_hunt",
       "rank_now": 27,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
-      "name": "Copostr",
-      "url": "https://www.producthunt.com/products/copostr",
+      "name": "stepinside",
+      "url": "https://www.producthunt.com/products/stepinside",
       "source": "product_hunt",
       "rank_now": 28,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
-      "name": "Vaultite",
-      "url": "https://www.producthunt.com/products/vaultite",
+      "name": "Suzu Transcribe",
+      "url": "https://www.producthunt.com/products/suzu-transcribe",
       "source": "product_hunt",
       "rank_now": 29,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
-      "name": "Revolte 2.0",
-      "url": "https://www.producthunt.com/products/revolte",
+      "name": "Fredrin",
+      "url": "https://www.producthunt.com/products/fredrin",
       "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-19 04:23:56 UTC+08:00"
+      "fetched_at": "2026-12-19 12:26:27 UTC+08:00"
     }
   ],
   "errors": []
