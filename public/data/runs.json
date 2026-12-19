@@ -1,12 +1,42 @@
 {
   "runs": [
     {
-      "run_id": "20261219-071520-30a0ccd1",
+      "run_id": "20261219-111005-126e4c19",
       "step": "publish_site",
       "status": "running",
-      "started_at": "2026-12-19 07:15:20 UTC+08:00",
+      "started_at": "2026-12-19 11:10:05 UTC+08:00",
       "ended_at": null,
       "counts": {},
+      "error": null,
+      "meta": {}
+    },
+    {
+      "run_id": "20261219-110905-80b4ba62",
+      "step": "ingest_job_leads",
+      "status": "success",
+      "started_at": "2026-12-19 11:09:05 UTC+08:00",
+      "ended_at": "2026-12-19 11:10:05 UTC+08:00",
+      "counts": {
+        "jobs": 28,
+        "recommend": 1,
+        "freelancer_raw": 28,
+        "opportunity_merged": 1
+      },
+      "error": null,
+      "meta": {
+        "fiverr_skipped": true,
+        "fiverr_reason": "HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests"
+      }
+    },
+    {
+      "run_id": "20261219-071520-30a0ccd1",
+      "step": "publish_site",
+      "status": "success",
+      "started_at": "2026-12-19 07:15:20 UTC+08:00",
+      "ended_at": "2026-12-19 07:15:20 UTC+08:00",
+      "counts": {
+        "files": 7
+      },
       "error": null,
       "meta": {}
     },
@@ -28566,5 +28596,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-19 07:15:20 UTC+08:00"
+  "last_updated": "2026-12-19 11:10:05 UTC+08:00"
 }
