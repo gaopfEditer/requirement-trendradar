@@ -1,36 +1,14 @@
 {
-  "updated_at": "2026-12-20 03:37:15 UTC+08:00",
+  "updated_at": "2026-12-20 06:51:19 UTC+08:00",
   "items": [
     {
-      "name": "Agentrail",
-      "url": "https://www.producthunt.com/products/agentrail-2",
+      "name": "Once UI 3.x",
+      "url": "https://www.producthunt.com/products/once-ui-for-figma",
       "source": "product_hunt",
       "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": 3,
-      "rank_delta": -2,
-      "signal_note": "排名上升 2 位"
-    },
-    {
-      "name": "ABBYY FineParser",
-      "url": "https://www.producthunt.com/products/abbyy-fineparser",
-      "source": "product_hunt",
-      "rank_now": 2,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": 8,
-      "rank_delta": -6,
-      "signal_note": "排名上升 6 位"
-    },
-    {
-      "name": "Botato",
-      "url": "https://www.producthunt.com/products/botato-2",
-      "source": "product_hunt",
-      "rank_now": 3,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": 7,
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": 5,
       "rank_delta": -4,
       "signal_note": "排名上升 4 位"
     },
@@ -38,65 +16,109 @@
       "name": "polystatus.dev",
       "url": "https://www.producthunt.com/products/polylane",
       "source": "product_hunt",
-      "rank_now": 4,
+      "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
       "rank_prev": 10,
-      "rank_delta": -6,
-      "signal_note": "排名上升 6 位"
-    },
-    {
-      "name": "Once UI 3.x",
-      "url": "https://www.producthunt.com/products/once-ui-for-figma",
-      "source": "product_hunt",
-      "rank_now": 5,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": 5,
-      "rank_delta": 0,
-      "signal_note": "持平"
+      "rank_delta": -8,
+      "signal_note": "排名上升 8 位"
     },
     {
       "name": "Wring 2.0",
       "url": "https://www.producthunt.com/products/wring",
       "source": "product_hunt",
-      "rank_now": 6,
+      "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
       "rank_prev": 6,
-      "rank_delta": 0,
-      "signal_note": "持平"
+      "rank_delta": -3,
+      "signal_note": "排名上升 3 位"
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214",
-      "url": "https://www.producthunt.com/products/deepseek",
+      "name": "Perplexity for Engineering",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
       "source": "product_hunt",
-      "rank_now": 7,
+      "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": 12,
-      "rank_delta": -5,
-      "signal_note": "排名上升 5 位"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": 11,
+      "rank_delta": -7,
+      "signal_note": "排名上升 7 位"
+    },
+    {
+      "name": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": 13,
+      "rank_delta": -8,
+      "signal_note": "排名上升 8 位"
+    },
+    {
+      "name": "ABBYY FineParser",
+      "url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": 8,
+      "rank_delta": -2,
+      "signal_note": "排名上升 2 位"
     },
     {
       "name": "Muse Realtime Voice",
       "url": "https://www.producthunt.com/products/meta-ai",
       "source": "product_hunt",
-      "rank_now": 8,
+      "rank_now": 7,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
       "rank_prev": 2,
-      "rank_delta": 6,
-      "signal_note": "排名下降 6 位"
+      "rank_delta": 5,
+      "signal_note": "排名下降 5 位"
     },
     {
       "name": "Helix GTM",
       "url": "https://www.producthunt.com/products/helix-gtm",
       "source": "product_hunt",
+      "rank_now": 8,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": 1,
+      "rank_delta": 7,
+      "signal_note": "排名下降 7 位"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "source": "product_hunt",
       "rank_now": 9,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": 1,
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": 12,
+      "rank_delta": -3,
+      "signal_note": "排名上升 3 位"
+    },
+    {
+      "name": "Botato",
+      "url": "https://www.producthunt.com/products/botato-2",
+      "source": "product_hunt",
+      "rank_now": 10,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": 7,
+      "rank_delta": 3,
+      "signal_note": "排名下降 3 位"
+    },
+    {
+      "name": "Agentrail",
+      "url": "https://www.producthunt.com/products/agentrail-2",
+      "source": "product_hunt",
+      "rank_now": 11,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": 3,
       "rank_delta": 8,
       "signal_note": "排名下降 8 位"
     },
@@ -104,45 +126,23 @@
       "name": "ElevenLabs Voice Changer v2",
       "url": "https://www.producthunt.com/products/elevenlabs",
       "source": "product_hunt",
-      "rank_now": 10,
+      "rank_now": 12,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
       "rank_prev": 9,
-      "rank_delta": 1,
-      "signal_note": "排名下降 1 位"
-    },
-    {
-      "name": "HeyGen Identity Vault",
-      "url": "https://www.producthunt.com/products/heygen",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": 13,
-      "rank_delta": -2,
-      "signal_note": "排名上升 2 位"
+      "rank_delta": 3,
+      "signal_note": "排名下降 3 位"
     },
     {
       "name": "Ginnel",
       "url": "https://www.producthunt.com/products/ginnel",
       "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": 4,
-      "rank_delta": 8,
-      "signal_note": "排名下降 8 位"
-    },
-    {
-      "name": "Perplexity for Engineering",
-      "url": "https://www.producthunt.com/products/perplexity-ai",
-      "source": "product_hunt",
       "rank_now": 13,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": 11,
-      "rank_delta": 2,
-      "signal_note": "排名下降 2 位"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": 4,
+      "rank_delta": 9,
+      "signal_note": "排名下降 9 位"
     },
     {
       "name": "NeedleVox",
@@ -150,29 +150,18 @@
       "source": "product_hunt",
       "rank_now": 14,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
       "rank_prev": 14,
       "rank_delta": 0,
       "signal_note": "持平"
     },
     {
-      "name": "FindMeProfit",
-      "url": "https://www.producthunt.com/products/findmeprofit",
+      "name": "Proto-Mind",
+      "url": "https://www.producthunt.com/products/proto-mind",
       "source": "product_hunt",
       "rank_now": 15,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "Radiq",
-      "url": "https://www.producthunt.com/products/radiq",
-      "source": "product_hunt",
-      "rank_now": 16,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
       "rank_prev": null,
       "rank_delta": null,
       "signal_note": "新进榜"
@@ -181,64 +170,9 @@
       "name": "Ichi Go",
       "url": "https://www.producthunt.com/products/ichi-go",
       "source": "product_hunt",
-      "rank_now": 17,
+      "rank_now": 16,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "Suzu Transcribe",
-      "url": "https://www.producthunt.com/products/suzu-transcribe",
-      "source": "product_hunt",
-      "rank_now": 18,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "Nabbra",
-      "url": "https://www.producthunt.com/products/nabbra",
-      "source": "product_hunt",
-      "rank_now": 19,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "Agentcall",
-      "url": "https://www.producthunt.com/products/agentcall-3",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "NanoCorp",
-      "url": "https://www.producthunt.com/products/nanocorp",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "Hintora",
-      "url": "https://www.producthunt.com/products/hintora",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
       "rank_prev": null,
       "rank_delta": null,
       "signal_note": "新进榜"
@@ -247,64 +181,20 @@
       "name": "ulpaso",
       "url": "https://www.producthunt.com/products/ulpaso-2",
       "source": "product_hunt",
-      "rank_now": 23,
+      "rank_now": 17,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
       "rank_prev": null,
       "rank_delta": null,
       "signal_note": "新进榜"
     },
     {
-      "name": "B8Grid",
-      "url": "https://www.producthunt.com/products/b8grid",
+      "name": "Hintora",
+      "url": "https://www.producthunt.com/products/hintora",
       "source": "product_hunt",
-      "rank_now": 24,
+      "rank_now": 18,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "Habit Spatial",
-      "url": "https://www.producthunt.com/products/rtrvr-ai",
-      "source": "product_hunt",
-      "rank_now": 25,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "Snap by Brila",
-      "url": "https://www.producthunt.com/products/snap-by-brila",
-      "source": "product_hunt",
-      "rank_now": 26,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "Cubicles",
-      "url": "https://www.producthunt.com/products/cubicles-lol",
-      "source": "product_hunt",
-      "rank_now": 27,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "Revolte 2.0",
-      "url": "https://www.producthunt.com/products/revolte",
-      "source": "product_hunt",
-      "rank_now": 28,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
       "rank_prev": null,
       "rank_delta": null,
       "signal_note": "新进榜"
@@ -313,23 +203,133 @@
       "name": "OpenQodex",
       "url": "https://www.producthunt.com/products/openqodex",
       "source": "product_hunt",
-      "rank_now": 29,
+      "rank_now": 19,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
       "rank_prev": null,
       "rank_delta": null,
       "signal_note": "新进榜"
     },
     {
-      "name": "Vaultite",
-      "url": "https://www.producthunt.com/products/vaultite",
+      "name": "Suzu Transcribe",
+      "url": "https://www.producthunt.com/products/suzu-transcribe",
+      "source": "product_hunt",
+      "rank_now": 20,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "B8Grid",
+      "url": "https://www.producthunt.com/products/b8grid",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "FindMeProfit",
+      "url": "https://www.producthunt.com/products/findmeprofit",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "Revolte 2.0",
+      "url": "https://www.producthunt.com/products/revolte",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "Cubicles",
+      "url": "https://www.producthunt.com/products/cubicles-lol",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "StackBlaze",
+      "url": "https://www.producthunt.com/products/stackblaze",
+      "source": "product_hunt",
+      "rank_now": 25,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": 17,
+      "rank_delta": 8,
+      "signal_note": "排名下降 8 位"
+    },
+    {
+      "name": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "product_hunt",
+      "rank_now": 26,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "Fredrin",
+      "url": "https://www.producthunt.com/products/fredrin",
+      "source": "product_hunt",
+      "rank_now": 27,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": 19,
+      "rank_delta": 8,
+      "signal_note": "排名下降 8 位"
+    },
+    {
+      "name": "Snap by Brila",
+      "url": "https://www.producthunt.com/products/snap-by-brila",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "Radiq",
+      "url": "https://www.producthunt.com/products/radiq",
+      "source": "product_hunt",
+      "rank_now": 29,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "Wandeo",
+      "url": "https://www.producthunt.com/products/wandeo",
       "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
-      "rank_prev": 30,
-      "rank_delta": 0,
-      "signal_note": "持平"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
     },
     {
       "name": "Manual SEO Tool",
@@ -340,7 +340,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
       "rank_prev": 15,
       "rank_delta": 0,
       "signal_note": "持平"
@@ -353,7 +353,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
       "rank_prev": 22,
       "rank_delta": 0,
       "signal_note": "持平"
@@ -367,7 +367,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     },
     {
       "name": "Swytchcode Agent Policies",
@@ -378,18 +378,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
-    },
-    {
-      "name": "StackBlaze",
-      "url": "",
-      "source": "product_hunt",
-      "rank_now": null,
-      "rank_prev": 17,
-      "rank_delta": null,
-      "category_tags": [],
-      "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     },
     {
       "name": "MAO",
@@ -400,18 +389,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
-    },
-    {
-      "name": "Fredrin",
-      "url": "",
-      "source": "product_hunt",
-      "rank_now": null,
-      "rank_prev": 19,
-      "rank_delta": null,
-      "category_tags": [],
-      "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     },
     {
       "name": "Gesit",
@@ -422,7 +400,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     },
     {
       "name": "Neural Canvas",
@@ -433,7 +411,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     },
     {
       "name": "Open Racer Sim",
@@ -444,7 +422,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     },
     {
       "name": "Sprocket",
@@ -455,7 +433,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     },
     {
       "name": "Gamabl",
@@ -466,7 +444,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     },
     {
       "name": "Yakatale",
@@ -477,7 +455,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     },
     {
       "name": "TinySearch",
@@ -488,7 +466,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     },
     {
       "name": "Termexo Server",
@@ -499,7 +477,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     },
     {
       "name": "Inflow AI",
@@ -510,7 +488,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     },
     {
       "name": "Drift: One Life",
@@ -521,7 +499,18 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-20 03:37:15 UTC+08:00"
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+    },
+    {
+      "name": "Vaultite",
+      "url": "",
+      "source": "product_hunt",
+      "rank_now": null,
+      "rank_prev": 30,
+      "rank_delta": null,
+      "category_tags": [],
+      "signal_note": "掉出榜",
+      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
     }
   ]
 }

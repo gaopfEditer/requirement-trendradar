@@ -1,52 +1,52 @@
 {
   "week": "2026-W51",
-  "generated_at": "2026-12-20T03:38:15+08:00",
+  "generated_at": "2026-12-20T06:52:17+08:00",
   "source": "computed",
   "timezone_label": "香港",
   "keywords_top": [],
   "apps_top": [
     {
-      "name": "ABBYY FineParser",
-      "url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "name": "polystatus.dev",
+      "url": "https://www.producthunt.com/products/polylane",
       "source": "product_hunt",
       "rank_now": 2,
-      "rank_prev": 8,
-      "rank_delta": -6,
-      "growth_score": 6,
-      "signal_note": "排名上升 6 位",
+      "rank_prev": 10,
+      "rank_delta": -8,
+      "growth_score": 8,
+      "signal_note": "排名上升 8 位",
       "new_entry": false,
       "rank": 1
     },
     {
-      "name": "polystatus.dev",
-      "url": "https://www.producthunt.com/products/polylane",
+      "name": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
       "source": "product_hunt",
-      "rank_now": 4,
-      "rank_prev": 10,
-      "rank_delta": -6,
-      "growth_score": 6,
-      "signal_note": "排名上升 6 位",
+      "rank_now": 5,
+      "rank_prev": 13,
+      "rank_delta": -8,
+      "growth_score": 8,
+      "signal_note": "排名上升 8 位",
       "new_entry": false,
       "rank": 2
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214",
-      "url": "https://www.producthunt.com/products/deepseek",
+      "name": "Perplexity for Engineering",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
       "source": "product_hunt",
-      "rank_now": 7,
-      "rank_prev": 12,
-      "rank_delta": -5,
-      "growth_score": 5,
-      "signal_note": "排名上升 5 位",
+      "rank_now": 4,
+      "rank_prev": 11,
+      "rank_delta": -7,
+      "growth_score": 7,
+      "signal_note": "排名上升 7 位",
       "new_entry": false,
       "rank": 3
     },
     {
-      "name": "Botato",
-      "url": "https://www.producthunt.com/products/botato-2",
+      "name": "Once UI 3.x",
+      "url": "https://www.producthunt.com/products/once-ui-for-figma",
       "source": "product_hunt",
-      "rank_now": 3,
-      "rank_prev": 7,
+      "rank_now": 1,
+      "rank_prev": 5,
       "rank_delta": -4,
       "growth_score": 4,
       "signal_note": "排名上升 4 位",
@@ -54,34 +54,46 @@
       "rank": 4
     },
     {
-      "name": "Agentrail",
-      "url": "https://www.producthunt.com/products/agentrail-2",
+      "name": "Wring 2.0",
+      "url": "https://www.producthunt.com/products/wring",
       "source": "product_hunt",
-      "rank_now": 1,
-      "rank_prev": 3,
-      "rank_delta": -2,
-      "growth_score": 2,
-      "signal_note": "排名上升 2 位",
+      "rank_now": 3,
+      "rank_prev": 6,
+      "rank_delta": -3,
+      "growth_score": 3,
+      "signal_note": "排名上升 3 位",
       "new_entry": false,
       "rank": 5
     },
     {
-      "name": "HeyGen Identity Vault",
-      "url": "https://www.producthunt.com/products/heygen",
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "url": "https://www.producthunt.com/products/deepseek",
       "source": "product_hunt",
-      "rank_now": 11,
-      "rank_prev": 13,
+      "rank_now": 9,
+      "rank_prev": 12,
+      "rank_delta": -3,
+      "growth_score": 3,
+      "signal_note": "排名上升 3 位",
+      "new_entry": false,
+      "rank": 6
+    },
+    {
+      "name": "ABBYY FineParser",
+      "url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "rank_prev": 8,
       "rank_delta": -2,
       "growth_score": 2,
       "signal_note": "排名上升 2 位",
       "new_entry": false,
-      "rank": 6
+      "rank": 7
     }
   ],
   "new_entries": [
     {
-      "name": "FindMeProfit",
-      "url": "https://www.producthunt.com/products/findmeprofit",
+      "name": "Proto-Mind",
+      "url": "https://www.producthunt.com/products/proto-mind",
       "source": "product_hunt",
       "rank_now": 15,
       "rank_prev": null,
@@ -92,8 +104,8 @@
       "rank": 1
     },
     {
-      "name": "Radiq",
-      "url": "https://www.producthunt.com/products/radiq",
+      "name": "Ichi Go",
+      "url": "https://www.producthunt.com/products/ichi-go",
       "source": "product_hunt",
       "rank_now": 16,
       "rank_prev": null,
@@ -104,8 +116,8 @@
       "rank": 2
     },
     {
-      "name": "Ichi Go",
-      "url": "https://www.producthunt.com/products/ichi-go",
+      "name": "ulpaso",
+      "url": "https://www.producthunt.com/products/ulpaso-2",
       "source": "product_hunt",
       "rank_now": 17,
       "rank_prev": null,
@@ -116,8 +128,8 @@
       "rank": 3
     },
     {
-      "name": "Suzu Transcribe",
-      "url": "https://www.producthunt.com/products/suzu-transcribe",
+      "name": "Hintora",
+      "url": "https://www.producthunt.com/products/hintora",
       "source": "product_hunt",
       "rank_now": 18,
       "rank_prev": null,
@@ -128,8 +140,8 @@
       "rank": 4
     },
     {
-      "name": "Nabbra",
-      "url": "https://www.producthunt.com/products/nabbra",
+      "name": "OpenQodex",
+      "url": "https://www.producthunt.com/products/openqodex",
       "source": "product_hunt",
       "rank_now": 19,
       "rank_prev": null,
@@ -140,8 +152,8 @@
       "rank": 5
     },
     {
-      "name": "Agentcall",
-      "url": "https://www.producthunt.com/products/agentcall-3",
+      "name": "Suzu Transcribe",
+      "url": "https://www.producthunt.com/products/suzu-transcribe",
       "source": "product_hunt",
       "rank_now": 20,
       "rank_prev": null,
@@ -152,8 +164,8 @@
       "rank": 6
     },
     {
-      "name": "NanoCorp",
-      "url": "https://www.producthunt.com/products/nanocorp",
+      "name": "B8Grid",
+      "url": "https://www.producthunt.com/products/b8grid",
       "source": "product_hunt",
       "rank_now": 21,
       "rank_prev": null,
@@ -164,8 +176,8 @@
       "rank": 7
     },
     {
-      "name": "Hintora",
-      "url": "https://www.producthunt.com/products/hintora",
+      "name": "FindMeProfit",
+      "url": "https://www.producthunt.com/products/findmeprofit",
       "source": "product_hunt",
       "rank_now": 22,
       "rank_prev": null,
@@ -176,8 +188,8 @@
       "rank": 8
     },
     {
-      "name": "ulpaso",
-      "url": "https://www.producthunt.com/products/ulpaso-2",
+      "name": "Revolte 2.0",
+      "url": "https://www.producthunt.com/products/revolte",
       "source": "product_hunt",
       "rank_now": 23,
       "rank_prev": null,
@@ -188,8 +200,8 @@
       "rank": 9
     },
     {
-      "name": "B8Grid",
-      "url": "https://www.producthunt.com/products/b8grid",
+      "name": "Cubicles",
+      "url": "https://www.producthunt.com/products/cubicles-lol",
       "source": "product_hunt",
       "rank_now": 24,
       "rank_prev": null,
