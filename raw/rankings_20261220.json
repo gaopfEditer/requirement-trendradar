@@ -1,15 +1,15 @@
 {
-  "run_id": "20261220-065119-4349cc2c",
-  "fetched_at": "2026-12-20 06:51:19 UTC+08:00",
+  "run_id": "20261220-120806-20f4a622",
+  "fetched_at": "2026-12-20 12:08:06 UTC+08:00",
   "source_version": "producthunt-atom-feed-v1",
   "items": [
     {
-      "name": "Once UI 3.x",
-      "url": "https://www.producthunt.com/products/once-ui-for-figma",
+      "name": "NeedleVox",
+      "url": "https://www.producthunt.com/products/needlevox",
       "source": "product_hunt",
       "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
       "name": "polystatus.dev",
@@ -17,7 +17,7 @@
       "source": "product_hunt",
       "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
       "name": "Wring 2.0",
@@ -25,47 +25,47 @@
       "source": "product_hunt",
       "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
-    },
-    {
-      "name": "Perplexity for Engineering",
-      "url": "https://www.producthunt.com/products/perplexity-ai",
-      "source": "product_hunt",
-      "rank_now": 4,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
-    },
-    {
-      "name": "HeyGen Identity Vault",
-      "url": "https://www.producthunt.com/products/heygen",
-      "source": "product_hunt",
-      "rank_now": 5,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
       "name": "ABBYY FineParser",
       "url": "https://www.producthunt.com/products/abbyy-fineparser",
       "source": "product_hunt",
-      "rank_now": 6,
+      "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
-      "name": "Muse Realtime Voice",
-      "url": "https://www.producthunt.com/products/meta-ai",
+      "name": "Once UI 3.x",
+      "url": "https://www.producthunt.com/products/once-ui-for-figma",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
+    },
+    {
+      "name": "Agentrail",
+      "url": "https://www.producthunt.com/products/agentrail-2",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
+    },
+    {
+      "name": "Ginnel",
+      "url": "https://www.producthunt.com/products/ginnel",
       "source": "product_hunt",
       "rank_now": 7,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
-      "name": "Helix GTM",
-      "url": "https://www.producthunt.com/products/helix-gtm",
+      "name": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
       "source": "product_hunt",
       "rank_now": 8,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
       "name": "DeepSeek-V4.1-Flash-1214",
@@ -73,71 +73,71 @@
       "source": "product_hunt",
       "rank_now": 9,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
-    },
-    {
-      "name": "Botato",
-      "url": "https://www.producthunt.com/products/botato-2",
-      "source": "product_hunt",
-      "rank_now": 10,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
-    },
-    {
-      "name": "Agentrail",
-      "url": "https://www.producthunt.com/products/agentrail-2",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
       "name": "ElevenLabs Voice Changer v2",
       "url": "https://www.producthunt.com/products/elevenlabs",
       "source": "product_hunt",
-      "rank_now": 12,
+      "rank_now": 10,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
-      "name": "Ginnel",
-      "url": "https://www.producthunt.com/products/ginnel",
+      "name": "Helix GTM",
+      "url": "https://www.producthunt.com/products/helix-gtm",
+      "source": "product_hunt",
+      "rank_now": 11,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
+    },
+    {
+      "name": "Botato",
+      "url": "https://www.producthunt.com/products/botato-2",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
+    },
+    {
+      "name": "Perplexity for Engineering",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
       "source": "product_hunt",
       "rank_now": 13,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
-      "name": "NeedleVox",
-      "url": "https://www.producthunt.com/products/needlevox",
+      "name": "Muse Realtime Voice",
+      "url": "https://www.producthunt.com/products/meta-ai",
       "source": "product_hunt",
       "rank_now": 14,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
+    },
+    {
+      "name": "StackBlaze",
+      "url": "https://www.producthunt.com/products/stackblaze",
+      "source": "product_hunt",
+      "rank_now": 15,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
       "name": "Proto-Mind",
       "url": "https://www.producthunt.com/products/proto-mind",
       "source": "product_hunt",
-      "rank_now": 15,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
-    },
-    {
-      "name": "Ichi Go",
-      "url": "https://www.producthunt.com/products/ichi-go",
-      "source": "product_hunt",
       "rank_now": 16,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
-      "name": "ulpaso",
-      "url": "https://www.producthunt.com/products/ulpaso-2",
+      "name": "OpenQodex",
+      "url": "https://www.producthunt.com/products/openqodex",
       "source": "product_hunt",
       "rank_now": 17,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
       "name": "Hintora",
@@ -145,103 +145,103 @@
       "source": "product_hunt",
       "rank_now": 18,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
-      "name": "OpenQodex",
-      "url": "https://www.producthunt.com/products/openqodex",
+      "name": "Hebbian RUA",
+      "url": "https://www.producthunt.com/products/hebbian-rua",
       "source": "product_hunt",
       "rank_now": 19,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
-    },
-    {
-      "name": "Suzu Transcribe",
-      "url": "https://www.producthunt.com/products/suzu-transcribe",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
-    },
-    {
-      "name": "B8Grid",
-      "url": "https://www.producthunt.com/products/b8grid",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
-    },
-    {
-      "name": "FindMeProfit",
-      "url": "https://www.producthunt.com/products/findmeprofit",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
       "name": "Revolte 2.0",
       "url": "https://www.producthunt.com/products/revolte",
       "source": "product_hunt",
-      "rank_now": 23,
+      "rank_now": 20,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
-      "name": "Cubicles",
-      "url": "https://www.producthunt.com/products/cubicles-lol",
+      "name": "Vaultite",
+      "url": "https://www.producthunt.com/products/vaultite",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
+    },
+    {
+      "name": "Inflow AI",
+      "url": "https://www.producthunt.com/products/meridian-16",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
+    },
+    {
+      "name": "FeatureTape",
+      "url": "https://www.producthunt.com/products/featuretape",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
+    },
+    {
+      "name": "ulpaso",
+      "url": "https://www.producthunt.com/products/ulpaso-2",
       "source": "product_hunt",
       "rank_now": 24,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
-    },
-    {
-      "name": "StackBlaze",
-      "url": "https://www.producthunt.com/products/stackblaze",
-      "source": "product_hunt",
-      "rank_now": 25,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
-    },
-    {
-      "name": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "product_hunt",
-      "rank_now": 26,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
-    },
-    {
-      "name": "Fredrin",
-      "url": "https://www.producthunt.com/products/fredrin",
-      "source": "product_hunt",
-      "rank_now": 27,
-      "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
       "name": "Snap by Brila",
       "url": "https://www.producthunt.com/products/snap-by-brila",
       "source": "product_hunt",
-      "rank_now": 28,
+      "rank_now": 25,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
-      "name": "Radiq",
-      "url": "https://www.producthunt.com/products/radiq",
+      "name": "Revternal",
+      "url": "https://www.producthunt.com/products/revternal",
+      "source": "product_hunt",
+      "rank_now": 26,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
+    },
+    {
+      "name": "B8Grid",
+      "url": "https://www.producthunt.com/products/b8grid",
+      "source": "product_hunt",
+      "rank_now": 27,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
+    },
+    {
+      "name": "Agentcall",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "category_tags": [],
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
+    },
+    {
+      "name": "NanoCorp",
+      "url": "https://www.producthunt.com/products/nanocorp",
       "source": "product_hunt",
       "rank_now": 29,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
-      "name": "Wandeo",
-      "url": "https://www.producthunt.com/products/wandeo",
+      "name": "Nabbra",
+      "url": "https://www.producthunt.com/products/nabbra",
       "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-20 06:51:19 UTC+08:00"
+      "fetched_at": "2026-12-20 12:08:06 UTC+08:00"
     }
   ],
   "errors": []
