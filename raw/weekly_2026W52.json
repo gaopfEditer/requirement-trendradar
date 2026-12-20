@@ -1,0 +1,144 @@
+{
+  "week": "2026-W52",
+  "generated_at": "2026-12-21T03:52:44+08:00",
+  "source": "computed",
+  "timezone_label": "香港",
+  "keywords_top": [],
+  "apps_top": [
+    {
+      "name": "NotchOne",
+      "url": "https://www.producthunt.com/products/notchone",
+      "source": "product_hunt",
+      "rank_now": 2,
+      "rank_prev": 13,
+      "rank_delta": -11,
+      "growth_score": 11,
+      "signal_note": "排名上升 11 位",
+      "new_entry": false,
+      "rank": 1
+    },
+    {
+      "name": "Fish Audio Realtime1-Mini",
+      "url": "https://www.producthunt.com/products/fish-speech",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "rank_prev": 17,
+      "rank_delta": -11,
+      "growth_score": 11,
+      "signal_note": "排名上升 11 位",
+      "new_entry": false,
+      "rank": 2
+    },
+    {
+      "name": "Aureum",
+      "url": "https://www.producthunt.com/products/aureum-3",
+      "source": "product_hunt",
+      "rank_now": 1,
+      "rank_prev": 9,
+      "rank_delta": -8,
+      "growth_score": 8,
+      "signal_note": "排名上升 8 位",
+      "new_entry": false,
+      "rank": 3
+    },
+    {
+      "name": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "rank_prev": 29,
+      "rank_delta": -8,
+      "growth_score": 8,
+      "signal_note": "排名上升 8 位",
+      "new_entry": false,
+      "rank": 4
+    },
+    {
+      "name": "Morgen MCP",
+      "url": "https://www.producthunt.com/products/morgen",
+      "source": "product_hunt",
+      "rank_now": 3,
+      "rank_prev": 10,
+      "rank_delta": -7,
+      "growth_score": 7,
+      "signal_note": "排名上升 7 位",
+      "new_entry": false,
+      "rank": 5
+    },
+    {
+      "name": "FolderKlick",
+      "url": "https://www.producthunt.com/products/folderklick",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "rank_prev": 14,
+      "rank_delta": -7,
+      "growth_score": 7,
+      "signal_note": "排名上升 7 位",
+      "new_entry": false,
+      "rank": 6
+    },
+    {
+      "name": "Awake",
+      "url": "https://www.producthunt.com/products/awake-6",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "rank_prev": 15,
+      "rank_delta": -6,
+      "growth_score": 6,
+      "signal_note": "排名上升 6 位",
+      "new_entry": false,
+      "rank": 7
+    },
+    {
+      "name": "Helix GTM",
+      "url": "https://www.producthunt.com/products/helix-gtm",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "rank_prev": 30,
+      "rank_delta": -6,
+      "growth_score": 6,
+      "signal_note": "排名上升 6 位",
+      "new_entry": false,
+      "rank": 8
+    },
+    {
+      "name": "polystatus.dev",
+      "url": "https://www.producthunt.com/products/polylane",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "rank_prev": 22,
+      "rank_delta": -4,
+      "growth_score": 4,
+      "signal_note": "排名上升 4 位",
+      "new_entry": false,
+      "rank": 9
+    },
+    {
+      "name": "ABBYY FineParser",
+      "url": "https://www.producthunt.com/products/abbyy-fineparser",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "rank_prev": 27,
+      "rank_delta": -4,
+      "growth_score": 4,
+      "signal_note": "排名上升 4 位",
+      "new_entry": false,
+      "rank": 10
+    }
+  ],
+  "new_entries": [
+    {
+      "name": "Once UI 3.x",
+      "url": "https://www.producthunt.com/products/once-ui-for-figma",
+      "source": "product_hunt",
+      "rank_now": 19,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 1
+    }
+  ],
+  "skipped": null
+}
