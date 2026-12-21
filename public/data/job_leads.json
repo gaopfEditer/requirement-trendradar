@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21 11:11:58 UTC+08:00",
-  "run_id": "20261221-111059-056c340b",
+  "updated_at": "2026-12-21 12:41:16 UTC+08:00",
+  "run_id": "20261221-124020-ced0380c",
   "source_note": "Freelancer public API search; Fiverr public only; no login; no bid. HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests",
   "ingest": {
     "freelancer": {
@@ -61,7 +61,7 @@
       "recommend_note": "三关未过：一期:看不出可切的一期; 竞争:投标过多（163≥100）",
       "budget_raw": "$10.0-30.0",
       "score": 67.0,
-      "fetched_at": "2026-12-21 11:11:15 UTC+08:00",
+      "fetched_at": "2026-12-21 12:40:35 UTC+08:00",
       "proposals_count": 163,
       "bid_count": 163,
       "votes": null
@@ -109,7 +109,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "€1500.0-3000.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:33 UTC+08:00",
+      "fetched_at": "2026-12-21 12:40:52 UTC+08:00",
       "proposals_count": 237,
       "bid_count": 237,
       "votes": null
@@ -147,8 +147,8 @@
         },
         {
           "name": "竞争",
-          "pass": true,
-          "reason": "投标偏多（97），谨慎"
+          "pass": false,
+          "reason": "投标过多（99≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -157,9 +157,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$25.0-50.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:02 UTC+08:00",
-      "proposals_count": 97,
-      "bid_count": 97,
+      "fetched_at": "2026-12-21 12:40:23 UTC+08:00",
+      "proposals_count": 99,
+      "bid_count": 99,
       "votes": null
     },
     {
@@ -205,7 +205,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "€30.0-250.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:10:59 UTC+08:00",
+      "fetched_at": "2026-12-21 12:40:20 UTC+08:00",
       "proposals_count": 327,
       "bid_count": 327,
       "votes": null
@@ -243,8 +243,8 @@
         },
         {
           "name": "竞争",
-          "pass": true,
-          "reason": "投标偏多（94），谨慎"
+          "pass": false,
+          "reason": "投标过多（99≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -253,9 +253,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹1500.0-12500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:53 UTC+08:00",
-      "proposals_count": 94,
-      "bid_count": 94,
+      "fetched_at": "2026-12-21 12:41:11 UTC+08:00",
+      "proposals_count": 99,
+      "bid_count": 99,
       "votes": null
     },
     {
@@ -292,7 +292,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 12"
+          "reason": "投标数 14"
         }
       ],
       "all_gates_pass": false,
@@ -301,9 +301,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:53 UTC+08:00",
-      "proposals_count": 12,
-      "bid_count": 12,
+      "fetched_at": "2026-12-21 12:41:11 UTC+08:00",
+      "proposals_count": 14,
+      "bid_count": 14,
       "votes": null
     },
     {
@@ -340,7 +340,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 16"
+          "reason": "投标数 17"
         }
       ],
       "all_gates_pass": false,
@@ -349,9 +349,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "€12.0-18.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:53 UTC+08:00",
-      "proposals_count": 16,
-      "bid_count": 16,
+      "fetched_at": "2026-12-21 12:41:11 UTC+08:00",
+      "proposals_count": 17,
+      "bid_count": 17,
       "votes": null
     },
     {
@@ -397,9 +397,57 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$8.0-15.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:53 UTC+08:00",
+      "fetched_at": "2026-12-21 12:41:11 UTC+08:00",
       "proposals_count": 24,
       "bid_count": 24,
+      "votes": null
+    },
+    {
+      "id": "fl-40877106",
+      "title": "Commission-Only Appointment Setter Needed",
+      "url": "https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-40877106",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "未知",
+      "keyword_tier": "none",
+      "keyword_hits": [],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": false,
+          "reason": "未命中嵌入/加固词"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": false,
+          "reason": "需求糊（说不清交付物）"
+        },
+        {
+          "name": "一期",
+          "pass": false,
+          "reason": "看不出可切的一期"
+        },
+        {
+          "name": "竞争",
+          "pass": true,
+          "reason": "投标数 2"
+        }
+      ],
+      "all_gates_pass": false,
+      "veto": null,
+      "recommend": false,
+      "recommend_note": "关键词未过",
+      "budget_raw": "$250.0-750.0",
+      "score": 50.0,
+      "fetched_at": "2026-12-21 12:40:23 UTC+08:00",
+      "proposals_count": 2,
+      "bid_count": 2,
       "votes": null
     },
     {
@@ -436,7 +484,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（130≥100）"
+          "reason": "投标过多（144≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -445,9 +493,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "€3000.0-5000.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:02 UTC+08:00",
-      "proposals_count": 130,
-      "bid_count": 130,
+      "fetched_at": "2026-12-21 12:40:23 UTC+08:00",
+      "proposals_count": 144,
+      "bid_count": 144,
       "votes": null
     },
     {
@@ -493,7 +541,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$50.0-51.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:53 UTC+08:00",
+      "fetched_at": "2026-12-21 12:41:11 UTC+08:00",
       "proposals_count": 14,
       "bid_count": 14,
       "votes": null
@@ -532,7 +580,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 18"
+          "reason": "投标数 20"
         }
       ],
       "all_gates_pass": false,
@@ -541,9 +589,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹5000.0-15000.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:02 UTC+08:00",
-      "proposals_count": 18,
-      "bid_count": 18,
+      "fetched_at": "2026-12-21 12:40:23 UTC+08:00",
+      "proposals_count": 20,
+      "bid_count": 20,
       "votes": null
     },
     {
@@ -580,7 +628,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（138≥100）"
+          "reason": "投标过多（142≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -589,9 +637,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$30.0-250.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:53 UTC+08:00",
-      "proposals_count": 138,
-      "bid_count": 138,
+      "fetched_at": "2026-12-21 12:41:11 UTC+08:00",
+      "proposals_count": 142,
+      "bid_count": 142,
       "votes": null
     },
     {
@@ -637,7 +685,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "£250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:15 UTC+08:00",
+      "fetched_at": "2026-12-21 12:40:35 UTC+08:00",
       "proposals_count": 16,
       "bid_count": 16,
       "votes": null
@@ -676,7 +724,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 44"
+          "reason": "投标数 45"
         }
       ],
       "all_gates_pass": false,
@@ -685,9 +733,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "£250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:15 UTC+08:00",
-      "proposals_count": 44,
-      "bid_count": 44,
+      "fetched_at": "2026-12-21 12:40:35 UTC+08:00",
+      "proposals_count": 45,
+      "bid_count": 45,
       "votes": null
     },
     {
@@ -733,7 +781,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹1500.0-12500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:53 UTC+08:00",
+      "fetched_at": "2026-12-21 12:41:11 UTC+08:00",
       "proposals_count": 19,
       "bid_count": 19,
       "votes": null
@@ -772,7 +820,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标偏多（81），谨慎"
+          "reason": "投标偏多（92），谨慎"
         }
       ],
       "all_gates_pass": false,
@@ -781,9 +829,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹8000.0-20000.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:02 UTC+08:00",
-      "proposals_count": 81,
-      "bid_count": 81,
+      "fetched_at": "2026-12-21 12:40:23 UTC+08:00",
+      "proposals_count": 92,
+      "bid_count": 92,
       "votes": null
     },
     {
@@ -829,7 +877,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "£250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:15 UTC+08:00",
+      "fetched_at": "2026-12-21 12:40:35 UTC+08:00",
       "proposals_count": 33,
       "bid_count": 33,
       "votes": null
@@ -877,57 +925,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$8.0-15.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:12 UTC+08:00",
+      "fetched_at": "2026-12-21 12:40:32 UTC+08:00",
       "proposals_count": 45,
       "bid_count": 45,
-      "votes": null
-    },
-    {
-      "id": "fl-40876506",
-      "title": "US Recruitment Specialist – Applicant Sourcing, Screening & Interview Coordination (Life Insurance)",
-      "url": "https://www.freelancer.com/projects/human-resources/Recruitment-Specialist-Applicant",
-      "platform": "freelancer",
-      "status": "Open",
-      "is_open": true,
-      "track": "未知",
-      "keyword_tier": "none",
-      "keyword_hits": [],
-      "gates": [
-        {
-          "name": "关键词",
-          "pass": false,
-          "reason": "未命中嵌入/加固词"
-        },
-        {
-          "name": "预算",
-          "pass": true,
-          "reason": "有明确数字或区间"
-        },
-        {
-          "name": "清晰",
-          "pass": false,
-          "reason": "需求糊（说不清交付物）"
-        },
-        {
-          "name": "一期",
-          "pass": false,
-          "reason": "看不出可切的一期"
-        },
-        {
-          "name": "竞争",
-          "pass": true,
-          "reason": "投标数 1"
-        }
-      ],
-      "all_gates_pass": false,
-      "veto": null,
-      "recommend": false,
-      "recommend_note": "关键词未过",
-      "budget_raw": "₹12500.0-37500.0",
-      "score": 50.0,
-      "fetched_at": "2026-12-21 11:11:02 UTC+08:00",
-      "proposals_count": 1,
-      "bid_count": 1,
       "votes": null
     },
     {
@@ -966,7 +966,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（279≥100）"
+          "reason": "投标过多（296≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -975,9 +975,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$750.0-1500.0",
       "score": 10.0,
-      "fetched_at": "2026-12-21 11:11:02 UTC+08:00",
-      "proposals_count": 279,
-      "bid_count": 279,
+      "fetched_at": "2026-12-21 12:40:35 UTC+08:00",
+      "proposals_count": 296,
+      "bid_count": 296,
       "votes": null
     },
     {
@@ -1017,7 +1017,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（270≥100）"
+          "reason": "投标过多（293≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -1026,9 +1026,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$30.0-250.0",
       "score": 10.0,
-      "fetched_at": "2026-12-21 11:11:02 UTC+08:00",
-      "proposals_count": 270,
-      "bid_count": 270,
+      "fetched_at": "2026-12-21 12:40:23 UTC+08:00",
+      "proposals_count": 293,
+      "bid_count": 293,
       "votes": null
     }
   ]
