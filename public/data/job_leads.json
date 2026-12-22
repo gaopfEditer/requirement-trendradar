@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22 04:37:35 UTC+08:00",
-  "run_id": "20261222-043635-0b82ed06",
+  "updated_at": "2026-12-22 10:00:45 UTC+08:00",
+  "run_id": "20261222-095947-15426c6c",
   "source_note": "Freelancer public API search; Fiverr public only; no login; no bid. HTTP 403 login/bot wall at https://www.fiverr.com/buyer_requests",
   "ingest": {
     "freelancer": {
@@ -52,18 +52,18 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（164≥100）"
+          "reason": "投标过多（163≥100）"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
-      "recommend_note": "三关未过：一期:看不出可切的一期; 竞争:投标过多（164≥100）",
+      "recommend_note": "三关未过：一期:看不出可切的一期; 竞争:投标过多（163≥100）",
       "budget_raw": "$10.0-30.0",
       "score": 67.0,
-      "fetched_at": "2026-12-22 04:36:51 UTC+08:00",
-      "proposals_count": 164,
-      "bid_count": 164,
+      "fetched_at": "2026-12-22 10:00:02 UTC+08:00",
+      "proposals_count": 163,
+      "bid_count": 163,
       "votes": null
     },
     {
@@ -109,7 +109,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "€1500.0-3000.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:37:10 UTC+08:00",
+      "fetched_at": "2026-12-22 10:00:21 UTC+08:00",
       "proposals_count": 240,
       "bid_count": 240,
       "votes": null
@@ -157,7 +157,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "€30.0-250.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:35 UTC+08:00",
+      "fetched_at": "2026-12-22 09:59:47 UTC+08:00",
       "proposals_count": 327,
       "bid_count": 327,
       "votes": null
@@ -205,7 +205,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹1500.0-12500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:37:30 UTC+08:00",
+      "fetched_at": "2026-12-22 10:00:40 UTC+08:00",
       "proposals_count": 129,
       "bid_count": 129,
       "votes": null
@@ -253,7 +253,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:37:30 UTC+08:00",
+      "fetched_at": "2026-12-22 10:00:40 UTC+08:00",
       "proposals_count": 19,
       "bid_count": 19,
       "votes": null
@@ -301,7 +301,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "€12.0-18.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:37:30 UTC+08:00",
+      "fetched_at": "2026-12-22 10:00:40 UTC+08:00",
       "proposals_count": 20,
       "bid_count": 20,
       "votes": null
@@ -340,7 +340,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 31"
+          "reason": "投标数 32"
         }
       ],
       "all_gates_pass": false,
@@ -349,15 +349,15 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$8.0-15.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:37:30 UTC+08:00",
-      "proposals_count": 31,
-      "bid_count": 31,
+      "fetched_at": "2026-12-22 10:00:40 UTC+08:00",
+      "proposals_count": 32,
+      "bid_count": 32,
       "votes": null
     },
     {
-      "id": "fl-40877569",
-      "title": "Customer Booking and Order Platform",
-      "url": "https://www.freelancer.com/projects/web-development/Customer-Booking-Order-Platform",
+      "id": "fl-40878279",
+      "title": "Custom Tire and Auto Service Website Development",
+      "url": "https://www.freelancer.com/projects/web-development/Custom-Tire-Auto-Service-Website",
       "platform": "freelancer",
       "status": "Open",
       "is_open": true,
@@ -377,8 +377,8 @@
         },
         {
           "name": "清晰",
-          "pass": false,
-          "reason": "需求糊（说不清交付物）"
+          "pass": true,
+          "reason": "描述含可执行交付动词"
         },
         {
           "name": "一期",
@@ -388,18 +388,18 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（104≥100）"
+          "reason": "投标过多（257≥100）"
         }
       ],
       "all_gates_pass": false,
       "veto": null,
       "recommend": false,
       "recommend_note": "关键词未过",
-      "budget_raw": "₹1500.0-12500.0",
+      "budget_raw": "$15.0-25.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:38 UTC+08:00",
-      "proposals_count": 104,
-      "bid_count": 104,
+      "fetched_at": "2026-12-22 09:59:50 UTC+08:00",
+      "proposals_count": 257,
+      "bid_count": 257,
       "votes": null
     },
     {
@@ -436,7 +436,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（111≥100）"
+          "reason": "投标过多（115≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -445,9 +445,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹12500.0-37500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:38 UTC+08:00",
-      "proposals_count": 111,
-      "bid_count": 111,
+      "fetched_at": "2026-12-22 09:59:50 UTC+08:00",
+      "proposals_count": 115,
+      "bid_count": 115,
       "votes": null
     },
     {
@@ -484,7 +484,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（143≥100）"
+          "reason": "投标过多（150≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -493,9 +493,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$15.0-25.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:38 UTC+08:00",
-      "proposals_count": 143,
-      "bid_count": 143,
+      "fetched_at": "2026-12-22 09:59:50 UTC+08:00",
+      "proposals_count": 150,
+      "bid_count": 150,
       "votes": null
     },
     {
@@ -532,7 +532,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标偏多（77），谨慎"
+          "reason": "投标偏多（87），谨慎"
         }
       ],
       "all_gates_pass": false,
@@ -541,9 +541,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$15.0-25.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:38 UTC+08:00",
-      "proposals_count": 77,
-      "bid_count": 77,
+      "fetched_at": "2026-12-22 09:59:50 UTC+08:00",
+      "proposals_count": 87,
+      "bid_count": 87,
       "votes": null
     },
     {
@@ -580,7 +580,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（170≥100）"
+          "reason": "投标过多（173≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -589,9 +589,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$30.0-250.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:37:30 UTC+08:00",
-      "proposals_count": 170,
-      "bid_count": 170,
+      "fetched_at": "2026-12-22 10:00:40 UTC+08:00",
+      "proposals_count": 173,
+      "bid_count": 173,
       "votes": null
     },
     {
@@ -628,7 +628,7 @@
         {
           "name": "竞争",
           "pass": true,
-          "reason": "投标数 31"
+          "reason": "投标数 32"
         }
       ],
       "all_gates_pass": false,
@@ -637,9 +637,57 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$750.0-1500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:38 UTC+08:00",
-      "proposals_count": 31,
-      "bid_count": 31,
+      "fetched_at": "2026-12-22 09:59:50 UTC+08:00",
+      "proposals_count": 32,
+      "bid_count": 32,
+      "votes": null
+    },
+    {
+      "id": "fl-40878272",
+      "title": "Home Show Video Creation",
+      "url": "https://www.freelancer.com/projects/video-post-editing/Home-Show-Video-Creation",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "未知",
+      "keyword_tier": "none",
+      "keyword_hits": [],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": false,
+          "reason": "未命中嵌入/加固词"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": false,
+          "reason": "需求糊（说不清交付物）"
+        },
+        {
+          "name": "一期",
+          "pass": false,
+          "reason": "看不出可切的一期"
+        },
+        {
+          "name": "竞争",
+          "pass": true,
+          "reason": "投标偏多（97），谨慎"
+        }
+      ],
+      "all_gates_pass": false,
+      "veto": null,
+      "recommend": false,
+      "recommend_note": "关键词未过",
+      "budget_raw": "$250.0-750.0",
+      "score": 50.0,
+      "fetched_at": "2026-12-22 09:59:50 UTC+08:00",
+      "proposals_count": 97,
+      "bid_count": 97,
       "votes": null
     },
     {
@@ -685,7 +733,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:37:30 UTC+08:00",
+      "fetched_at": "2026-12-22 10:00:40 UTC+08:00",
       "proposals_count": 2,
       "bid_count": 2,
       "votes": null
@@ -733,7 +781,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "£250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:51 UTC+08:00",
+      "fetched_at": "2026-12-22 10:00:02 UTC+08:00",
       "proposals_count": 16,
       "bid_count": 16,
       "votes": null
@@ -781,7 +829,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "£250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:51 UTC+08:00",
+      "fetched_at": "2026-12-22 10:00:02 UTC+08:00",
       "proposals_count": 45,
       "bid_count": 45,
       "votes": null
@@ -829,57 +877,9 @@
       "recommend_note": "关键词未过",
       "budget_raw": "₹1500.0-12500.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:37:30 UTC+08:00",
+      "fetched_at": "2026-12-22 10:00:40 UTC+08:00",
       "proposals_count": 19,
       "bid_count": 19,
-      "votes": null
-    },
-    {
-      "id": "fl-40877643",
-      "title": "Remote Travel Sales Conversion Executive",
-      "url": "https://www.freelancer.com/projects/customer-service/Remote-Travel-Sales-Conversion-Executive",
-      "platform": "freelancer",
-      "status": "Open",
-      "is_open": true,
-      "track": "未知",
-      "keyword_tier": "none",
-      "keyword_hits": [],
-      "gates": [
-        {
-          "name": "关键词",
-          "pass": false,
-          "reason": "未命中嵌入/加固词"
-        },
-        {
-          "name": "预算",
-          "pass": true,
-          "reason": "有明确数字或区间"
-        },
-        {
-          "name": "清晰",
-          "pass": false,
-          "reason": "需求糊（说不清交付物）"
-        },
-        {
-          "name": "一期",
-          "pass": false,
-          "reason": "看不出可切的一期"
-        },
-        {
-          "name": "竞争",
-          "pass": true,
-          "reason": "投标数 7"
-        }
-      ],
-      "all_gates_pass": false,
-      "veto": null,
-      "recommend": false,
-      "recommend_note": "关键词未过",
-      "budget_raw": "₹12500.0-37500.0",
-      "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:38 UTC+08:00",
-      "proposals_count": 7,
-      "bid_count": 7,
       "votes": null
     },
     {
@@ -925,55 +925,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:38 UTC+08:00",
-      "proposals_count": 1,
-      "bid_count": 1,
-      "votes": null
-    },
-    {
-      "id": "fl-40877606",
-      "title": "Sales Development Representative, B2B outbound, India based",
-      "url": "https://www.freelancer.com/projects/lead-generation/Sales-Development-Representative-40877606",
-      "platform": "freelancer",
-      "status": "Open",
-      "is_open": true,
-      "track": "未知",
-      "keyword_tier": "none",
-      "keyword_hits": [],
-      "gates": [
-        {
-          "name": "关键词",
-          "pass": false,
-          "reason": "未命中嵌入/加固词"
-        },
-        {
-          "name": "预算",
-          "pass": true,
-          "reason": "有明确数字或区间"
-        },
-        {
-          "name": "清晰",
-          "pass": false,
-          "reason": "需求糊（说不清交付物）"
-        },
-        {
-          "name": "一期",
-          "pass": false,
-          "reason": "看不出可切的一期"
-        },
-        {
-          "name": "竞争",
-          "pass": true,
-          "reason": "投标数 1"
-        }
-      ],
-      "all_gates_pass": false,
-      "veto": null,
-      "recommend": false,
-      "recommend_note": "关键词未过",
-      "budget_raw": "₹400.0-750.0/hr",
-      "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:38 UTC+08:00",
+      "fetched_at": "2026-12-22 09:59:50 UTC+08:00",
       "proposals_count": 1,
       "bid_count": 1,
       "votes": null
@@ -1021,7 +973,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "£250.0-750.0",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:51 UTC+08:00",
+      "fetched_at": "2026-12-22 10:00:02 UTC+08:00",
       "proposals_count": 33,
       "bid_count": 33,
       "votes": null
@@ -1069,7 +1021,7 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$8.0-15.0/hr",
       "score": 50.0,
-      "fetched_at": "2026-12-22 04:36:48 UTC+08:00",
+      "fetched_at": "2026-12-22 09:59:59 UTC+08:00",
       "proposals_count": 45,
       "bid_count": 45,
       "votes": null
@@ -1110,7 +1062,7 @@
         {
           "name": "竞争",
           "pass": false,
-          "reason": "投标过多（534≥100）"
+          "reason": "投标过多（539≥100）"
         }
       ],
       "all_gates_pass": false,
@@ -1119,9 +1071,60 @@
       "recommend_note": "关键词未过",
       "budget_raw": "$750.0-1500.0",
       "score": 10.0,
-      "fetched_at": "2026-12-22 04:36:51 UTC+08:00",
-      "proposals_count": 534,
-      "bid_count": 534,
+      "fetched_at": "2026-12-22 10:00:02 UTC+08:00",
+      "proposals_count": 539,
+      "bid_count": 539,
+      "votes": null
+    },
+    {
+      "id": "fl-40878238",
+      "title": "WordPress WooCommerce Salon Website Developer",
+      "url": "https://www.freelancer.com/projects/javascript/WordPress-WooCommerce-Salon-Website",
+      "platform": "freelancer",
+      "status": "Open",
+      "is_open": true,
+      "track": "排除",
+      "keyword_tier": "generic_exclude",
+      "keyword_hits": [
+        "website developer",
+        "wordpress developer"
+      ],
+      "gates": [
+        {
+          "name": "关键词",
+          "pass": false,
+          "reason": "仅有泛职称词，已排除"
+        },
+        {
+          "name": "预算",
+          "pass": true,
+          "reason": "有明确数字或区间"
+        },
+        {
+          "name": "清晰",
+          "pass": true,
+          "reason": "描述含可执行交付动词"
+        },
+        {
+          "name": "一期",
+          "pass": true,
+          "reason": "可切 1–3 天可验收一期"
+        },
+        {
+          "name": "竞争",
+          "pass": false,
+          "reason": "投标过多（365≥100）"
+        }
+      ],
+      "all_gates_pass": false,
+      "veto": null,
+      "recommend": false,
+      "recommend_note": "关键词未过",
+      "budget_raw": "$250.0-750.0",
+      "score": 10.0,
+      "fetched_at": "2026-12-22 09:59:47 UTC+08:00",
+      "proposals_count": 365,
+      "bid_count": 365,
       "votes": null
     }
   ]
