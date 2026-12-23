@@ -1,180 +1,85 @@
 {
   "week": "2026-W52",
-  "generated_at": "2026-12-23T08:14:56+08:00",
-  "source": "computed",
+  "generated_at": "2026-12-23T19:16:46+08:00",
+  "source": "fixture",
   "timezone_label": "香港",
-  "keywords_top": [],
+  "keywords_top": [
+    {
+      "rank": 1,
+      "keyword": "make.com alternative",
+      "geo": "US",
+      "track": "自动化平台",
+      "interest_now": 28,
+      "interest_prev": 15,
+      "delta": 13,
+      "growth_score": 13,
+      "pay_intent_score": 3,
+      "slope_90d": "上升"
+    },
+    {
+      "rank": 2,
+      "keyword": "lovable",
+      "geo": "US",
+      "track": "AI 建站",
+      "interest_now": 68,
+      "interest_prev": 58,
+      "delta": 10,
+      "growth_score": 10,
+      "pay_intent_score": 2,
+      "slope_90d": "上升"
+    },
+    {
+      "rank": 3,
+      "keyword": "ai app audit",
+      "geo": "US",
+      "track": "AI 工具",
+      "interest_now": 42,
+      "interest_prev": 35,
+      "delta": 7,
+      "growth_score": 7,
+      "pay_intent_score": 3,
+      "slope_90d": "上升"
+    }
+  ],
   "apps_top": [
     {
-      "name": "GPT-Ada",
-      "url": "https://www.producthunt.com/products/openai",
+      "rank": 1,
+      "name": "Lovable",
+      "url": "https://www.producthunt.com/products/lovable",
       "source": "product_hunt",
       "rank_now": 3,
-      "rank_prev": 23,
-      "rank_delta": -20,
-      "growth_score": 20,
-      "signal_note": "排名上升 20 位",
-      "new_entry": false,
-      "rank": 1
-    },
-    {
-      "name": "Pointy",
-      "url": "https://www.producthunt.com/products/pointy-3",
-      "source": "product_hunt",
-      "rank_now": 2,
-      "rank_prev": 21,
-      "rank_delta": -19,
-      "growth_score": 19,
-      "signal_note": "排名上升 19 位",
-      "new_entry": false,
-      "rank": 2
-    },
-    {
-      "name": "Eleven Lipsync",
-      "url": "https://www.producthunt.com/products/elevenlabs",
-      "source": "product_hunt",
-      "rank_now": 12,
-      "rank_prev": 30,
-      "rank_delta": -18,
-      "growth_score": 18,
-      "signal_note": "排名上升 18 位",
-      "new_entry": false,
-      "rank": 3
-    },
-    {
-      "name": "ox",
-      "url": "https://www.producthunt.com/products/ox",
-      "source": "product_hunt",
-      "rank_now": 14,
-      "rank_prev": 29,
-      "rank_delta": -15,
-      "growth_score": 15,
-      "signal_note": "排名上升 15 位",
-      "new_entry": false,
-      "rank": 4
-    },
-    {
-      "name": "Suno Studio 2.1",
-      "url": "https://www.producthunt.com/products/suno",
-      "source": "product_hunt",
-      "rank_now": 16,
-      "rank_prev": 26,
-      "rank_delta": -10,
-      "growth_score": 10,
-      "signal_note": "排名上升 10 位",
-      "new_entry": false,
-      "rank": 5
-    },
-    {
-      "name": "rex-chat",
-      "url": "https://www.producthunt.com/products/rex-chat",
-      "source": "product_hunt",
-      "rank_now": 4,
-      "rank_prev": 13,
+      "rank_prev": 12,
       "rank_delta": -9,
       "growth_score": 9,
       "signal_note": "排名上升 9 位",
-      "new_entry": false,
-      "rank": 6
+      "new_entry": false
     },
     {
-      "name": "Shell",
-      "url": "https://www.producthunt.com/products/shopify",
+      "rank": 2,
+      "name": "n8n",
+      "url": "https://www.producthunt.com/products/n8n",
       "source": "product_hunt",
-      "rank_now": 13,
-      "rank_prev": 18,
-      "rank_delta": -5,
-      "growth_score": 5,
-      "signal_note": "排名上升 5 位",
-      "new_entry": false,
-      "rank": 7
-    },
-    {
-      "name": "Claude Opus 5.6",
-      "url": "https://www.producthunt.com/products/claude",
-      "source": "product_hunt",
-      "rank_now": 1,
-      "rank_prev": 5,
-      "rank_delta": -4,
-      "growth_score": 4,
-      "signal_note": "排名上升 4 位",
-      "new_entry": false,
-      "rank": 8
-    },
-    {
-      "name": "Tinct AI",
-      "url": "https://www.producthunt.com/products/tinct-ai",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "rank_prev": 15,
-      "rank_delta": -4,
-      "growth_score": 4,
-      "signal_note": "排名上升 4 位",
-      "new_entry": false,
-      "rank": 9
-    },
-    {
-      "name": "Higgsfield Anime Studio",
-      "url": "https://www.producthunt.com/products/higgsfield",
-      "source": "product_hunt",
-      "rank_now": 7,
-      "rank_prev": 10,
-      "rank_delta": -3,
-      "growth_score": 3,
-      "signal_note": "排名上升 3 位",
-      "new_entry": false,
-      "rank": 10
+      "rank_now": 8,
+      "rank_prev": 14,
+      "rank_delta": -6,
+      "growth_score": 6,
+      "signal_note": "排名上升 6 位",
+      "new_entry": false
     }
   ],
   "new_entries": [
     {
-      "name": "Matty",
-      "url": "https://www.producthunt.com/products/matty-2",
+      "rank": 1,
+      "name": "SuperLocalMemory",
+      "url": "https://www.producthunt.com/products/superlocalmemory-v2",
       "source": "product_hunt",
-      "rank_now": 9,
+      "rank_now": 1,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
       "signal_note": "新进榜",
-      "new_entry": true,
-      "rank": 1
-    },
-    {
-      "name": "Hinode",
-      "url": "https://www.producthunt.com/products/hinode",
-      "source": "product_hunt",
-      "rank_now": 15,
-      "rank_prev": null,
-      "rank_delta": null,
-      "growth_score": null,
-      "signal_note": "新进榜",
-      "new_entry": true,
-      "rank": 2
-    },
-    {
-      "name": "Monophone",
-      "url": "https://www.producthunt.com/products/noodle-seed",
-      "source": "product_hunt",
-      "rank_now": 18,
-      "rank_prev": null,
-      "rank_delta": null,
-      "growth_score": null,
-      "signal_note": "新进榜",
-      "new_entry": true,
-      "rank": 3
-    },
-    {
-      "name": "Straphanger",
-      "url": "https://www.producthunt.com/products/straphanger",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "rank_prev": null,
-      "rank_delta": null,
-      "growth_score": null,
-      "signal_note": "新进榜",
-      "new_entry": true,
-      "rank": 4
+      "new_entry": true
     }
   ],
-  "skipped": null
+  "skipped": "insufficient_history"
 }
