@@ -1,93 +1,69 @@
 {
   "week": "2026-W52",
-  "generated_at": "2026-12-24T02:49:41+08:00",
+  "generated_at": "2026-12-24T08:01:57+08:00",
   "source": "computed",
   "timezone_label": "香港",
   "keywords_top": [],
   "apps_top": [
     {
-      "name": "MusicXML Singer",
-      "url": "https://www.producthunt.com/products/musicxml-singer",
-      "source": "product_hunt",
-      "rank_now": 2,
-      "rank_prev": 21,
-      "rank_delta": -19,
-      "growth_score": 19,
-      "signal_note": "排名上升 19 位",
-      "new_entry": false,
-      "rank": 1
-    },
-    {
       "name": "Things MCP",
       "url": "https://www.producthunt.com/products/things",
       "source": "product_hunt",
-      "rank_now": 12,
+      "rank_now": 2,
       "rank_prev": 23,
-      "rank_delta": -11,
-      "growth_score": 11,
-      "signal_note": "排名上升 11 位",
+      "rank_delta": -21,
+      "growth_score": 21,
+      "signal_note": "排名上升 21 位",
       "new_entry": false,
-      "rank": 2
-    },
-    {
-      "name": "Browser use Permission Layer for agents",
-      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
-      "source": "product_hunt",
-      "rank_now": 1,
-      "rank_prev": 11,
-      "rank_delta": -10,
-      "growth_score": 10,
-      "signal_note": "排名上升 10 位",
-      "new_entry": false,
-      "rank": 3
+      "rank": 1
     },
     {
       "name": "Speechless",
       "url": "https://www.producthunt.com/products/speechless-2",
       "source": "product_hunt",
-      "rank_now": 16,
+      "rank_now": 5,
       "rank_prev": 26,
-      "rank_delta": -10,
-      "growth_score": 10,
-      "signal_note": "排名上升 10 位",
+      "rank_delta": -21,
+      "growth_score": 21,
+      "signal_note": "排名上升 21 位",
       "new_entry": false,
-      "rank": 4
-    },
-    {
-      "name": "RunEvr Collaborative Boards",
-      "url": "https://www.producthunt.com/products/runevr",
-      "source": "product_hunt",
-      "rank_now": 4,
-      "rank_prev": 13,
-      "rank_delta": -9,
-      "growth_score": 9,
-      "signal_note": "排名上升 9 位",
-      "new_entry": false,
-      "rank": 5
-    },
-    {
-      "name": "Ideogram 4.6 Layerize",
-      "url": "https://www.producthunt.com/products/ideogram",
-      "source": "product_hunt",
-      "rank_now": 3,
-      "rank_prev": 7,
-      "rank_delta": -4,
-      "growth_score": 4,
-      "signal_note": "排名上升 4 位",
-      "new_entry": false,
-      "rank": 6
+      "rank": 2
     },
     {
       "name": "Lelu",
       "url": "https://www.producthunt.com/products/lelu-ai",
       "source": "product_hunt",
-      "rank_now": 14,
+      "rank_now": 1,
       "rank_prev": 18,
-      "rank_delta": -4,
-      "growth_score": 4,
-      "signal_note": "排名上升 4 位",
+      "rank_delta": -17,
+      "growth_score": 17,
+      "signal_note": "排名上升 17 位",
       "new_entry": false,
-      "rank": 7
+      "rank": 3
+    },
+    {
+      "name": "SpareScope",
+      "url": "https://www.producthunt.com/products/sparescope",
+      "source": "product_hunt",
+      "rank_now": 17,
+      "rank_prev": 19,
+      "rank_delta": -2,
+      "growth_score": 2,
+      "signal_note": "排名上升 2 位",
+      "new_entry": false,
+      "rank": 4
+    },
+    {
+      "name": "Pulse Browser",
+      "url": "https://www.producthunt.com/products/rescuetime",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "rank_prev": 24,
+      "rank_delta": -2,
+      "growth_score": 2,
+      "signal_note": "排名上升 2 位",
+      "new_entry": false,
+      "rank": 5
     },
     {
       "name": "Claude 3D Builds",
@@ -99,15 +75,27 @@
       "growth_score": 1,
       "signal_note": "排名上升 1 位",
       "new_entry": false,
-      "rank": 8
+      "rank": 6
+    },
+    {
+      "name": "RunEvr Collaborative Boards",
+      "url": "https://www.producthunt.com/products/runevr",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "rank_prev": 13,
+      "rank_delta": -1,
+      "growth_score": 1,
+      "signal_note": "排名上升 1 位",
+      "new_entry": false,
+      "rank": 7
     }
   ],
   "new_entries": [
     {
-      "name": "Perplexity Search API",
-      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "name": "Tabfall",
+      "url": "https://www.producthunt.com/products/tabfall",
       "source": "product_hunt",
-      "rank_now": 5,
+      "rank_now": 8,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -116,10 +104,10 @@
       "rank": 1
     },
     {
-      "name": "Tabfall",
-      "url": "https://www.producthunt.com/products/tabfall",
+      "name": "Pubbles",
+      "url": "https://www.producthunt.com/products/pubbles",
       "source": "product_hunt",
-      "rank_now": 7,
+      "rank_now": 11,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -131,7 +119,7 @@
       "name": "edie",
       "url": "https://www.producthunt.com/products/edie",
       "source": "product_hunt",
-      "rank_now": 10,
+      "rank_now": 21,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -140,10 +128,10 @@
       "rank": 3
     },
     {
-      "name": "Pubbles",
-      "url": "https://www.producthunt.com/products/pubbles",
+      "name": "Perplexity Search API",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
       "source": "product_hunt",
-      "rank_now": 18,
+      "rank_now": 28,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,

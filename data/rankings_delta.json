@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-24 02:48:40 UTC+08:00",
+  "updated_at": "2026-12-24 08:00:56 UTC+08:00",
   "items": [
     {
-      "name": "Browser use Permission Layer for agents",
-      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+      "name": "Lelu",
+      "url": "https://www.producthunt.com/products/lelu-ai",
       "source": "product_hunt",
       "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 11,
-      "rank_delta": -10,
-      "signal_note": "排名上升 10 位"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 18,
+      "rank_delta": -17,
+      "signal_note": "排名上升 17 位"
     },
     {
-      "name": "MusicXML Singer",
-      "url": "https://www.producthunt.com/products/musicxml-singer",
+      "name": "Things MCP",
+      "url": "https://www.producthunt.com/products/things",
       "source": "product_hunt",
       "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 21,
-      "rank_delta": -19,
-      "signal_note": "排名上升 19 位"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 23,
+      "rank_delta": -21,
+      "signal_note": "排名上升 21 位"
     },
     {
-      "name": "Ideogram 4.6 Layerize",
-      "url": "https://www.producthunt.com/products/ideogram",
+      "name": "Mistral 5",
+      "url": "https://www.producthunt.com/products/mistral-7b",
       "source": "product_hunt",
       "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 7,
-      "rank_delta": -4,
-      "signal_note": "排名上升 4 位"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 3,
+      "rank_delta": 0,
+      "signal_note": "持平"
     },
     {
-      "name": "RunEvr Collaborative Boards",
-      "url": "https://www.producthunt.com/products/runevr",
+      "name": "Snugward",
+      "url": "https://www.producthunt.com/products/snugward",
       "source": "product_hunt",
       "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 13,
-      "rank_delta": -9,
-      "signal_note": "排名上升 9 位"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 4,
+      "rank_delta": 0,
+      "signal_note": "持平"
     },
     {
-      "name": "Perplexity Search API",
-      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "name": "Speechless",
+      "url": "https://www.producthunt.com/products/speechless-2",
       "source": "product_hunt",
       "rank_now": 5,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 26,
+      "rank_delta": -21,
+      "signal_note": "排名上升 21 位"
     },
     {
       "name": "Bob",
@@ -62,32 +62,32 @@
       "source": "product_hunt",
       "rank_now": 6,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
       "rank_prev": 5,
       "rank_delta": 1,
       "signal_note": "排名下降 1 位"
     },
     {
-      "name": "Tabfall",
-      "url": "https://www.producthunt.com/products/tabfall",
+      "name": "Ideogram 4.6 Layerize",
+      "url": "https://www.producthunt.com/products/ideogram",
       "source": "product_hunt",
       "rank_now": 7,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 7,
+      "rank_delta": 0,
+      "signal_note": "持平"
     },
     {
-      "name": "Mistral 5",
-      "url": "https://www.producthunt.com/products/mistral-7b",
+      "name": "Tabfall",
+      "url": "https://www.producthunt.com/products/tabfall",
       "source": "product_hunt",
       "rank_now": 8,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 3,
-      "rank_delta": 5,
-      "signal_note": "排名下降 5 位"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
     },
     {
       "name": "Claude 3D Builds",
@@ -95,241 +95,241 @@
       "source": "product_hunt",
       "rank_now": 9,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
       "rank_prev": 10,
       "rank_delta": -1,
       "signal_note": "排名上升 1 位"
     },
     {
-      "name": "edie",
-      "url": "https://www.producthunt.com/products/edie",
-      "source": "product_hunt",
-      "rank_now": 10,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
       "name": "Statefold",
       "url": "https://www.producthunt.com/products/statefold-2",
       "source": "product_hunt",
-      "rank_now": 11,
+      "rank_now": 10,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
       "rank_prev": 1,
-      "rank_delta": 10,
-      "signal_note": "排名下降 10 位"
-    },
-    {
-      "name": "Things MCP",
-      "url": "https://www.producthunt.com/products/things",
-      "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 23,
-      "rank_delta": -11,
-      "signal_note": "排名上升 11 位"
-    },
-    {
-      "name": "Devin for iPhone and iPad",
-      "url": "https://www.producthunt.com/products/devin-by-cognition",
-      "source": "product_hunt",
-      "rank_now": 13,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 6,
-      "rank_delta": 7,
-      "signal_note": "排名下降 7 位"
-    },
-    {
-      "name": "Lelu",
-      "url": "https://www.producthunt.com/products/lelu-ai",
-      "source": "product_hunt",
-      "rank_now": 14,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 18,
-      "rank_delta": -4,
-      "signal_note": "排名上升 4 位"
-    },
-    {
-      "name": "Snugward",
-      "url": "https://www.producthunt.com/products/snugward",
-      "source": "product_hunt",
-      "rank_now": 15,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 4,
-      "rank_delta": 11,
-      "signal_note": "排名下降 11 位"
-    },
-    {
-      "name": "Speechless",
-      "url": "https://www.producthunt.com/products/speechless-2",
-      "source": "product_hunt",
-      "rank_now": 16,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 26,
-      "rank_delta": -10,
-      "signal_note": "排名上升 10 位"
-    },
-    {
-      "name": "Tesla Dive",
-      "url": "https://www.producthunt.com/products/tesla-dive",
-      "source": "product_hunt",
-      "rank_now": 17,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 14,
-      "rank_delta": 3,
-      "signal_note": "排名下降 3 位"
+      "rank_delta": 9,
+      "signal_note": "排名下降 9 位"
     },
     {
       "name": "Pubbles",
       "url": "https://www.producthunt.com/products/pubbles",
       "source": "product_hunt",
-      "rank_now": 18,
+      "rank_now": 11,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
       "rank_prev": null,
       "rank_delta": null,
       "signal_note": "新进榜"
     },
     {
-      "name": "Muse Glimmer 1.5",
-      "url": "https://www.producthunt.com/products/muse-by-meta",
+      "name": "RunEvr Collaborative Boards",
+      "url": "https://www.producthunt.com/products/runevr",
       "source": "product_hunt",
-      "rank_now": 19,
+      "rank_now": 12,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 17,
-      "rank_delta": 2,
-      "signal_note": "排名下降 2 位"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 13,
+      "rank_delta": -1,
+      "signal_note": "排名上升 1 位"
     },
     {
       "name": "Playyy",
       "url": "https://www.producthunt.com/products/playyy",
       "source": "product_hunt",
-      "rank_now": 20,
+      "rank_now": 13,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
       "rank_prev": 9,
-      "rank_delta": 11,
-      "signal_note": "排名下降 11 位"
-    },
-    {
-      "name": "Starship Tracker",
-      "url": "https://www.producthunt.com/products/starship-tracker",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 8,
-      "rank_delta": 13,
-      "signal_note": "排名下降 13 位"
-    },
-    {
-      "name": "HNPeek",
-      "url": "https://www.producthunt.com/products/hnpeek",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 16,
-      "rank_delta": 6,
-      "signal_note": "排名下降 6 位"
-    },
-    {
-      "name": "YoLearn Live Tutor",
-      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
-      "source": "product_hunt",
-      "rank_now": 23,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 12,
-      "rank_delta": 11,
-      "signal_note": "排名下降 11 位"
-    },
-    {
-      "name": "TraceX",
-      "url": "https://www.producthunt.com/products/tracex",
-      "source": "product_hunt",
-      "rank_now": 24,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 20,
       "rank_delta": 4,
       "signal_note": "排名下降 4 位"
     },
     {
-      "name": "Artefakte",
-      "url": "https://www.producthunt.com/products/artefakte",
+      "name": "Tesla Dive",
+      "url": "https://www.producthunt.com/products/tesla-dive",
       "source": "product_hunt",
-      "rank_now": 25,
+      "rank_now": 14,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 2,
-      "rank_delta": 23,
-      "signal_note": "排名下降 23 位"
-    },
-    {
-      "name": "SpareScope",
-      "url": "https://www.producthunt.com/products/sparescope",
-      "source": "product_hunt",
-      "rank_now": 26,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 19,
-      "rank_delta": 7,
-      "signal_note": "排名下降 7 位"
-    },
-    {
-      "name": "Axiom MCP",
-      "url": "https://www.producthunt.com/products/axiomhq",
-      "source": "product_hunt",
-      "rank_now": 27,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 22,
-      "rank_delta": 5,
-      "signal_note": "排名下降 5 位"
-    },
-    {
-      "name": "Pulse Browser",
-      "url": "https://www.producthunt.com/products/rescuetime",
-      "source": "product_hunt",
-      "rank_now": 28,
-      "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 24,
-      "rank_delta": 4,
-      "signal_note": "排名下降 4 位"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 14,
+      "rank_delta": 0,
+      "signal_note": "持平"
     },
     {
       "name": "Osaurus for iPhone and iPad",
       "url": "https://www.producthunt.com/products/osaurus",
       "source": "product_hunt",
-      "rank_now": 29,
+      "rank_now": 15,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
       "rank_prev": 15,
-      "rank_delta": 14,
-      "signal_note": "排名下降 14 位"
+      "rank_delta": 0,
+      "signal_note": "持平"
+    },
+    {
+      "name": "Devin for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/devin-by-cognition",
+      "source": "product_hunt",
+      "rank_now": 16,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 6,
+      "rank_delta": 10,
+      "signal_note": "排名下降 10 位"
+    },
+    {
+      "name": "SpareScope",
+      "url": "https://www.producthunt.com/products/sparescope",
+      "source": "product_hunt",
+      "rank_now": 17,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 19,
+      "rank_delta": -2,
+      "signal_note": "排名上升 2 位"
+    },
+    {
+      "name": "Starship Tracker",
+      "url": "https://www.producthunt.com/products/starship-tracker",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 8,
+      "rank_delta": 10,
+      "signal_note": "排名下降 10 位"
+    },
+    {
+      "name": "Browser use Permission Layer for agents",
+      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+      "source": "product_hunt",
+      "rank_now": 19,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 11,
+      "rank_delta": 8,
+      "signal_note": "排名下降 8 位"
+    },
+    {
+      "name": "Muse Glimmer 1.5",
+      "url": "https://www.producthunt.com/products/muse-by-meta",
+      "source": "product_hunt",
+      "rank_now": 20,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 17,
+      "rank_delta": 3,
+      "signal_note": "排名下降 3 位"
+    },
+    {
+      "name": "edie",
+      "url": "https://www.producthunt.com/products/edie",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "Pulse Browser",
+      "url": "https://www.producthunt.com/products/rescuetime",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 24,
+      "rank_delta": -2,
+      "signal_note": "排名上升 2 位"
+    },
+    {
+      "name": "HNPeek",
+      "url": "https://www.producthunt.com/products/hnpeek",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 16,
+      "rank_delta": 7,
+      "signal_note": "排名下降 7 位"
+    },
+    {
+      "name": "YoLearn Live Tutor",
+      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 12,
+      "rank_delta": 12,
+      "signal_note": "排名下降 12 位"
     },
     {
       "name": "Cherrypick",
       "url": "https://www.producthunt.com/products/cherrypick-2",
       "source": "product_hunt",
+      "rank_now": 25,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 25,
+      "rank_delta": 0,
+      "signal_note": "持平"
+    },
+    {
+      "name": "Axiom MCP",
+      "url": "https://www.producthunt.com/products/axiomhq",
+      "source": "product_hunt",
+      "rank_now": 26,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 22,
+      "rank_delta": 4,
+      "signal_note": "排名下降 4 位"
+    },
+    {
+      "name": "TraceX",
+      "url": "https://www.producthunt.com/products/tracex",
+      "source": "product_hunt",
+      "rank_now": 27,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 20,
+      "rank_delta": 7,
+      "signal_note": "排名下降 7 位"
+    },
+    {
+      "name": "Perplexity Search API",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "MusicXML Singer",
+      "url": "https://www.producthunt.com/products/musicxml-singer",
+      "source": "product_hunt",
+      "rank_now": 29,
+      "category_tags": [],
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 21,
+      "rank_delta": 8,
+      "signal_note": "排名下降 8 位"
+    },
+    {
+      "name": "Artefakte",
+      "url": "https://www.producthunt.com/products/artefakte",
+      "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
-      "rank_prev": 25,
-      "rank_delta": 5,
-      "signal_note": "排名下降 5 位"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
+      "rank_prev": 2,
+      "rank_delta": 28,
+      "signal_note": "排名下降 28 位"
     },
     {
       "name": "Manual SEO Tool",
@@ -340,7 +340,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
       "rank_prev": 15,
       "rank_delta": 0,
       "signal_note": "持平"
@@ -353,7 +353,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00",
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00",
       "rank_prev": 22,
       "rank_delta": 0,
       "signal_note": "持平"
@@ -367,7 +367,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00"
     },
     {
       "name": "Muse Network by Meta",
@@ -378,7 +378,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00"
     },
     {
       "name": "Recupra",
@@ -389,7 +389,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00"
     },
     {
       "name": "MotionUIKit",
@@ -400,7 +400,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2026-12-24 02:48:40 UTC+08:00"
+      "fetched_at": "2026-12-24 08:00:56 UTC+08:00"
     }
   ]
 }
