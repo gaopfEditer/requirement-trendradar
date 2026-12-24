@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-25 02:27:09 UTC+08:00",
+  "updated_at": "2026-12-25 07:58:54 UTC+08:00",
   "date_stamp": "20261225",
-  "run_id": "20261225-022709-e2a929f4",
+  "run_id": "20261225-075854-0ff4a814",
   "items": [
-    {
-      "name": "Stream My Drone",
-      "url": "https://www.producthunt.com/products/dji-live-bridge",
-      "source": "product_hunt",
-      "rank_now": 1,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "Clips Collect",
-      "url": "https://www.producthunt.com/products/clips-collect",
-      "source": "product_hunt",
-      "rank_now": 2,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
     {
       "name": "n8n Werk",
       "url": "https://www.producthunt.com/products/n8n-io",
       "source": "product_hunt",
-      "rank_now": 3,
+      "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "Skylight",
+      "url": "https://www.producthunt.com/products/skylight-5",
+      "source": "product_hunt",
+      "rank_now": 2,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
       "name": "Fastdive",
       "url": "https://www.producthunt.com/products/fastdive",
       "source": "product_hunt",
-      "rank_now": 4,
+      "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "21st",
-      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-      "source": "product_hunt",
-      "rank_now": 5,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
       "name": "Roblox Build",
       "url": "https://www.producthunt.com/products/roblox",
       "source": "product_hunt",
+      "rank_now": 4,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "Flights by The Weather Channel",
+      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "ChatGPT Dot for Meetings",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "product_hunt",
       "rank_now": 6,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
       "name": "Railway Express",
@@ -57,15 +57,15 @@
       "source": "product_hunt",
       "rank_now": 7,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
-      "name": "Prismfold",
-      "url": "https://www.producthunt.com/products/prismfold",
+      "name": "Stream My Drone",
+      "url": "https://www.producthunt.com/products/dji-live-bridge",
       "source": "product_hunt",
       "rank_now": 8,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
       "name": "PlainReq",
@@ -73,175 +73,175 @@
       "source": "product_hunt",
       "rank_now": 9,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "Clips Collect",
+      "url": "https://www.producthunt.com/products/clips-collect",
+      "source": "product_hunt",
+      "rank_now": 10,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
       "name": "OpenSurgery",
       "url": "https://www.producthunt.com/products/opensurgery",
       "source": "product_hunt",
-      "rank_now": 10,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "Skylight",
-      "url": "https://www.producthunt.com/products/skylight-5",
-      "source": "product_hunt",
       "rank_now": 11,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "Prismfold",
+      "url": "https://www.producthunt.com/products/prismfold",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "21st",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "source": "product_hunt",
+      "rank_now": 13,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
       "name": "git.gp",
       "url": "https://www.producthunt.com/products/git-gp",
       "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "ChatGPT Dot for Meetings",
-      "url": "https://www.producthunt.com/products/openai",
-      "source": "product_hunt",
-      "rank_now": 13,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "Flights by The Weather Channel",
-      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
-      "source": "product_hunt",
       "rank_now": 14,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "Pulse Browser",
-      "url": "https://www.producthunt.com/products/rescuetime",
-      "source": "product_hunt",
-      "rank_now": 15,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "Devin for iPhone and iPad",
-      "url": "https://www.producthunt.com/products/devin-by-cognition",
-      "source": "product_hunt",
-      "rank_now": 16,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "Axiom MCP",
-      "url": "https://www.producthunt.com/products/axiomhq",
-      "source": "product_hunt",
-      "rank_now": 17,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "Snugward",
-      "url": "https://www.producthunt.com/products/snugward",
-      "source": "product_hunt",
-      "rank_now": 18,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "Claude 3D Builds",
-      "url": "https://www.producthunt.com/products/claude",
-      "source": "product_hunt",
-      "rank_now": 19,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "TraceX",
-      "url": "https://www.producthunt.com/products/tracex",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "Bob",
-      "url": "https://www.producthunt.com/products/bob-6",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "Statefold",
-      "url": "https://www.producthunt.com/products/statefold-2",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
       "name": "Tesla Dive",
       "url": "https://www.producthunt.com/products/tesla-dive",
       "source": "product_hunt",
-      "rank_now": 23,
+      "rank_now": 15,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "Muse Glimmer 1.5",
+      "url": "https://www.producthunt.com/products/muse-by-meta",
+      "source": "product_hunt",
+      "rank_now": 16,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "Browser use Permission Layer for agents",
+      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+      "source": "product_hunt",
+      "rank_now": 17,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "Axiom MCP",
+      "url": "https://www.producthunt.com/products/axiomhq",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
       "name": "HNPeek",
       "url": "https://www.producthunt.com/products/hnpeek",
       "source": "product_hunt",
-      "rank_now": 24,
+      "rank_now": 19,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
-      "name": "Things MCP",
-      "url": "https://www.producthunt.com/products/things",
+      "name": "edie",
+      "url": "https://www.producthunt.com/products/edie",
       "source": "product_hunt",
-      "rank_now": 25,
+      "rank_now": 20,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
-      "name": "YoLearn Live Tutor",
-      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
+      "name": "Cherrypick",
+      "url": "https://www.producthunt.com/products/cherrypick-2",
       "source": "product_hunt",
-      "rank_now": 26,
+      "rank_now": 21,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "Speechless",
-      "url": "https://www.producthunt.com/products/speechless-2",
-      "source": "product_hunt",
-      "rank_now": 27,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
-    },
-    {
-      "name": "RunEvr Collaborative Boards",
-      "url": "https://www.producthunt.com/products/runevr",
-      "source": "product_hunt",
-      "rank_now": 28,
-      "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
       "name": "SpareScope",
       "url": "https://www.producthunt.com/products/sparescope",
       "source": "product_hunt",
-      "rank_now": 29,
+      "rank_now": 22,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
-      "name": "Pubbles",
-      "url": "https://www.producthunt.com/products/pubbles",
+      "name": "MusicXML Singer",
+      "url": "https://www.producthunt.com/products/musicxml-singer",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "Bob",
+      "url": "https://www.producthunt.com/products/bob-6",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "Speechless",
+      "url": "https://www.producthunt.com/products/speechless-2",
+      "source": "product_hunt",
+      "rank_now": 25,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "Things MCP",
+      "url": "https://www.producthunt.com/products/things",
+      "source": "product_hunt",
+      "rank_now": 26,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "YoLearn Live Tutor",
+      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
+      "source": "product_hunt",
+      "rank_now": 27,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "Lelu",
+      "url": "https://www.producthunt.com/products/lelu-ai",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "Pulse Browser",
+      "url": "https://www.producthunt.com/products/rescuetime",
+      "source": "product_hunt",
+      "rank_now": 29,
+      "category_tags": [],
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
+    },
+    {
+      "name": "RunEvr Collaborative Boards",
+      "url": "https://www.producthunt.com/products/runevr",
       "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-25 02:27:09 UTC+08:00"
+      "fetched_at": "2026-12-25 07:58:54 UTC+08:00"
     }
   ],
   "errors": []
