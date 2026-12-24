@@ -1,29 +1,137 @@
 {
   "week": "2026-W52",
-  "generated_at": "2026-12-24T19:16:18+08:00",
+  "generated_at": "2026-12-25T02:28:06+08:00",
   "source": "computed",
   "timezone_label": "香港",
   "keywords_top": [],
   "apps_top": [
     {
-      "name": "Lelu",
-      "url": "https://www.producthunt.com/products/lelu-ai",
+      "name": "Devin for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/devin-by-cognition",
       "source": "product_hunt",
       "rank_now": 16,
-      "rank_prev": 18,
+      "rank_prev": 30,
+      "rank_delta": -14,
+      "growth_score": 14,
+      "signal_note": "排名上升 14 位",
+      "new_entry": false,
+      "rank": 1
+    },
+    {
+      "name": "21st",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "rank_prev": 10,
+      "rank_delta": -5,
+      "growth_score": 5,
+      "signal_note": "排名上升 5 位",
+      "new_entry": false,
+      "rank": 2
+    },
+    {
+      "name": "Clips Collect",
+      "url": "https://www.producthunt.com/products/clips-collect",
+      "source": "product_hunt",
+      "rank_now": 2,
+      "rank_prev": 6,
+      "rank_delta": -4,
+      "growth_score": 4,
+      "signal_note": "排名上升 4 位",
+      "new_entry": false,
+      "rank": 3
+    },
+    {
+      "name": "PlainReq",
+      "url": "https://www.producthunt.com/products/plainreq",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "rank_prev": 13,
+      "rank_delta": -4,
+      "growth_score": 4,
+      "signal_note": "排名上升 4 位",
+      "new_entry": false,
+      "rank": 4
+    },
+    {
+      "name": "YoLearn Live Tutor",
+      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
+      "source": "product_hunt",
+      "rank_now": 26,
+      "rank_prev": 29,
+      "rank_delta": -3,
+      "growth_score": 3,
+      "signal_note": "排名上升 3 位",
+      "new_entry": false,
+      "rank": 5
+    },
+    {
+      "name": "OpenSurgery",
+      "url": "https://www.producthunt.com/products/opensurgery",
+      "source": "product_hunt",
+      "rank_now": 10,
+      "rank_prev": 12,
       "rank_delta": -2,
       "growth_score": 2,
       "signal_note": "排名上升 2 位",
       "new_entry": false,
-      "rank": 1
+      "rank": 6
+    },
+    {
+      "name": "git.gp",
+      "url": "https://www.producthunt.com/products/git-gp",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "rank_prev": 14,
+      "rank_delta": -2,
+      "growth_score": 2,
+      "signal_note": "排名上升 2 位",
+      "new_entry": false,
+      "rank": 7
+    },
+    {
+      "name": "Snugward",
+      "url": "https://www.producthunt.com/products/snugward",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "rank_prev": 20,
+      "rank_delta": -2,
+      "growth_score": 2,
+      "signal_note": "排名上升 2 位",
+      "new_entry": false,
+      "rank": 8
+    },
+    {
+      "name": "Railway Express",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "rank_prev": 8,
+      "rank_delta": -1,
+      "growth_score": 1,
+      "signal_note": "排名上升 1 位",
+      "new_entry": false,
+      "rank": 9
+    },
+    {
+      "name": "Prismfold",
+      "url": "https://www.producthunt.com/products/prismfold",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "rank_prev": 9,
+      "rank_delta": -1,
+      "growth_score": 1,
+      "signal_note": "排名上升 1 位",
+      "new_entry": false,
+      "rank": 10
     }
   ],
   "new_entries": [
     {
-      "name": "Stream My Drone",
-      "url": "https://www.producthunt.com/products/dji-live-bridge",
+      "name": "Pulse Browser",
+      "url": "https://www.producthunt.com/products/rescuetime",
       "source": "product_hunt",
-      "rank_now": 1,
+      "rank_now": 15,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -32,10 +140,10 @@
       "rank": 1
     },
     {
-      "name": "Fastdive",
-      "url": "https://www.producthunt.com/products/fastdive",
+      "name": "Axiom MCP",
+      "url": "https://www.producthunt.com/products/axiomhq",
       "source": "product_hunt",
-      "rank_now": 2,
+      "rank_now": 17,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -44,10 +152,10 @@
       "rank": 2
     },
     {
-      "name": "n8n Werk",
-      "url": "https://www.producthunt.com/products/n8n-io",
+      "name": "Claude 3D Builds",
+      "url": "https://www.producthunt.com/products/claude",
       "source": "product_hunt",
-      "rank_now": 3,
+      "rank_now": 19,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -56,10 +164,10 @@
       "rank": 3
     },
     {
-      "name": "Flights by The Weather Channel",
-      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+      "name": "TraceX",
+      "url": "https://www.producthunt.com/products/tracex",
       "source": "product_hunt",
-      "rank_now": 4,
+      "rank_now": 20,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -68,10 +176,10 @@
       "rank": 4
     },
     {
-      "name": "Roblox Build",
-      "url": "https://www.producthunt.com/products/roblox",
+      "name": "HNPeek",
+      "url": "https://www.producthunt.com/products/hnpeek",
       "source": "product_hunt",
-      "rank_now": 5,
+      "rank_now": 24,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -80,10 +188,10 @@
       "rank": 5
     },
     {
-      "name": "Clips Collect",
-      "url": "https://www.producthunt.com/products/clips-collect",
+      "name": "Things MCP",
+      "url": "https://www.producthunt.com/products/things",
       "source": "product_hunt",
-      "rank_now": 6,
+      "rank_now": 25,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -92,10 +200,10 @@
       "rank": 6
     },
     {
-      "name": "Skylight",
-      "url": "https://www.producthunt.com/products/skylight-5",
+      "name": "Speechless",
+      "url": "https://www.producthunt.com/products/speechless-2",
       "source": "product_hunt",
-      "rank_now": 7,
+      "rank_now": 27,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -104,40 +212,16 @@
       "rank": 7
     },
     {
-      "name": "Railway Express",
-      "url": "https://www.producthunt.com/products/railway-2",
+      "name": "SpareScope",
+      "url": "https://www.producthunt.com/products/sparescope",
       "source": "product_hunt",
-      "rank_now": 8,
+      "rank_now": 29,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
       "signal_note": "新进榜",
       "new_entry": true,
       "rank": 8
-    },
-    {
-      "name": "Prismfold",
-      "url": "https://www.producthunt.com/products/prismfold",
-      "source": "product_hunt",
-      "rank_now": 9,
-      "rank_prev": null,
-      "rank_delta": null,
-      "growth_score": null,
-      "signal_note": "新进榜",
-      "new_entry": true,
-      "rank": 9
-    },
-    {
-      "name": "21st",
-      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-      "source": "product_hunt",
-      "rank_now": 10,
-      "rank_prev": null,
-      "rank_delta": null,
-      "growth_score": null,
-      "signal_note": "新进榜",
-      "new_entry": true,
-      "rank": 10
     }
   ],
   "skipped": null
