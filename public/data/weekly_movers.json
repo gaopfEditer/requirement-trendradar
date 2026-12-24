@@ -1,99 +1,111 @@
 {
   "week": "2026-W52",
-  "generated_at": "2026-12-24T08:01:57+08:00",
+  "generated_at": "2026-12-24T19:16:18+08:00",
   "source": "computed",
   "timezone_label": "香港",
   "keywords_top": [],
   "apps_top": [
     {
-      "name": "Things MCP",
-      "url": "https://www.producthunt.com/products/things",
-      "source": "product_hunt",
-      "rank_now": 2,
-      "rank_prev": 23,
-      "rank_delta": -21,
-      "growth_score": 21,
-      "signal_note": "排名上升 21 位",
-      "new_entry": false,
-      "rank": 1
-    },
-    {
-      "name": "Speechless",
-      "url": "https://www.producthunt.com/products/speechless-2",
-      "source": "product_hunt",
-      "rank_now": 5,
-      "rank_prev": 26,
-      "rank_delta": -21,
-      "growth_score": 21,
-      "signal_note": "排名上升 21 位",
-      "new_entry": false,
-      "rank": 2
-    },
-    {
       "name": "Lelu",
       "url": "https://www.producthunt.com/products/lelu-ai",
       "source": "product_hunt",
-      "rank_now": 1,
+      "rank_now": 16,
       "rank_prev": 18,
-      "rank_delta": -17,
-      "growth_score": 17,
-      "signal_note": "排名上升 17 位",
-      "new_entry": false,
-      "rank": 3
-    },
-    {
-      "name": "SpareScope",
-      "url": "https://www.producthunt.com/products/sparescope",
-      "source": "product_hunt",
-      "rank_now": 17,
-      "rank_prev": 19,
       "rank_delta": -2,
       "growth_score": 2,
       "signal_note": "排名上升 2 位",
       "new_entry": false,
-      "rank": 4
-    },
-    {
-      "name": "Pulse Browser",
-      "url": "https://www.producthunt.com/products/rescuetime",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "rank_prev": 24,
-      "rank_delta": -2,
-      "growth_score": 2,
-      "signal_note": "排名上升 2 位",
-      "new_entry": false,
-      "rank": 5
-    },
-    {
-      "name": "Claude 3D Builds",
-      "url": "https://www.producthunt.com/products/claude",
-      "source": "product_hunt",
-      "rank_now": 9,
-      "rank_prev": 10,
-      "rank_delta": -1,
-      "growth_score": 1,
-      "signal_note": "排名上升 1 位",
-      "new_entry": false,
-      "rank": 6
-    },
-    {
-      "name": "RunEvr Collaborative Boards",
-      "url": "https://www.producthunt.com/products/runevr",
-      "source": "product_hunt",
-      "rank_now": 12,
-      "rank_prev": 13,
-      "rank_delta": -1,
-      "growth_score": 1,
-      "signal_note": "排名上升 1 位",
-      "new_entry": false,
-      "rank": 7
+      "rank": 1
     }
   ],
   "new_entries": [
     {
-      "name": "Tabfall",
-      "url": "https://www.producthunt.com/products/tabfall",
+      "name": "Stream My Drone",
+      "url": "https://www.producthunt.com/products/dji-live-bridge",
+      "source": "product_hunt",
+      "rank_now": 1,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 1
+    },
+    {
+      "name": "Fastdive",
+      "url": "https://www.producthunt.com/products/fastdive",
+      "source": "product_hunt",
+      "rank_now": 2,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 2
+    },
+    {
+      "name": "n8n Werk",
+      "url": "https://www.producthunt.com/products/n8n-io",
+      "source": "product_hunt",
+      "rank_now": 3,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 3
+    },
+    {
+      "name": "Flights by The Weather Channel",
+      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+      "source": "product_hunt",
+      "rank_now": 4,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 4
+    },
+    {
+      "name": "Roblox Build",
+      "url": "https://www.producthunt.com/products/roblox",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 5
+    },
+    {
+      "name": "Clips Collect",
+      "url": "https://www.producthunt.com/products/clips-collect",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 6
+    },
+    {
+      "name": "Skylight",
+      "url": "https://www.producthunt.com/products/skylight-5",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 7
+    },
+    {
+      "name": "Railway Express",
+      "url": "https://www.producthunt.com/products/railway-2",
       "source": "product_hunt",
       "rank_now": 8,
       "rank_prev": null,
@@ -101,43 +113,31 @@
       "growth_score": null,
       "signal_note": "新进榜",
       "new_entry": true,
-      "rank": 1
+      "rank": 8
     },
     {
-      "name": "Pubbles",
-      "url": "https://www.producthunt.com/products/pubbles",
+      "name": "Prismfold",
+      "url": "https://www.producthunt.com/products/prismfold",
       "source": "product_hunt",
-      "rank_now": 11,
+      "rank_now": 9,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
       "signal_note": "新进榜",
       "new_entry": true,
-      "rank": 2
+      "rank": 9
     },
     {
-      "name": "edie",
-      "url": "https://www.producthunt.com/products/edie",
+      "name": "21st",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
       "source": "product_hunt",
-      "rank_now": 21,
+      "rank_now": 10,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
       "signal_note": "新进榜",
       "new_entry": true,
-      "rank": 3
-    },
-    {
-      "name": "Perplexity Search API",
-      "url": "https://www.producthunt.com/products/perplexity-ai",
-      "source": "product_hunt",
-      "rank_now": 28,
-      "rank_prev": null,
-      "rank_delta": null,
-      "growth_score": null,
-      "signal_note": "新进榜",
-      "new_entry": true,
-      "rank": 4
+      "rank": 10
     }
   ],
   "skipped": null
