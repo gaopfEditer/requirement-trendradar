@@ -1,57 +1,105 @@
 {
   "week": "2026-W52",
-  "generated_at": "2026-12-25T07:59:53+08:00",
+  "generated_at": "2026-12-25T13:44:25+08:00",
   "source": "computed",
   "timezone_label": "香港",
   "keywords_top": [],
   "apps_top": [
     {
-      "name": "Tesla Dive",
-      "url": "https://www.producthunt.com/products/tesla-dive",
+      "name": "Devin for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/devin-by-cognition",
       "source": "product_hunt",
-      "rank_now": 15,
-      "rank_prev": 22,
-      "rank_delta": -7,
-      "growth_score": 7,
-      "signal_note": "排名上升 7 位",
+      "rank_now": 19,
+      "rank_prev": 30,
+      "rank_delta": -11,
+      "growth_score": 11,
+      "signal_note": "排名上升 11 位",
       "new_entry": false,
       "rank": 1
-    },
-    {
-      "name": "Skylight",
-      "url": "https://www.producthunt.com/products/skylight-5",
-      "source": "product_hunt",
-      "rank_now": 2,
-      "rank_prev": 7,
-      "rank_delta": -5,
-      "growth_score": 5,
-      "signal_note": "排名上升 5 位",
-      "new_entry": false,
-      "rank": 2
-    },
-    {
-      "name": "ChatGPT Dot for Meetings",
-      "url": "https://www.producthunt.com/products/openai",
-      "source": "product_hunt",
-      "rank_now": 6,
-      "rank_prev": 11,
-      "rank_delta": -5,
-      "growth_score": 5,
-      "signal_note": "排名上升 5 位",
-      "new_entry": false,
-      "rank": 3
     },
     {
       "name": "PlainReq",
       "url": "https://www.producthunt.com/products/plainreq",
       "source": "product_hunt",
-      "rank_now": 9,
+      "rank_now": 3,
       "rank_prev": 13,
+      "rank_delta": -10,
+      "growth_score": 10,
+      "signal_note": "排名上升 10 位",
+      "new_entry": false,
+      "rank": 2
+    },
+    {
+      "name": "Playyy",
+      "url": "https://www.producthunt.com/products/playyy",
+      "source": "product_hunt",
+      "rank_now": 15,
+      "rank_prev": 25,
+      "rank_delta": -10,
+      "growth_score": 10,
+      "signal_note": "排名上升 10 位",
+      "new_entry": false,
+      "rank": 3
+    },
+    {
+      "name": "ChatGPT Dot for Meetings",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "product_hunt",
+      "rank_now": 2,
+      "rank_prev": 11,
+      "rank_delta": -9,
+      "growth_score": 9,
+      "signal_note": "排名上升 9 位",
+      "new_entry": false,
+      "rank": 4
+    },
+    {
+      "name": "OpenSurgery",
+      "url": "https://www.producthunt.com/products/opensurgery",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "rank_prev": 12,
+      "rank_delta": -6,
+      "growth_score": 6,
+      "signal_note": "排名上升 6 位",
+      "new_entry": false,
+      "rank": 5
+    },
+    {
+      "name": "Prismfold",
+      "url": "https://www.producthunt.com/products/prismfold",
+      "source": "product_hunt",
+      "rank_now": 4,
+      "rank_prev": 9,
+      "rank_delta": -5,
+      "growth_score": 5,
+      "signal_note": "排名上升 5 位",
+      "new_entry": false,
+      "rank": 6
+    },
+    {
+      "name": "Statefold",
+      "url": "https://www.producthunt.com/products/statefold-2",
+      "source": "product_hunt",
+      "rank_now": 17,
+      "rank_prev": 21,
       "rank_delta": -4,
       "growth_score": 4,
       "signal_note": "排名上升 4 位",
       "new_entry": false,
-      "rank": 4
+      "rank": 7
+    },
+    {
+      "name": "YoLearn Live Tutor",
+      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
+      "source": "product_hunt",
+      "rank_now": 25,
+      "rank_prev": 29,
+      "rank_delta": -4,
+      "growth_score": 4,
+      "signal_note": "排名上升 4 位",
+      "new_entry": false,
+      "rank": 8
     },
     {
       "name": "n8n Werk",
@@ -63,55 +111,19 @@
       "growth_score": 2,
       "signal_note": "排名上升 2 位",
       "new_entry": false,
-      "rank": 5
+      "rank": 9
     },
     {
-      "name": "YoLearn Live Tutor",
-      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
+      "name": "git.gp",
+      "url": "https://www.producthunt.com/products/git-gp",
       "source": "product_hunt",
-      "rank_now": 27,
-      "rank_prev": 29,
+      "rank_now": 12,
+      "rank_prev": 14,
       "rank_delta": -2,
       "growth_score": 2,
       "signal_note": "排名上升 2 位",
       "new_entry": false,
-      "rank": 6
-    },
-    {
-      "name": "Roblox Build",
-      "url": "https://www.producthunt.com/products/roblox",
-      "source": "product_hunt",
-      "rank_now": 4,
-      "rank_prev": 5,
-      "rank_delta": -1,
-      "growth_score": 1,
-      "signal_note": "排名上升 1 位",
-      "new_entry": false,
-      "rank": 7
-    },
-    {
-      "name": "Railway Express",
-      "url": "https://www.producthunt.com/products/railway-2",
-      "source": "product_hunt",
-      "rank_now": 7,
-      "rank_prev": 8,
-      "rank_delta": -1,
-      "growth_score": 1,
-      "signal_note": "排名上升 1 位",
-      "new_entry": false,
-      "rank": 8
-    },
-    {
-      "name": "OpenSurgery",
-      "url": "https://www.producthunt.com/products/opensurgery",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "rank_prev": 12,
-      "rank_delta": -1,
-      "growth_score": 1,
-      "signal_note": "排名上升 1 位",
-      "new_entry": false,
-      "rank": 9
+      "rank": 10
     }
   ],
   "new_entries": [
@@ -119,7 +131,7 @@
       "name": "Muse Glimmer 1.5",
       "url": "https://www.producthunt.com/products/muse-by-meta",
       "source": "product_hunt",
-      "rank_now": 16,
+      "rank_now": 18,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -128,10 +140,10 @@
       "rank": 1
     },
     {
-      "name": "Browser use Permission Layer for agents",
-      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+      "name": "Speechless",
+      "url": "https://www.producthunt.com/products/speechless-2",
       "source": "product_hunt",
-      "rank_now": 17,
+      "rank_now": 21,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -140,10 +152,10 @@
       "rank": 2
     },
     {
-      "name": "Axiom MCP",
-      "url": "https://www.producthunt.com/products/axiomhq",
+      "name": "Things MCP",
+      "url": "https://www.producthunt.com/products/things",
       "source": "product_hunt",
-      "rank_now": 18,
+      "rank_now": 24,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -152,10 +164,10 @@
       "rank": 3
     },
     {
-      "name": "HNPeek",
-      "url": "https://www.producthunt.com/products/hnpeek",
+      "name": "Starship Tracker",
+      "url": "https://www.producthunt.com/products/starship-tracker",
       "source": "product_hunt",
-      "rank_now": 19,
+      "rank_now": 26,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
@@ -164,64 +176,16 @@
       "rank": 4
     },
     {
-      "name": "edie",
-      "url": "https://www.producthunt.com/products/edie",
+      "name": "Perplexity Search API",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
       "source": "product_hunt",
-      "rank_now": 20,
+      "rank_now": 27,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
       "signal_note": "新进榜",
       "new_entry": true,
       "rank": 5
-    },
-    {
-      "name": "Cherrypick",
-      "url": "https://www.producthunt.com/products/cherrypick-2",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "rank_prev": null,
-      "rank_delta": null,
-      "growth_score": null,
-      "signal_note": "新进榜",
-      "new_entry": true,
-      "rank": 6
-    },
-    {
-      "name": "SpareScope",
-      "url": "https://www.producthunt.com/products/sparescope",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "rank_prev": null,
-      "rank_delta": null,
-      "growth_score": null,
-      "signal_note": "新进榜",
-      "new_entry": true,
-      "rank": 7
-    },
-    {
-      "name": "Speechless",
-      "url": "https://www.producthunt.com/products/speechless-2",
-      "source": "product_hunt",
-      "rank_now": 25,
-      "rank_prev": null,
-      "rank_delta": null,
-      "growth_score": null,
-      "signal_note": "新进榜",
-      "new_entry": true,
-      "rank": 8
-    },
-    {
-      "name": "Things MCP",
-      "url": "https://www.producthunt.com/products/things",
-      "source": "product_hunt",
-      "rank_now": 26,
-      "rank_prev": null,
-      "rank_delta": null,
-      "growth_score": null,
-      "signal_note": "新进榜",
-      "new_entry": true,
-      "rank": 9
     },
     {
       "name": "Pulse Browser",
@@ -233,7 +197,19 @@
       "growth_score": null,
       "signal_note": "新进榜",
       "new_entry": true,
-      "rank": 10
+      "rank": 6
+    },
+    {
+      "name": "edie",
+      "url": "https://www.producthunt.com/products/edie",
+      "source": "product_hunt",
+      "rank_now": 30,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 7
     }
   ],
   "skipped": null
