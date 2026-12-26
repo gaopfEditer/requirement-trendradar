@@ -1,215 +1,215 @@
 {
-  "updated_at": "2026-12-26 13:03:50 UTC+08:00",
+  "updated_at": "2026-12-26 22:45:38 UTC+08:00",
   "date_stamp": "20261226",
-  "run_id": "20261226-130350-1839b180",
+  "run_id": "20261226-224537-c06878fb",
   "items": [
     {
-      "name": "Diffkind",
-      "url": "https://www.producthunt.com/products/diffkind",
+      "name": "GPT-6.2 Cyber",
+      "url": "https://www.producthunt.com/products/openai",
       "source": "product_hunt",
       "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "HeyMint",
-      "url": "https://www.producthunt.com/products/hey-mint",
+      "name": "Google Flow Agent",
+      "url": "https://www.producthunt.com/products/google-flow",
       "source": "product_hunt",
       "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "Fixa 2.0",
-      "url": "https://www.producthunt.com/products/fixa-dev",
+      "name": "Second Brain for AI 4.2",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
       "source": "product_hunt",
       "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "Vercel Drives",
-      "url": "https://www.producthunt.com/products/vercel",
+      "name": "Figma for ChatGPT",
+      "url": "https://www.producthunt.com/products/figma",
       "source": "product_hunt",
       "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "Comilla",
-      "url": "https://www.producthunt.com/products/comilla",
+      "name": "Google Stitch Skills",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
       "source": "product_hunt",
       "rank_now": 5,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "Apps in ElevenCreative",
-      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "name": "SolidCraft",
+      "url": "https://www.producthunt.com/products/solidcraft",
       "source": "product_hunt",
       "rank_now": 6,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
+    },
+    {
+      "name": "Vercel Racing Club",
+      "url": "https://www.producthunt.com/products/vercel",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "category_tags": [],
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
+    },
+    {
+      "name": "ThinkRail",
+      "url": "https://www.producthunt.com/products/thinkrail",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "category_tags": [],
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
+    },
+    {
+      "name": "Loglane",
+      "url": "https://www.producthunt.com/products/polylane",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "category_tags": [],
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
       "name": "LangChain raven-1",
       "url": "https://www.producthunt.com/products/langchain",
       "source": "product_hunt",
-      "rank_now": 7,
-      "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
-    },
-    {
-      "name": "Neutrino-2",
-      "url": "https://www.producthunt.com/products/neutrino-2",
-      "source": "product_hunt",
-      "rank_now": 8,
-      "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
-    },
-    {
-      "name": "Creature Lab",
-      "url": "https://www.producthunt.com/products/creature-lab",
-      "source": "product_hunt",
-      "rank_now": 9,
-      "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
-    },
-    {
-      "name": "Pushary for Partners",
-      "url": "https://www.producthunt.com/products/pushary",
-      "source": "product_hunt",
       "rank_now": 10,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
-    },
-    {
-      "name": "Key Weave",
-      "url": "https://www.producthunt.com/products/key-weave",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
-    },
-    {
-      "name": "Sound Generation in ChatGPT and Codex",
-      "url": "https://www.producthunt.com/products/chatgpt",
-      "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
-    },
-    {
-      "name": "Bun 1.5",
-      "url": "https://www.producthunt.com/products/bun-4",
-      "source": "product_hunt",
-      "rank_now": 13,
-      "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
-    },
-    {
-      "name": "Hunted Space 3",
-      "url": "https://www.producthunt.com/products/hunted-space",
-      "source": "product_hunt",
-      "rank_now": 14,
-      "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
       "name": "Airgen",
       "url": "https://www.producthunt.com/products/airgen",
       "source": "product_hunt",
-      "rank_now": 15,
+      "rank_now": 11,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "Railway Express",
-      "url": "https://www.producthunt.com/products/railway-2",
+      "name": "Pushary for Partners",
+      "url": "https://www.producthunt.com/products/pushary",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
+    },
+    {
+      "name": "Apps in ElevenCreative",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "source": "product_hunt",
+      "rank_now": 13,
+      "category_tags": [],
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
+    },
+    {
+      "name": "Bun 1.5",
+      "url": "https://www.producthunt.com/products/bun-4",
+      "source": "product_hunt",
+      "rank_now": 14,
+      "category_tags": [],
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
+    },
+    {
+      "name": "Neutrino-2",
+      "url": "https://www.producthunt.com/products/neutrino-2",
+      "source": "product_hunt",
+      "rank_now": 15,
+      "category_tags": [],
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
+    },
+    {
+      "name": "Creature Lab",
+      "url": "https://www.producthunt.com/products/creature-lab",
       "source": "product_hunt",
       "rank_now": 16,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "Clips Collect",
-      "url": "https://www.producthunt.com/products/clips-collect",
+      "name": "Comilla",
+      "url": "https://www.producthunt.com/products/comilla",
       "source": "product_hunt",
       "rank_now": 17,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "PlainReq",
-      "url": "https://www.producthunt.com/products/plainreq",
+      "name": "HeyMint",
+      "url": "https://www.producthunt.com/products/hey-mint",
       "source": "product_hunt",
       "rank_now": 18,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "Fastdive",
-      "url": "https://www.producthunt.com/products/fastdive",
+      "name": "Hunted Space 3",
+      "url": "https://www.producthunt.com/products/hunted-space",
       "source": "product_hunt",
       "rank_now": 19,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "Roblox Build",
-      "url": "https://www.producthunt.com/products/roblox",
+      "name": "Fixa 2.0",
+      "url": "https://www.producthunt.com/products/fixa-dev",
       "source": "product_hunt",
       "rank_now": 20,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "OpenSurgery",
-      "url": "https://www.producthunt.com/products/opensurgery",
+      "name": "Vercel Drives",
+      "url": "https://www.producthunt.com/products/vercel",
       "source": "product_hunt",
       "rank_now": 21,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "n8n Werk",
-      "url": "https://www.producthunt.com/products/n8n-io",
+      "name": "Key Weave",
+      "url": "https://www.producthunt.com/products/key-weave",
       "source": "product_hunt",
       "rank_now": 22,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
+    },
+    {
+      "name": "Sound Generation in ChatGPT and Codex",
+      "url": "https://www.producthunt.com/products/chatgpt",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
+    },
+    {
+      "name": "Diffkind",
+      "url": "https://www.producthunt.com/products/diffkind",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
       "name": "Flights by The Weather Channel",
       "url": "https://www.producthunt.com/products/the-weather-channel",
       "source": "product_hunt",
-      "rank_now": 23,
-      "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
-    },
-    {
-      "name": "Prismfold",
-      "url": "https://www.producthunt.com/products/prismfold",
-      "source": "product_hunt",
-      "rank_now": 24,
-      "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
-    },
-    {
-      "name": "Skylight",
-      "url": "https://www.producthunt.com/products/skylight-5",
-      "source": "product_hunt",
       "rank_now": 25,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "21st",
-      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "name": "PlainReq",
+      "url": "https://www.producthunt.com/products/plainreq",
       "source": "product_hunt",
       "rank_now": 26,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
       "name": "Stream My Drone",
@@ -217,31 +217,31 @@
       "source": "product_hunt",
       "rank_now": 27,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "git.gp",
-      "url": "https://www.producthunt.com/products/git-gp",
+      "name": "Prismfold",
+      "url": "https://www.producthunt.com/products/prismfold",
       "source": "product_hunt",
       "rank_now": 28,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "ChatGPT Dot for Meetings",
-      "url": "https://www.producthunt.com/products/chatgpt",
+      "name": "Clips Collect",
+      "url": "https://www.producthunt.com/products/clips-collect",
       "source": "product_hunt",
       "rank_now": 29,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
-      "name": "Statefold",
-      "url": "https://www.producthunt.com/products/statefold-2",
+      "name": "OpenSurgery",
+      "url": "https://www.producthunt.com/products/opensurgery",
       "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-26 13:03:50 UTC+08:00"
+      "fetched_at": "2026-12-26 22:45:38 UTC+08:00"
     }
   ],
   "errors": []
