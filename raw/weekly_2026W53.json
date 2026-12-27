@@ -1,0 +1,156 @@
+{
+  "week": "2026-W53",
+  "generated_at": "2026-12-28T04:28:54+08:00",
+  "source": "computed",
+  "timezone_label": "香港",
+  "keywords_top": [],
+  "apps_top": [
+    {
+      "name": "ThinkRail",
+      "url": "https://www.producthunt.com/products/thinkrail",
+      "source": "product_hunt",
+      "rank_now": 13,
+      "rank_prev": 21,
+      "rank_delta": -8,
+      "growth_score": 8,
+      "signal_note": "排名上升 8 位",
+      "new_entry": false,
+      "rank": 1
+    },
+    {
+      "name": "T3 Code v0.1.18",
+      "url": "https://www.producthunt.com/products/t3-code",
+      "source": "product_hunt",
+      "rank_now": 1,
+      "rank_prev": 7,
+      "rank_delta": -6,
+      "growth_score": 6,
+      "signal_note": "排名上升 6 位",
+      "new_entry": false,
+      "rank": 2
+    },
+    {
+      "name": "Blood Browser",
+      "url": "https://www.producthunt.com/products/blood-browser",
+      "source": "product_hunt",
+      "rank_now": 4,
+      "rank_prev": 10,
+      "rank_delta": -6,
+      "growth_score": 6,
+      "signal_note": "排名上升 6 位",
+      "new_entry": false,
+      "rank": 3
+    },
+    {
+      "name": "GPT-6.2 Cyber",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "product_hunt",
+      "rank_now": 15,
+      "rank_prev": 20,
+      "rank_delta": -5,
+      "growth_score": 5,
+      "signal_note": "排名上升 5 位",
+      "new_entry": false,
+      "rank": 4
+    },
+    {
+      "name": "Comilla",
+      "url": "https://www.producthunt.com/products/comilla",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "rank_prev": 27,
+      "rank_delta": -4,
+      "growth_score": 4,
+      "signal_note": "排名上升 4 位",
+      "new_entry": false,
+      "rank": 5
+    },
+    {
+      "name": "Apps in ElevenCreative",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "rank_prev": 28,
+      "rank_delta": -4,
+      "growth_score": 4,
+      "signal_note": "排名上升 4 位",
+      "new_entry": false,
+      "rank": 6
+    },
+    {
+      "name": "Tower of HN",
+      "url": "https://www.producthunt.com/products/tower-of-hn",
+      "source": "product_hunt",
+      "rank_now": 3,
+      "rank_prev": 5,
+      "rank_delta": -2,
+      "growth_score": 2,
+      "signal_note": "排名上升 2 位",
+      "new_entry": false,
+      "rank": 7
+    },
+    {
+      "name": "Vercel Racing Club",
+      "url": "https://www.producthunt.com/products/vercel",
+      "source": "product_hunt",
+      "rank_now": 16,
+      "rank_prev": 18,
+      "rank_delta": -2,
+      "growth_score": 2,
+      "signal_note": "排名上升 2 位",
+      "new_entry": false,
+      "rank": 8
+    },
+    {
+      "name": "Canva Dream Lab",
+      "url": "https://www.producthunt.com/products/canva",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "rank_prev": 8,
+      "rank_delta": -1,
+      "growth_score": 1,
+      "signal_note": "排名上升 1 位",
+      "new_entry": false,
+      "rank": 9
+    }
+  ],
+  "new_entries": [
+    {
+      "name": "Airgen",
+      "url": "https://www.producthunt.com/products/airgen",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 1
+    },
+    {
+      "name": "Hunted Space 3",
+      "url": "https://www.producthunt.com/products/hunted-space",
+      "source": "product_hunt",
+      "rank_now": 27,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 2
+    },
+    {
+      "name": "Key Weave",
+      "url": "https://www.producthunt.com/products/key-weave",
+      "source": "product_hunt",
+      "rank_now": 28,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 3
+    }
+  ],
+  "skipped": null
+}
