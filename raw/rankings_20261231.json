@@ -1,71 +1,71 @@
 {
-  "run_id": "20261231-000126-2fefaacd",
-  "fetched_at": "2026-12-31 00:01:26 UTC+08:00",
+  "run_id": "20261231-055412-29342519",
+  "fetched_at": "2026-12-31 05:54:12 UTC+08:00",
   "source_version": "producthunt-atom-feed-v1",
   "items": [
+    {
+      "name": "Dingbat",
+      "url": "https://www.producthunt.com/products/dingbat",
+      "source": "product_hunt",
+      "rank_now": 1,
+      "category_tags": [],
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
+    },
     {
       "name": "Bloodmotion",
       "url": "https://www.producthunt.com/products/bloodmotion",
       "source": "product_hunt",
-      "rank_now": 1,
-      "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
-    },
-    {
-      "name": "CPM-o Desktop",
-      "url": "https://www.producthunt.com/products/minicpm-4-0",
-      "source": "product_hunt",
       "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
-    },
-    {
-      "name": "Tesser",
-      "url": "https://www.producthunt.com/products/tesser-2",
-      "source": "product_hunt",
-      "rank_now": 3,
-      "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
       "name": "Wislet",
       "url": "https://www.producthunt.com/products/wislet",
       "source": "product_hunt",
-      "rank_now": 4,
+      "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
-      "name": "workflou",
-      "url": "https://www.producthunt.com/products/workflou",
+      "name": "Tesser",
+      "url": "https://www.producthunt.com/products/tesser-2",
       "source": "product_hunt",
-      "rank_now": 5,
+      "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
       "name": "Left on README",
       "url": "https://www.producthunt.com/products/left-on-readme",
       "source": "product_hunt",
-      "rank_now": 6,
+      "rank_now": 5,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
-      "name": "Remote for Aware Sessions",
-      "url": "https://www.producthunt.com/products/aware-10",
+      "name": "TapeREC - Cassette Memo",
+      "url": "https://www.producthunt.com/products/taperec-cassette-memo",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "category_tags": [],
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
+    },
+    {
+      "name": "AI USB Hub",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
       "source": "product_hunt",
       "rank_now": 7,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
-      "name": "Dingbat",
-      "url": "https://www.producthunt.com/products/dingbat",
+      "name": "Magic Middle Click",
+      "url": "https://www.producthunt.com/products/magic-middle-click",
       "source": "product_hunt",
       "rank_now": 8,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
       "name": "Outpost",
@@ -73,175 +73,175 @@
       "source": "product_hunt",
       "rank_now": 9,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
-    },
-    {
-      "name": "Ideogram Canvas",
-      "url": "https://www.producthunt.com/products/ideogram",
-      "source": "product_hunt",
-      "rank_now": 10,
-      "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
-    },
-    {
-      "name": "Anvil",
-      "url": "https://www.producthunt.com/products/anvil-9",
-      "source": "product_hunt",
-      "rank_now": 11,
-      "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
-    },
-    {
-      "name": "Fumadocs Factory",
-      "url": "https://www.producthunt.com/products/fumadocs",
-      "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
-    },
-    {
-      "name": "GitHub Copilot Automations for JetBrains",
-      "url": "https://www.producthunt.com/products/github-copilot",
-      "source": "product_hunt",
-      "rank_now": 13,
-      "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
-    },
-    {
-      "name": "Magic Middle Click",
-      "url": "https://www.producthunt.com/products/magic-middle-click",
-      "source": "product_hunt",
-      "rank_now": 14,
-      "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
-    },
-    {
-      "name": "AI USB Hub",
-      "url": "https://www.producthunt.com/products/ai-usb-hub",
-      "source": "product_hunt",
-      "rank_now": 15,
-      "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
       "name": "Tencent Hy Hypa",
       "url": "https://www.producthunt.com/products/hunyuan-a13b",
       "source": "product_hunt",
-      "rank_now": 16,
+      "rank_now": 10,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
+    },
+    {
+      "name": "CPM-o Desktop",
+      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "source": "product_hunt",
+      "rank_now": 11,
+      "category_tags": [],
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
+    },
+    {
+      "name": "workflou",
+      "url": "https://www.producthunt.com/products/workflou",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
       "name": "YapShelf",
       "url": "https://www.producthunt.com/products/yapshelf",
       "source": "product_hunt",
+      "rank_now": 13,
+      "category_tags": [],
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
+    },
+    {
+      "name": "Fumadocs Factory",
+      "url": "https://www.producthunt.com/products/fumadocs",
+      "source": "product_hunt",
+      "rank_now": 14,
+      "category_tags": [],
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
+    },
+    {
+      "name": "GitHub Copilot Automations for JetBrains",
+      "url": "https://www.producthunt.com/products/github-copilot",
+      "source": "product_hunt",
+      "rank_now": 15,
+      "category_tags": [],
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
+    },
+    {
+      "name": "Ideogram Canvas",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "source": "product_hunt",
+      "rank_now": 16,
+      "category_tags": [],
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
+    },
+    {
+      "name": "Anvil",
+      "url": "https://www.producthunt.com/products/anvil-9",
+      "source": "product_hunt",
       "rank_now": 17,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
+    },
+    {
+      "name": "Remote for Aware Sessions",
+      "url": "https://www.producthunt.com/products/aware-10",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "category_tags": [],
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
       "name": "git-jukebox",
       "url": "https://www.producthunt.com/products/git-jukebox",
       "source": "product_hunt",
-      "rank_now": 18,
-      "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
-    },
-    {
-      "name": "TapeREC - Cassette Memo",
-      "url": "https://www.producthunt.com/products/taperec-cassette-memo",
-      "source": "product_hunt",
       "rank_now": 19,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
-      "name": "Rimlet",
-      "url": "https://www.producthunt.com/products/rimlet",
+      "name": "Jife for Google TV",
+      "url": "https://www.producthunt.com/products/jife",
       "source": "product_hunt",
       "rank_now": 20,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
-      "name": "Latte",
-      "url": "https://www.producthunt.com/products/latte",
+      "name": "Nuko",
+      "url": "https://www.producthunt.com/products/nuko",
       "source": "product_hunt",
       "rank_now": 21,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
-      "name": "Ask by AllthingsPM",
-      "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+      "name": "Geulsoe",
+      "url": "https://www.producthunt.com/products/geulsoe",
       "source": "product_hunt",
       "rank_now": 22,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
-    },
-    {
-      "name": "Claude Saved Logins",
-      "url": "https://www.producthunt.com/products/claude",
-      "source": "product_hunt",
-      "rank_now": 23,
-      "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
       "name": "SwapCap",
       "url": "https://www.producthunt.com/products/swapcap",
       "source": "product_hunt",
-      "rank_now": 24,
+      "rank_now": 23,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
-      "name": "Andromedus",
-      "url": "https://www.producthunt.com/products/andromedus",
+      "name": "Trinkets",
+      "url": "https://www.producthunt.com/products/trinkets",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
+    },
+    {
+      "name": "MiniArtisan",
+      "url": "https://www.producthunt.com/products/miniartisan",
       "source": "product_hunt",
       "rank_now": 25,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
-      "name": "Neuralis",
-      "url": "https://www.producthunt.com/products/neuralis",
+      "name": "ClipStyles",
+      "url": "https://www.producthunt.com/products/clipstyles",
       "source": "product_hunt",
       "rank_now": 26,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
-      "name": "Stint Browser",
-      "url": "https://www.producthunt.com/products/stint",
+      "name": "Vessel",
+      "url": "https://www.producthunt.com/products/vessel-10",
       "source": "product_hunt",
       "rank_now": 27,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
-      "name": "Dinghy Chat",
-      "url": "https://www.producthunt.com/products/dinghy-2",
+      "name": "Claude Saved Logins",
+      "url": "https://www.producthunt.com/products/claude",
       "source": "product_hunt",
       "rank_now": 28,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
-      "name": "Poolside Desktop Assistant",
-      "url": "https://www.producthunt.com/products/poolside",
+      "name": "Wee Woo",
+      "url": "https://www.producthunt.com/products/wee-woo",
       "source": "product_hunt",
       "rank_now": 29,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
-      "name": "Cloudy",
-      "url": "https://www.producthunt.com/products/cloudy-7",
+      "name": "Perplexity Guardian 1 Decider",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
       "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2026-12-31 00:01:26 UTC+08:00"
+      "fetched_at": "2026-12-31 05:54:12 UTC+08:00"
     }
   ],
   "errors": []

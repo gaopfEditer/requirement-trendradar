@@ -1,85 +1,144 @@
 {
   "week": "2026-W53",
-  "generated_at": "2026-12-31T00:02:24+08:00",
-  "source": "fixture",
+  "generated_at": "2026-12-31T05:55:11+08:00",
+  "source": "computed",
   "timezone_label": "香港",
-  "keywords_top": [
-    {
-      "rank": 1,
-      "keyword": "make.com alternative",
-      "geo": "US",
-      "track": "自动化平台",
-      "interest_now": 28,
-      "interest_prev": 15,
-      "delta": 13,
-      "growth_score": 13,
-      "pay_intent_score": 3,
-      "slope_90d": "上升"
-    },
-    {
-      "rank": 2,
-      "keyword": "lovable",
-      "geo": "US",
-      "track": "AI 建站",
-      "interest_now": 68,
-      "interest_prev": 58,
-      "delta": 10,
-      "growth_score": 10,
-      "pay_intent_score": 2,
-      "slope_90d": "上升"
-    },
-    {
-      "rank": 3,
-      "keyword": "ai app audit",
-      "geo": "US",
-      "track": "AI 工具",
-      "interest_now": 42,
-      "interest_prev": 35,
-      "delta": 7,
-      "growth_score": 7,
-      "pay_intent_score": 3,
-      "slope_90d": "上升"
-    }
-  ],
+  "keywords_top": [],
   "apps_top": [
     {
-      "rank": 1,
-      "name": "Lovable",
-      "url": "https://www.producthunt.com/products/lovable",
+      "name": "Geulsoe",
+      "url": "https://www.producthunt.com/products/geulsoe",
       "source": "product_hunt",
-      "rank_now": 3,
-      "rank_prev": 12,
-      "rank_delta": -9,
-      "growth_score": 9,
-      "signal_note": "排名上升 9 位",
-      "new_entry": false
-    },
-    {
-      "rank": 2,
-      "name": "n8n",
-      "url": "https://www.producthunt.com/products/n8n",
-      "source": "product_hunt",
-      "rank_now": 8,
-      "rank_prev": 14,
-      "rank_delta": -6,
-      "growth_score": 6,
-      "signal_note": "排名上升 6 位",
-      "new_entry": false
+      "rank_now": 22,
+      "rank_prev": 25,
+      "rank_delta": -3,
+      "growth_score": 3,
+      "signal_note": "排名上升 3 位",
+      "new_entry": false,
+      "rank": 1
     }
   ],
   "new_entries": [
     {
-      "rank": 1,
-      "name": "SuperLocalMemory",
-      "url": "https://www.producthunt.com/products/superlocalmemory-v2",
+      "name": "Dingbat",
+      "url": "https://www.producthunt.com/products/dingbat",
       "source": "product_hunt",
       "rank_now": 1,
       "rank_prev": null,
       "rank_delta": null,
       "growth_score": null,
       "signal_note": "新进榜",
-      "new_entry": true
+      "new_entry": true,
+      "rank": 1
+    },
+    {
+      "name": "Bloodmotion",
+      "url": "https://www.producthunt.com/products/bloodmotion",
+      "source": "product_hunt",
+      "rank_now": 2,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 2
+    },
+    {
+      "name": "Wislet",
+      "url": "https://www.producthunt.com/products/wislet",
+      "source": "product_hunt",
+      "rank_now": 3,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 3
+    },
+    {
+      "name": "Tesser",
+      "url": "https://www.producthunt.com/products/tesser-2",
+      "source": "product_hunt",
+      "rank_now": 4,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 4
+    },
+    {
+      "name": "Left on README",
+      "url": "https://www.producthunt.com/products/left-on-readme",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 5
+    },
+    {
+      "name": "TapeREC - Cassette Memo",
+      "url": "https://www.producthunt.com/products/taperec-cassette-memo",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 6
+    },
+    {
+      "name": "AI USB Hub",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 7
+    },
+    {
+      "name": "Magic Middle Click",
+      "url": "https://www.producthunt.com/products/magic-middle-click",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 8
+    },
+    {
+      "name": "Outpost",
+      "url": "https://www.producthunt.com/products/outpost-7",
+      "source": "product_hunt",
+      "rank_now": 9,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 9
+    },
+    {
+      "name": "Tencent Hy Hypa",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "source": "product_hunt",
+      "rank_now": 10,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 10
     }
   ],
-  "skipped": "insufficient_history"
+  "skipped": null
 }
