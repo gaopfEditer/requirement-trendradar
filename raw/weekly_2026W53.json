@@ -1,16 +1,16 @@
 {
   "week": "2026-W53",
-  "generated_at": "2027-01-01T00:05:51+08:00",
+  "generated_at": "2027-01-01T09:16:59+08:00",
   "source": "computed",
   "timezone_label": "香港",
   "keywords_top": [],
   "apps_top": [
     {
-      "name": "Bloodmotion",
-      "url": "https://www.producthunt.com/products/bloodmotion",
+      "name": "Dingbat",
+      "url": "https://www.producthunt.com/products/dingbat",
       "source": "product_hunt",
-      "rank_now": 10,
-      "rank_prev": 19,
+      "rank_now": 9,
+      "rank_prev": 18,
       "rank_delta": -9,
       "growth_score": 9,
       "signal_note": "排名上升 9 位",
@@ -18,14 +18,14 @@
       "rank": 1
     },
     {
-      "name": "Wislet",
-      "url": "https://www.producthunt.com/products/wislet",
+      "name": "Fumadocs Factory",
+      "url": "https://www.producthunt.com/products/fumadocs",
       "source": "product_hunt",
-      "rank_now": 9,
-      "rank_prev": 17,
-      "rank_delta": -8,
-      "growth_score": 8,
-      "signal_note": "排名上升 8 位",
+      "rank_now": 10,
+      "rank_prev": 14,
+      "rank_delta": -4,
+      "growth_score": 4,
+      "signal_note": "排名上升 4 位",
       "new_entry": false,
       "rank": 2
     },
@@ -40,12 +40,24 @@
       "signal_note": "排名上升 1 位",
       "new_entry": false,
       "rank": 3
+    },
+    {
+      "name": "Bloodmotion",
+      "url": "https://www.producthunt.com/products/bloodmotion",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "rank_prev": 19,
+      "rank_delta": -1,
+      "growth_score": 1,
+      "signal_note": "排名上升 1 位",
+      "new_entry": false,
+      "rank": 4
     }
   ],
   "new_entries": [
     {
-      "name": "Firecrawl People Search",
-      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "name": "blood-dav",
+      "url": "https://www.producthunt.com/products/blood-dav",
       "source": "product_hunt",
       "rank_now": 1,
       "rank_prev": null,
@@ -56,8 +68,8 @@
       "rank": 1
     },
     {
-      "name": "Stem Fission by Meta",
-      "url": "https://www.producthunt.com/products/meta",
+      "name": "0security",
+      "url": "https://www.producthunt.com/products/0security",
       "source": "product_hunt",
       "rank_now": 2,
       "rank_prev": null,
@@ -68,8 +80,8 @@
       "rank": 2
     },
     {
-      "name": "blood-dav",
-      "url": "https://www.producthunt.com/products/blood-dav",
+      "name": "Unsloth Creative Studio",
+      "url": "https://www.producthunt.com/products/unsloth",
       "source": "product_hunt",
       "rank_now": 3,
       "rank_prev": null,
@@ -80,8 +92,8 @@
       "rank": 3
     },
     {
-      "name": "ActionMeshV2 by Meta",
-      "url": "https://www.producthunt.com/products/meta",
+      "name": "Murror: Practice Care",
+      "url": "https://www.producthunt.com/products/murror",
       "source": "product_hunt",
       "rank_now": 4,
       "rank_prev": null,
@@ -92,8 +104,8 @@
       "rank": 4
     },
     {
-      "name": "Murror: Practice Care",
-      "url": "https://www.producthunt.com/products/murror",
+      "name": "Stem Fission by Meta",
+      "url": "https://www.producthunt.com/products/meta",
       "source": "product_hunt",
       "rank_now": 5,
       "rank_prev": null,
@@ -104,8 +116,8 @@
       "rank": 5
     },
     {
-      "name": "0security",
-      "url": "https://www.producthunt.com/products/0security",
+      "name": "Firecrawl People Search",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
       "source": "product_hunt",
       "rank_now": 6,
       "rank_prev": null,
@@ -116,8 +128,8 @@
       "rank": 6
     },
     {
-      "name": "Notion Custom Blocks",
-      "url": "https://www.producthunt.com/products/notion",
+      "name": "ActionMeshV2 by Meta",
+      "url": "https://www.producthunt.com/products/meta",
       "source": "product_hunt",
       "rank_now": 7,
       "rank_prev": null,
@@ -128,8 +140,8 @@
       "rank": 7
     },
     {
-      "name": "Unsloth Creative Studio",
-      "url": "https://www.producthunt.com/products/unsloth",
+      "name": "Notion Custom Blocks",
+      "url": "https://www.producthunt.com/products/notion",
       "source": "product_hunt",
       "rank_now": 8,
       "rank_prev": null,
@@ -138,6 +150,30 @@
       "signal_note": "新进榜",
       "new_entry": true,
       "rank": 8
+    },
+    {
+      "name": "Invofox Field Provenance",
+      "url": "https://www.producthunt.com/products/invofox",
+      "source": "product_hunt",
+      "rank_now": 29,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 9
+    },
+    {
+      "name": "Geulsoe",
+      "url": "https://www.producthunt.com/products/geulsoe",
+      "source": "product_hunt",
+      "rank_now": 30,
+      "rank_prev": null,
+      "rank_delta": null,
+      "growth_score": null,
+      "signal_note": "新进榜",
+      "new_entry": true,
+      "rank": 10
     }
   ],
   "skipped": null

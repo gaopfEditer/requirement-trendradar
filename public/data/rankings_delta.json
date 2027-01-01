@@ -1,57 +1,13 @@
 {
-  "updated_at": "2027-01-01 00:04:53 UTC+08:00",
+  "updated_at": "2027-01-01 09:16:02 UTC+08:00",
   "items": [
-    {
-      "name": "Firecrawl People Search",
-      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
-      "source": "product_hunt",
-      "rank_now": 1,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "Stem Fission by Meta",
-      "url": "https://www.producthunt.com/products/meta",
-      "source": "product_hunt",
-      "rank_now": 2,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
     {
       "name": "blood-dav",
       "url": "https://www.producthunt.com/products/blood-dav",
       "source": "product_hunt",
-      "rank_now": 3,
+      "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "ActionMeshV2 by Meta",
-      "url": "https://www.producthunt.com/products/meta",
-      "source": "product_hunt",
-      "rank_now": 4,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "Murror: Practice Care",
-      "url": "https://www.producthunt.com/products/murror",
-      "source": "product_hunt",
-      "rank_now": 5,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
       "rank_prev": null,
       "rank_delta": null,
       "signal_note": "新进榜"
@@ -60,20 +16,9 @@
       "name": "0security",
       "url": "https://www.producthunt.com/products/0security",
       "source": "product_hunt",
-      "rank_now": 6,
+      "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": null,
-      "rank_delta": null,
-      "signal_note": "新进榜"
-    },
-    {
-      "name": "Notion Custom Blocks",
-      "url": "https://www.producthunt.com/products/notion",
-      "source": "product_hunt",
-      "rank_now": 7,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
       "rank_prev": null,
       "rank_delta": null,
       "signal_note": "新进榜"
@@ -82,34 +27,89 @@
       "name": "Unsloth Creative Studio",
       "url": "https://www.producthunt.com/products/unsloth",
       "source": "product_hunt",
-      "rank_now": 8,
+      "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
       "rank_prev": null,
       "rank_delta": null,
       "signal_note": "新进榜"
     },
     {
-      "name": "Wislet",
-      "url": "https://www.producthunt.com/products/wislet",
+      "name": "Murror: Practice Care",
+      "url": "https://www.producthunt.com/products/murror",
+      "source": "product_hunt",
+      "rank_now": 4,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "Stem Fission by Meta",
+      "url": "https://www.producthunt.com/products/meta",
+      "source": "product_hunt",
+      "rank_now": 5,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "Firecrawl People Search",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "source": "product_hunt",
+      "rank_now": 6,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "ActionMeshV2 by Meta",
+      "url": "https://www.producthunt.com/products/meta",
+      "source": "product_hunt",
+      "rank_now": 7,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "Notion Custom Blocks",
+      "url": "https://www.producthunt.com/products/notion",
+      "source": "product_hunt",
+      "rank_now": 8,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
+    },
+    {
+      "name": "Dingbat",
+      "url": "https://www.producthunt.com/products/dingbat",
       "source": "product_hunt",
       "rank_now": 9,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 17,
-      "rank_delta": -8,
-      "signal_note": "排名上升 8 位"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 18,
+      "rank_delta": -9,
+      "signal_note": "排名上升 9 位"
     },
     {
-      "name": "Bloodmotion",
-      "url": "https://www.producthunt.com/products/bloodmotion",
+      "name": "Fumadocs Factory",
+      "url": "https://www.producthunt.com/products/fumadocs",
       "source": "product_hunt",
       "rank_now": 10,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 19,
-      "rank_delta": -9,
-      "signal_note": "排名上升 9 位"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 14,
+      "rank_delta": -4,
+      "signal_note": "排名上升 4 位"
     },
     {
       "name": "Magic Middle Click",
@@ -117,219 +117,219 @@
       "source": "product_hunt",
       "rank_now": 11,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
       "rank_prev": 12,
       "rank_delta": -1,
       "signal_note": "排名上升 1 位"
     },
     {
-      "name": "Anvil",
-      "url": "https://www.producthunt.com/products/anvil-9",
+      "name": "Left on README",
+      "url": "https://www.producthunt.com/products/left-on-readme",
       "source": "product_hunt",
       "rank_now": 12,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 1,
-      "rank_delta": 11,
-      "signal_note": "排名下降 11 位"
-    },
-    {
-      "name": "Remote for Aware Sessions",
-      "url": "https://www.producthunt.com/products/aware-10",
-      "source": "product_hunt",
-      "rank_now": 13,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 2,
-      "rank_delta": 11,
-      "signal_note": "排名下降 11 位"
-    },
-    {
-      "name": "Tesser",
-      "url": "https://www.producthunt.com/products/tesser-2",
-      "source": "product_hunt",
-      "rank_now": 14,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 5,
-      "rank_delta": 9,
-      "signal_note": "排名下降 9 位"
-    },
-    {
-      "name": "AI USB Hub",
-      "url": "https://www.producthunt.com/products/ai-usb-hub",
-      "source": "product_hunt",
-      "rank_now": 15,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 9,
-      "rank_delta": 6,
-      "signal_note": "排名下降 6 位"
-    },
-    {
-      "name": "GitHub Copilot Automations for JetBrains",
-      "url": "https://www.producthunt.com/products/github-copilot",
-      "source": "product_hunt",
-      "rank_now": 16,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 7,
-      "rank_delta": 9,
-      "signal_note": "排名下降 9 位"
-    },
-    {
-      "name": "Tencent Hy Hypa",
-      "url": "https://www.producthunt.com/products/hunyuan-a13b",
-      "source": "product_hunt",
-      "rank_now": 17,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 13,
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 8,
       "rank_delta": 4,
       "signal_note": "排名下降 4 位"
     },
     {
-      "name": "Left on README",
-      "url": "https://www.producthunt.com/products/left-on-readme",
+      "name": "Anvil",
+      "url": "https://www.producthunt.com/products/anvil-9",
       "source": "product_hunt",
-      "rank_now": 18,
+      "rank_now": 13,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 8,
-      "rank_delta": 10,
-      "signal_note": "排名下降 10 位"
-    },
-    {
-      "name": "git-jukebox",
-      "url": "https://www.producthunt.com/products/git-jukebox",
-      "source": "product_hunt",
-      "rank_now": 19,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 10,
-      "rank_delta": 9,
-      "signal_note": "排名下降 9 位"
-    },
-    {
-      "name": "Dingbat",
-      "url": "https://www.producthunt.com/products/dingbat",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 18,
-      "rank_delta": 2,
-      "signal_note": "排名下降 2 位"
-    },
-    {
-      "name": "Fumadocs Factory",
-      "url": "https://www.producthunt.com/products/fumadocs",
-      "source": "product_hunt",
-      "rank_now": 21,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 14,
-      "rank_delta": 7,
-      "signal_note": "排名下降 7 位"
-    },
-    {
-      "name": "Outpost",
-      "url": "https://www.producthunt.com/products/outpost-7",
-      "source": "product_hunt",
-      "rank_now": 22,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 6,
-      "rank_delta": 16,
-      "signal_note": "排名下降 16 位"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 1,
+      "rank_delta": 12,
+      "signal_note": "排名下降 12 位"
     },
     {
       "name": "TapeREC - Cassette Memo",
       "url": "https://www.producthunt.com/products/taperec-cassette-memo",
       "source": "product_hunt",
-      "rank_now": 23,
+      "rank_now": 14,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
       "rank_prev": 3,
-      "rank_delta": 20,
-      "signal_note": "排名下降 20 位"
-    },
-    {
-      "name": "Ideogram Canvas",
-      "url": "https://www.producthunt.com/products/ideogram",
-      "source": "product_hunt",
-      "rank_now": 24,
-      "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 4,
-      "rank_delta": 20,
-      "signal_note": "排名下降 20 位"
+      "rank_delta": 11,
+      "signal_note": "排名下降 11 位"
     },
     {
       "name": "workflou",
       "url": "https://www.producthunt.com/products/workflou",
       "source": "product_hunt",
-      "rank_now": 25,
+      "rank_now": 15,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
       "rank_prev": 15,
-      "rank_delta": 10,
-      "signal_note": "排名下降 10 位"
+      "rank_delta": 0,
+      "signal_note": "持平"
     },
     {
-      "name": "CPM-o Desktop",
-      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "name": "Remote for Aware Sessions",
+      "url": "https://www.producthunt.com/products/aware-10",
       "source": "product_hunt",
-      "rank_now": 26,
+      "rank_now": 16,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 16,
-      "rank_delta": 10,
-      "signal_note": "排名下降 10 位"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 2,
+      "rank_delta": 14,
+      "signal_note": "排名下降 14 位"
+    },
+    {
+      "name": "Wislet",
+      "url": "https://www.producthunt.com/products/wislet",
+      "source": "product_hunt",
+      "rank_now": 17,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 17,
+      "rank_delta": 0,
+      "signal_note": "持平"
+    },
+    {
+      "name": "Bloodmotion",
+      "url": "https://www.producthunt.com/products/bloodmotion",
+      "source": "product_hunt",
+      "rank_now": 18,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 19,
+      "rank_delta": -1,
+      "signal_note": "排名上升 1 位"
+    },
+    {
+      "name": "Outpost",
+      "url": "https://www.producthunt.com/products/outpost-7",
+      "source": "product_hunt",
+      "rank_now": 19,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 6,
+      "rank_delta": 13,
+      "signal_note": "排名下降 13 位"
+    },
+    {
+      "name": "GitHub Copilot Automations for JetBrains",
+      "url": "https://www.producthunt.com/products/github-copilot",
+      "source": "product_hunt",
+      "rank_now": 20,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 7,
+      "rank_delta": 13,
+      "signal_note": "排名下降 13 位"
+    },
+    {
+      "name": "git-jukebox",
+      "url": "https://www.producthunt.com/products/git-jukebox",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 10,
+      "rank_delta": 11,
+      "signal_note": "排名下降 11 位"
     },
     {
       "name": "YapShelf",
       "url": "https://www.producthunt.com/products/yapshelf",
       "source": "product_hunt",
-      "rank_now": 27,
+      "rank_now": 22,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
       "rank_prev": 11,
+      "rank_delta": 11,
+      "signal_note": "排名下降 11 位"
+    },
+    {
+      "name": "CPM-o Desktop",
+      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 16,
+      "rank_delta": 7,
+      "signal_note": "排名下降 7 位"
+    },
+    {
+      "name": "Tesser",
+      "url": "https://www.producthunt.com/products/tesser-2",
+      "source": "product_hunt",
+      "rank_now": 24,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 5,
+      "rank_delta": 19,
+      "signal_note": "排名下降 19 位"
+    },
+    {
+      "name": "AI USB Hub",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "source": "product_hunt",
+      "rank_now": 25,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 9,
       "rank_delta": 16,
       "signal_note": "排名下降 16 位"
     },
     {
-      "name": "Cloudy",
-      "url": "https://www.producthunt.com/products/cloudy-7",
+      "name": "Tencent Hy Hypa",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "source": "product_hunt",
+      "rank_now": 26,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 13,
+      "rank_delta": 13,
+      "signal_note": "排名下降 13 位"
+    },
+    {
+      "name": "Ideogram Canvas",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "source": "product_hunt",
+      "rank_now": 27,
+      "category_tags": [],
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 4,
+      "rank_delta": 23,
+      "signal_note": "排名下降 23 位"
+    },
+    {
+      "name": "Ask by AllthingsPM",
+      "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
       "source": "product_hunt",
       "rank_now": 28,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 25,
-      "rank_delta": 3,
-      "signal_note": "排名下降 3 位"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": 28,
+      "rank_delta": 0,
+      "signal_note": "持平"
     },
     {
-      "name": "Stint Browser",
-      "url": "https://www.producthunt.com/products/stint",
+      "name": "Invofox Field Provenance",
+      "url": "https://www.producthunt.com/products/invofox",
       "source": "product_hunt",
       "rank_now": 29,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 26,
-      "rank_delta": 3,
-      "signal_note": "排名下降 3 位"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
     },
     {
-      "name": "Roque",
-      "url": "https://www.producthunt.com/products/roque",
+      "name": "Geulsoe",
+      "url": "https://www.producthunt.com/products/geulsoe",
       "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
-      "rank_prev": 29,
-      "rank_delta": 1,
-      "signal_note": "排名下降 1 位"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
+      "rank_prev": null,
+      "rank_delta": null,
+      "signal_note": "新进榜"
     },
     {
       "name": "Manual SEO Tool",
@@ -340,7 +340,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
       "rank_prev": 15,
       "rank_delta": 0,
       "signal_note": "持平"
@@ -353,7 +353,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00",
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00",
       "rank_prev": 22,
       "rank_delta": 0,
       "signal_note": "持平"
@@ -367,7 +367,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00"
     },
     {
       "name": "TinyASR by Telegram",
@@ -378,7 +378,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00"
     },
     {
       "name": "Resaved",
@@ -389,7 +389,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00"
     },
     {
       "name": "Perplexity Guardian 1 Decider",
@@ -400,7 +400,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00"
     },
     {
       "name": "Mito Upload Your Existing Labs",
@@ -411,7 +411,29 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00"
+    },
+    {
+      "name": "Cloudy",
+      "url": "",
+      "source": "product_hunt",
+      "rank_now": null,
+      "rank_prev": 25,
+      "rank_delta": null,
+      "category_tags": [],
+      "signal_note": "掉出榜",
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00"
+    },
+    {
+      "name": "Stint Browser",
+      "url": "",
+      "source": "product_hunt",
+      "rank_now": null,
+      "rank_prev": 26,
+      "rank_delta": null,
+      "category_tags": [],
+      "signal_note": "掉出榜",
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00"
     },
     {
       "name": "SwapCap",
@@ -422,18 +444,18 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00"
     },
     {
-      "name": "Ask by AllthingsPM",
+      "name": "Roque",
       "url": "",
       "source": "product_hunt",
       "rank_now": null,
-      "rank_prev": 28,
+      "rank_prev": 29,
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00"
     },
     {
       "name": "Neuralis",
@@ -444,7 +466,7 @@
       "rank_delta": null,
       "category_tags": [],
       "signal_note": "掉出榜",
-      "fetched_at": "2027-01-01 00:04:53 UTC+08:00"
+      "fetched_at": "2027-01-01 09:16:02 UTC+08:00"
     }
   ]
 }
