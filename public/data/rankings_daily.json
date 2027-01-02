@@ -1,87 +1,87 @@
 {
-  "updated_at": "2027-01-02 13:21:41 UTC+08:00",
+  "updated_at": "2027-01-02 23:11:18 UTC+08:00",
   "date_stamp": "20270102",
-  "run_id": "20270102-132141-5e1c7c6f",
+  "run_id": "20270102-231118-1e228bce",
   "items": [
     {
-      "name": "Skope",
-      "url": "https://www.producthunt.com/products/skope-4",
+      "name": "Lusor",
+      "url": "https://www.producthunt.com/products/lusor",
       "source": "product_hunt",
       "rank_now": 1,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "mindmirror",
-      "url": "https://www.producthunt.com/products/mindmirror-4",
+      "name": "Spotter",
+      "url": "https://www.producthunt.com/products/spotter-7",
       "source": "product_hunt",
       "rank_now": 2,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "DoTell",
-      "url": "https://www.producthunt.com/products/dotell",
+      "name": "Agent Doctor",
+      "url": "https://www.producthunt.com/products/agent-doctor",
       "source": "product_hunt",
       "rank_now": 3,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Blober.io",
-      "url": "https://www.producthunt.com/products/blober-io",
+      "name": "Pastry",
+      "url": "https://www.producthunt.com/products/pastry-2",
       "source": "product_hunt",
       "rank_now": 4,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "StarVessel",
-      "url": "https://www.producthunt.com/products/starvessel",
+      "name": "Fluid",
+      "url": "https://www.producthunt.com/products/fluid-8",
       "source": "product_hunt",
       "rank_now": 5,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Sturdy",
-      "url": "https://www.producthunt.com/products/sturdy-2",
+      "name": "Repertoire",
+      "url": "https://www.producthunt.com/products/repertoire-2",
       "source": "product_hunt",
       "rank_now": 6,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Omi TeamUp",
-      "url": "https://www.producthunt.com/products/omi-teamup",
+      "name": "Timbrel",
+      "url": "https://www.producthunt.com/products/timbrel",
       "source": "product_hunt",
       "rank_now": 7,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Lucebox",
-      "url": "https://www.producthunt.com/products/lucebox",
+      "name": "iClare Mail",
+      "url": "https://www.producthunt.com/products/iclare-mail",
       "source": "product_hunt",
       "rank_now": 8,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Grumbo",
-      "url": "https://www.producthunt.com/products/grumbo",
+      "name": "Memo",
+      "url": "https://www.producthunt.com/products/memo-20",
       "source": "product_hunt",
       "rank_now": 9,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Convoza",
-      "url": "https://www.producthunt.com/products/convoza-2",
+      "name": "TypeKite",
+      "url": "https://www.producthunt.com/products/typekite",
       "source": "product_hunt",
       "rank_now": 10,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
       "name": "Graphify",
@@ -89,159 +89,159 @@
       "source": "product_hunt",
       "rank_now": 11,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
+    },
+    {
+      "name": "Omi TeamUp",
+      "url": "https://www.producthunt.com/products/omi-teamup",
+      "source": "product_hunt",
+      "rank_now": 12,
+      "category_tags": [],
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
       "name": "Spotyum",
       "url": "https://www.producthunt.com/products/spotyum",
       "source": "product_hunt",
-      "rank_now": 12,
-      "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
-    },
-    {
-      "name": "VM Bridge",
-      "url": "https://www.producthunt.com/products/vm-bridge",
-      "source": "product_hunt",
       "rank_now": 13,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Claude Live Translation",
-      "url": "https://www.producthunt.com/products/claude",
+      "name": "Skope",
+      "url": "https://www.producthunt.com/products/skope-4",
       "source": "product_hunt",
       "rank_now": 14,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Xiaomi-Robotics-2",
-      "url": "https://www.producthunt.com/products/xiaomi",
+      "name": "mindmirror",
+      "url": "https://www.producthunt.com/products/mindmirror-4",
       "source": "product_hunt",
       "rank_now": 15,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Hum",
-      "url": "https://www.producthunt.com/products/hum-9",
+      "name": "Sturdy",
+      "url": "https://www.producthunt.com/products/sturdy-2",
       "source": "product_hunt",
       "rank_now": 16,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
-    },
-    {
-      "name": "Metal",
-      "url": "https://www.producthunt.com/products/metal-3",
-      "source": "product_hunt",
-      "rank_now": 17,
-      "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
-    },
-    {
-      "name": "meadow",
-      "url": "https://www.producthunt.com/products/meadow-4",
-      "source": "product_hunt",
-      "rank_now": 18,
-      "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
-    },
-    {
-      "name": "ZipTwig",
-      "url": "https://www.producthunt.com/products/ziptwig",
-      "source": "product_hunt",
-      "rank_now": 19,
-      "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
-    },
-    {
-      "name": "DevRevenue",
-      "url": "https://www.producthunt.com/products/devrevenue",
-      "source": "product_hunt",
-      "rank_now": 20,
-      "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
       "name": "Autumn",
       "url": "https://www.producthunt.com/products/autumn-5",
       "source": "product_hunt",
-      "rank_now": 21,
+      "rank_now": 17,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Audial Audio to MIDI",
-      "url": "https://www.producthunt.com/products/audialmusic-ai",
+      "name": "Claude Live Translation",
+      "url": "https://www.producthunt.com/products/claude",
       "source": "product_hunt",
-      "rank_now": 22,
+      "rank_now": 18,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
+    },
+    {
+      "name": "Hum",
+      "url": "https://www.producthunt.com/products/hum-9",
+      "source": "product_hunt",
+      "rank_now": 19,
+      "category_tags": [],
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
       "name": "Kelvin",
       "url": "https://www.producthunt.com/products/kelvin-2",
       "source": "product_hunt",
-      "rank_now": 23,
+      "rank_now": 20,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Notion Custom Blocks",
-      "url": "https://www.producthunt.com/products/notion",
+      "name": "meadow",
+      "url": "https://www.producthunt.com/products/meadow-4",
+      "source": "product_hunt",
+      "rank_now": 21,
+      "category_tags": [],
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
+    },
+    {
+      "name": "Convoza",
+      "url": "https://www.producthunt.com/products/convoza-2",
+      "source": "product_hunt",
+      "rank_now": 22,
+      "category_tags": [],
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
+    },
+    {
+      "name": "Audial Audio to MIDI",
+      "url": "https://www.producthunt.com/products/audialmusic-ai",
+      "source": "product_hunt",
+      "rank_now": 23,
+      "category_tags": [],
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
+    },
+    {
+      "name": "VM Bridge",
+      "url": "https://www.producthunt.com/products/vm-bridge",
       "source": "product_hunt",
       "rank_now": 24,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Unsloth Creative Studio",
-      "url": "https://www.producthunt.com/products/unsloth",
+      "name": "Metal",
+      "url": "https://www.producthunt.com/products/metal-3",
       "source": "product_hunt",
       "rank_now": 25,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Stem Fission by Meta",
-      "url": "https://www.producthunt.com/products/meta",
+      "name": "Lucebox",
+      "url": "https://www.producthunt.com/products/lucebox",
       "source": "product_hunt",
       "rank_now": 26,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "ActionMeshV2 by Meta",
-      "url": "https://www.producthunt.com/products/meta",
+      "name": "DoTell",
+      "url": "https://www.producthunt.com/products/dotell",
       "source": "product_hunt",
       "rank_now": 27,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "0security",
-      "url": "https://www.producthunt.com/products/0security",
+      "name": "Xiaomi-Robotics-2",
+      "url": "https://www.producthunt.com/products/xiaomi",
       "source": "product_hunt",
       "rank_now": 28,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "Firecrawl People Search",
-      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "name": "Blober.io",
+      "url": "https://www.producthunt.com/products/blober-io",
       "source": "product_hunt",
       "rank_now": 29,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
-      "name": "blood-dav",
-      "url": "https://www.producthunt.com/products/blood-dav",
+      "name": "StarVessel",
+      "url": "https://www.producthunt.com/products/starvessel",
       "source": "product_hunt",
       "rank_now": 30,
       "category_tags": [],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
       "name": "Manual SEO Tool",
@@ -252,7 +252,7 @@
         "SEO",
         "Marketing"
       ],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     },
     {
       "name": "Workflow Copilot",
@@ -262,7 +262,7 @@
       "category_tags": [
         "Automation"
       ],
-      "fetched_at": "2027-01-02 13:21:41 UTC+08:00"
+      "fetched_at": "2027-01-02 23:11:18 UTC+08:00"
     }
   ],
   "errors": []
